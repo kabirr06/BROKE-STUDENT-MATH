@@ -1,0 +1,17 @@
+{
+ "name": "bsm20_bonds_explained",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "trustworthy"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "A bond is just an I O U. You lend money, and they pay you back with interest.",
+  "Say you lend your town a hundred dollars, for three years.",
+  "Every year, they pay you five dollars for letting them use it.",
+  "After three years, you get your hundred back. A hundred and fifteen in total.",
+  "Governments and companies borrow like this all the time. So when you hear the word bond, think:"
+ ]
+}

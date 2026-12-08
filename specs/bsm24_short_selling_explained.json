@@ -1,0 +1,111 @@
+{
+ "name": "bsm24_short_selling_explained",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "LIKE I'M 10 #6",
+ "bpm": 90,
+ "chords": [
+  [
+   52,
+   55,
+   59
+  ],
+  [
+   50,
+   53,
+   57
+  ]
+ ],
+ "loop": {
+  "kind": "runloop",
+  "seed": 83,
+  "sky1": "#1c0f1f",
+  "sky2": "#4a1f3a",
+  "hill": "#2a1426",
+  "lava": "#ffcf4a",
+  "plat": "#2b1e33",
+  "top": "#ff6b6b",
+  "body": "#5aa9ff"
+ },
+ "states": [
+  {
+   "at": 0,
+   "text": "SHORT",
+   "color": "#ff6b6b",
+   "label": "a bet that the price goes DOWN"
+  },
+  {
+   "at": 3.4,
+   "num": 60,
+   "fmt": "money",
+   "label": "borrow a game, sell it"
+  },
+  {
+   "at": 6.8,
+   "num": 20,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "price drops to $40: buy back, return it"
+  },
+  {
+   "at": 10.2,
+   "num": 30,
+   "fmt": "money",
+   "prefix": "\u2212",
+   "color": "#ff6b6b",
+   "label": "price climbs to $90: buy back, return it"
+  },
+  {
+   "at": 13.6,
+   "text": "NO CEILING",
+   "color": "#ff6b6b",
+   "label": "losses can keep growing"
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "<b>Short selling</b> is betting that a price will go down.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Your friend lends you a video game. You sell it for <b>$60</b>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Price drops to $40. Buy it back, return it, keep <b>$20</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Price climbs to $90? You still owe the game. You're down <u>$30</u>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Prices can keep climbing, so losses have no ceiling. Remember...",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Simple made-up example. Real short selling has borrowing fees and can lose more than you started with. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

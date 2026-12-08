@@ -1,0 +1,108 @@
+{
+ "name": "bsm22_hedging_explained",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0a1a1d",
+  "bg2": "#0f2d30",
+  "grid": "#18403f"
+ },
+ "tag": "LIKE I'M 10 #4",
+ "bpm": 92,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "gears",
+  "turns": 2,
+  "bg": "#0a1a1d",
+  "cols": [
+   "#3ddc97",
+   "#5aa9ff",
+   "#ffcf4a",
+   "#b48cff"
+  ]
+ },
+ "states": [
+  {
+   "at": 0,
+   "text": "HEDGE",
+   "color": "#3ddc97",
+   "label": "a second bet, for protection"
+  },
+  {
+   "at": 3.4,
+   "text": "+$60 / \u2212$10",
+   "color": "#ffcf4a",
+   "label": "ice cream: sunny day / rainy day"
+  },
+  {
+   "at": 6.8,
+   "text": "+$40 / \u2212$10",
+   "color": "#5aa9ff",
+   "label": "umbrellas: rainy day / sunny day"
+  },
+  {
+   "at": 10.2,
+   "text": "+$50 / +$30",
+   "color": "#3ddc97",
+   "label": "both together: sunny / rainy"
+  },
+  {
+   "at": 13.6,
+   "text": "SAFER",
+   "color": "#3ddc97",
+   "label": "a bit less on good days, no bad days"
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "<b>Hedging</b> means making a second bet, so one bad day can't wipe you out.",
+   "size": 50,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "You sell ice cream. Sunny day: <b>+$60</b>. Rainy day: <u>\u2212$10</u>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "So you also sell umbrellas. Rain: <b>+$40</b>. Sun: <u>\u2212$10</u>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Sunny, you make <b>$50</b>. Rainy, you make <b>$30</b>. No bad days.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "You give up a little on your best day to stay safe on your worst. Basically...",
+   "size": 50,
+   "hit": false
+  }
+ ],
+ "foot": "Simple made-up example. Real hedges cost money and never cancel risk perfectly. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

@@ -1,0 +1,17 @@
+{
+ "name": "bsm21_leverage_explained",
+ "voice": "auto",
+ "tone": [
+  "punchy",
+  "energetic"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Leverage means using borrowed money to make a bigger bet.",
+  "You have twenty dollars. You borrow eighty more, and buy a hundred-dollar bike to flip.",
+  "Sell it for a hundred and twenty, pay back the eighty, and your twenty became forty. Doubled.",
+  "But sell it for eighty, pay back the eighty, and your twenty is gone.",
+  "Wins get bigger, and so do losses. In one sentence:"
+ ]
+}

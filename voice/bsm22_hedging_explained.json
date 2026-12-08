@@ -1,0 +1,17 @@
+{
+ "name": "bsm22_hedging_explained",
+ "voice": "auto",
+ "tone": [
+  "calm",
+  "polished"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Hedging means making a second bet, so one bad day can't wipe you out.",
+  "You sell ice cream at the beach. Sunny days, you make sixty dollars. Rainy days, you lose ten.",
+  "So you also sell umbrellas. Rain makes you forty, and sun costs you ten.",
+  "Now a sunny day makes you fifty, and a rainy day makes you thirty. No bad days.",
+  "You give up a little on your best day, to stay safe on your worst. Basically,"
+ ]
+}

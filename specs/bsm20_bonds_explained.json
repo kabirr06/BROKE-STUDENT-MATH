@@ -1,0 +1,120 @@
+{
+ "name": "bsm20_bonds_explained",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "LIKE I'M 10 #2",
+ "bpm": 88,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ]
+ ],
+ "loop": {
+  "kind": "rollcircle",
+  "bg": "#0e1424",
+  "hue": 150,
+  "n": 12,
+  "cycles": 5
+ },
+ "states": [
+  {
+   "at": 0,
+   "text": "I.O.U.",
+   "color": "#3ddc97",
+   "label": "a bond = a loan that you give"
+  },
+  {
+   "at": 3.4,
+   "num": 100,
+   "fmt": "money",
+   "label": "lent to your town for 3 years"
+  },
+  {
+   "at": 6.8,
+   "num": 5,
+   "fmt": "money",
+   "suffix": "/yr",
+   "color": "#3ddc97",
+   "label": "paid to you for letting them use it"
+  },
+  {
+   "at": 10.2,
+   "num": 115,
+   "fmt": "money",
+   "color": "#ffcf4a",
+   "label": "back after 3 years",
+   "max": 115,
+   "bars": [
+    {
+     "name": "Lent",
+     "val": 100,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "Interest",
+     "val": 15,
+     "color": "#3ddc97"
+    }
+   ]
+  },
+  {
+   "at": 13.6,
+   "text": "BOND",
+   "color": "#3ddc97",
+   "label": "governments and companies borrow this way"
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "A <b>bond</b> is just an I.O.U. You lend money, and get paid back with interest.",
+   "size": 50,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Say you lend your town <b>$100</b> for three years.",
+   "size": 58,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Every year, they pay you <i>$5</i> for using it.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "After 3 years you get your $100 back. <b>$115</b> in total.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Governments and companies borrow like this all the time. So when you hear \"bond\", think...",
+   "size": 48,
+   "hit": false
+  }
+ ],
+ "foot": "Simple made-up example: 5% a year for 3 years. Real bonds can lose value, and borrowers can fail to pay. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

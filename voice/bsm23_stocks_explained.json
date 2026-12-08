@@ -1,0 +1,17 @@
+{
+ "name": "bsm23_stocks_explained",
+ "voice": "auto",
+ "tone": [
+  "bright",
+  "playful"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "A stock is a tiny slice of a real company.",
+  "Picture a pizza shop split into a hundred slices. You buy one for ten dollars.",
+  "Now you own one percent of the shop.",
+  "If the shop grows to be worth fifteen hundred, your slice is worth fifteen. If it struggles, your slice shrinks.",
+  "Big companies are split into millions of slices, but the idea is the same:"
+ ]
+}

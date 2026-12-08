@@ -1,0 +1,118 @@
+{
+ "name": "bsm23_stocks_explained",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "LIKE I'M 10 #5",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#130f24",
+  "hue": 280,
+  "cycles": 4
+ },
+ "states": [
+  {
+   "at": 0,
+   "text": "1 SLICE",
+   "color": "#b48cff",
+   "label": "a stock = a piece of a real company"
+  },
+  {
+   "at": 3.4,
+   "num": 10,
+   "fmt": "money",
+   "label": "1 of 100 slices of a pizza shop"
+  },
+  {
+   "at": 6.8,
+   "num": 1,
+   "fmt": "pct",
+   "color": "#ffcf4a",
+   "label": "of the shop is now yours"
+  },
+  {
+   "at": 10.2,
+   "num": 15,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "shop worth $1,500 \u2192 your slice",
+   "max": 15,
+   "bars": [
+    {
+     "name": "Paid",
+     "val": 10,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "Now",
+     "val": 15,
+     "color": "#3ddc97"
+    }
+   ]
+  },
+  {
+   "at": 13.6,
+   "text": "MILLIONS",
+   "color": "#b48cff",
+   "label": "big companies: millions of shares"
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "A <b>stock</b> is a tiny slice of a real company.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "A pizza shop is split into 100 slices. You buy one for <b>$10</b>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Now you own <i>1%</i> of the shop.",
+   "size": 62,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Shop grows to $1,500? Your slice is worth <b>$15</b>. If it struggles, it <u>shrinks</u>.",
+   "size": 50,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Big companies are split into millions of slices, but the idea is the same...",
+   "size": 50,
+   "hit": false
+  }
+ ],
+ "foot": "Simple made-up example. Real stock prices go up and down and can fall a lot. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

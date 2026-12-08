@@ -1,0 +1,17 @@
+{
+ "name": "bsm19_options_explained",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "teacher"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "An option is the right to buy something later, at a price you lock in today.",
+  "Say sneakers cost a hundred dollars. You pay the store ten dollars to hold that price for a month.",
+  "If the price jumps to a hundred and fifty, you still pay a hundred. You're up forty.",
+  "If the price drops, you just walk away. You only lose the ten.",
+  "Stock options work the same way, just with shares instead of shoes. Remember,"
+ ]
+}

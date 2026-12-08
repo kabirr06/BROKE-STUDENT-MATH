@@ -1,0 +1,119 @@
+{
+ "name": "bsm19_options_explained",
+ "theme": {
+  "acc": "#5aa9ff",
+  "bg1": "#0b1426",
+  "bg2": "#102544",
+  "grid": "#1a3156"
+ },
+ "tag": "LIKE I'M 10 #1",
+ "bpm": 94,
+ "chords": [
+  [
+   55,
+   59,
+   62
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "pendulum",
+  "bg": "#0b1426",
+  "hue": 210,
+  "k": 7
+ },
+ "states": [
+  {
+   "at": 0,
+   "text": "OPTION",
+   "color": "#5aa9ff",
+   "label": "the right to buy later, not a promise"
+  },
+  {
+   "at": 3.4,
+   "num": 10,
+   "fmt": "money",
+   "color": "#ffcf4a",
+   "label": "to hold a $100 sneaker price for a month"
+  },
+  {
+   "at": 6.8,
+   "num": 40,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "price jumps to $150: you still pay $100",
+   "max": 150,
+   "bars": [
+    {
+     "name": "Worth",
+     "val": 150,
+     "color": "#3ddc97"
+    },
+    {
+     "name": "You pay",
+     "val": 100,
+     "color": "#5aa9ff"
+    }
+   ]
+  },
+  {
+   "at": 10.2,
+   "num": 10,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "price drops: walk away, lose only this"
+  },
+  {
+   "at": 13.6,
+   "text": "SHARES",
+   "color": "#5aa9ff",
+   "label": "stock options: same idea, different thing"
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "An <b>option</b> is the right to buy later, at a price you lock in today.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Sneakers cost <b>$100</b>. You pay the store <i>$10</i> to hold that price for a month.",
+   "size": 50,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Price jumps to $150? You still pay $100. You're up <b>$40</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Price drops? Just walk away. You only lose the <u>$10</u>.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Stock options work the same way, with shares instead of shoes. Remember...",
+   "size": 50,
+   "hit": false
+  }
+ ],
+ "foot": "Simple made-up example. Real options also have fees, deadlines and can expire worthless. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

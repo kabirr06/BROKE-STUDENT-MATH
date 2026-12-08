@@ -1,0 +1,17 @@
+{
+ "name": "bsm24_short_selling_explained",
+ "voice": "auto",
+ "tone": [
+  "dramatic",
+  "serious"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Short selling is betting that a price will go down.",
+  "Your friend lends you their video game, and you sell it for sixty dollars.",
+  "The price drops to forty. You buy it back, return it, and keep twenty.",
+  "But if the price climbs to ninety, you still owe the game. Now you're down thirty.",
+  "And prices can keep climbing, so the losses have no ceiling. Remember,"
+ ]
+}

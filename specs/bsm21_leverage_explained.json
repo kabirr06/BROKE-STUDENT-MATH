@@ -1,0 +1,122 @@
+{
+ "name": "bsm21_leverage_explained",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "LIKE I'M 10 #3",
+ "bpm": 100,
+ "chords": [
+  [
+   52,
+   55,
+   59
+  ],
+  [
+   48,
+   52,
+   55
+  ]
+ ],
+ "loop": {
+  "kind": "squares",
+  "steps": 6,
+  "pal": [
+   "#2a1426",
+   "#ffcf4a",
+   "#160f1c",
+   "#ff6b6b"
+  ]
+ },
+ "states": [
+  {
+   "at": 0,
+   "text": "LEVERAGE",
+   "color": "#ffcf4a",
+   "label": "borrowed money, bigger bet"
+  },
+  {
+   "at": 3.4,
+   "num": 100,
+   "fmt": "money",
+   "label": "a bike to flip: $20 yours + $80 borrowed",
+   "max": 100,
+   "bars": [
+    {
+     "name": "Yours",
+     "val": 20,
+     "color": "#3ddc97"
+    },
+    {
+     "name": "Borrowed",
+     "val": 80,
+     "color": "#ff6b6b"
+    }
+   ]
+  },
+  {
+   "at": 6.8,
+   "num": 40,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "sell for $120, repay $80: your $20 doubled"
+  },
+  {
+   "at": 10.2,
+   "num": 0,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "sell for $80, repay $80: your $20 is gone"
+  },
+  {
+   "at": 13.6,
+   "text": "BIGGER",
+   "color": "#ffcf4a",
+   "label": "wins AND losses"
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "<b>Leverage</b> means using borrowed money to make a bigger bet.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "You have <b>$20</b>. You borrow <u>$80</u> and buy a $100 bike to flip.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Sell it for $120, pay back $80: your $20 became <b>$40</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Sell it for $80, pay back $80: your $20 is <u>gone</u>.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Wins get bigger, and so do losses. In one sentence...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Simple made-up example; ignores interest on the loan and fees. Real leverage can lose more than you put in. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}
