@@ -34,20 +34,20 @@
    "label": "a stock = a piece of a real company"
   },
   {
-   "at": 3.4,
+   "at": 3.22,
    "num": 10,
    "fmt": "money",
    "label": "1 of 100 slices of a pizza shop"
   },
   {
-   "at": 6.8,
+   "at": 9.09,
    "num": 1,
    "fmt": "pct",
    "color": "#ffcf4a",
    "label": "of the shop is now yours"
   },
   {
-   "at": 10.2,
+   "at": 11.66,
    "num": 15,
    "fmt": "money",
    "color": "#3ddc97",
@@ -67,44 +67,52 @@
    ]
   },
   {
-   "at": 13.6,
+   "at": 18.83,
    "text": "MILLIONS",
    "color": "#b48cff",
    "label": "big companies: millions of shares"
+  },
+  {
+   "at": 23.35,
+   "text": "1 SLICE",
+   "color": "#b48cff",
+   "label": "a stock = a piece of a real company",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 3.22,
    "html": "A <b>stock</b> is a tiny slice of a real company.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 3.22,
+   "b": 9.09,
    "html": "A pizza shop is split into 100 slices. You buy one for <b>$10</b>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 9.09,
+   "b": 11.66,
    "html": "Now you own <i>1%</i> of the shop.",
    "size": 62,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 11.66,
+   "b": 18.83,
    "html": "Shop grows to $1,500? Your slice is worth <b>$15</b>. If it struggles, it <u>shrinks</u>.",
    "size": 50,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 18.83,
+   "b": 24.1,
    "html": "Big companies are split into millions of slices, but the idea is the same...",
    "size": 50,
    "hit": false
@@ -114,5 +122,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 24.1,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

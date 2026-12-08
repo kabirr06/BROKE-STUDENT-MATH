@@ -22,7 +22,7 @@
  ],
  "loop": {
   "kind": "squares",
-  "steps": 6,
+  "steps": 8,
   "pal": [
    "#2a1426",
    "#ffcf4a",
@@ -38,7 +38,7 @@
    "label": "borrowed money, bigger bet"
   },
   {
-   "at": 3.4,
+   "at": 3.97,
    "num": 100,
    "fmt": "money",
    "label": "a bike to flip: $20 yours + $80 borrowed",
@@ -57,58 +57,66 @@
    ]
   },
   {
-   "at": 6.8,
+   "at": 9.24,
    "num": 40,
    "fmt": "money",
    "color": "#3ddc97",
    "label": "sell for $120, repay $80: your $20 doubled"
   },
   {
-   "at": 10.2,
+   "at": 15.01,
    "num": 0,
    "fmt": "money",
    "color": "#ff6b6b",
    "label": "sell for $80, repay $80: your $20 is gone"
   },
   {
-   "at": 13.6,
+   "at": 19.18,
    "text": "BIGGER",
    "color": "#ffcf4a",
    "label": "wins AND losses"
+  },
+  {
+   "at": 22.483,
+   "text": "LEVERAGE",
+   "color": "#ffcf4a",
+   "label": "borrowed money, bigger bet",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 3.97,
    "html": "<b>Leverage</b> means using borrowed money to make a bigger bet.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 3.97,
+   "b": 9.24,
    "html": "You have <b>$20</b>. You borrow <u>$80</u> and buy a $100 bike to flip.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 9.24,
+   "b": 15.01,
    "html": "Sell it for $120, pay back $80: your $20 became <b>$40</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 15.01,
+   "b": 19.18,
    "html": "Sell it for $80, pay back $80: your $20 is <u>gone</u>.",
    "size": 56,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 19.18,
+   "b": 23.2333,
    "html": "Wins get bigger, and so do losses. In one sentence...",
    "size": 54,
    "hit": false
@@ -118,5 +126,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 23.2333,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

@@ -50,7 +50,7 @@ S.append(dict(name='bsm20_bonds_explained', theme=TH['mint'], tag="LIKE I'M 10 #
          "After three years, you get your hundred back. A hundred and fifteen in total.",
          "Governments and companies borrow like this all the time. So when you hear the word bond, think:"]))
 S.append(dict(name='bsm21_leverage_explained', theme=TH['red'], tag="LIKE I'M 10 #3", bpm=100, chords=[[52, 55, 59], [48, 52, 55]],
-  loop=dict(kind='squares', steps=6, pal=['#2a1426', '#ffcf4a', '#160f1c', '#ff6b6b']),
+  loop=dict(kind='squares', steps=8, pal=['#2a1426', '#ffcf4a', '#160f1c', '#ff6b6b']),
   states=[dict(at=T[0], text='LEVERAGE', color=Y, label='borrowed money, bigger bet'),
           dict(at=T[1], num=100, fmt='money', label='a bike to flip: $20 yours + $80 borrowed', max=100,
                bars=[dict(name='Yours', val=20, color=G), dict(name='Borrowed', val=80, color=R)]),

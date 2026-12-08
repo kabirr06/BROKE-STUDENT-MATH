@@ -35,13 +35,13 @@
    "label": "a bond = a loan that you give"
   },
   {
-   "at": 3.4,
+   "at": 5.87,
    "num": 100,
    "fmt": "money",
    "label": "lent to your town for 3 years"
   },
   {
-   "at": 6.8,
+   "at": 10.315,
    "num": 5,
    "fmt": "money",
    "suffix": "/yr",
@@ -49,7 +49,7 @@
    "label": "paid to you for letting them use it"
   },
   {
-   "at": 10.2,
+   "at": 14.81,
    "num": 115,
    "fmt": "money",
    "color": "#ffcf4a",
@@ -69,44 +69,52 @@
    ]
   },
   {
-   "at": 13.6,
+   "at": 20.68,
    "text": "BOND",
    "color": "#3ddc97",
    "label": "governments and companies borrow this way"
+  },
+  {
+   "at": 26.55,
+   "text": "I.O.U.",
+   "color": "#3ddc97",
+   "label": "a bond = a loan that you give",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 5.87,
    "html": "A <b>bond</b> is just an I.O.U. You lend money, and get paid back with interest.",
    "size": 50,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 5.87,
+   "b": 10.315,
    "html": "Say you lend your town <b>$100</b> for three years.",
    "size": 58,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 10.315,
+   "b": 14.81,
    "html": "Every year, they pay you <i>$5</i> for using it.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 14.81,
+   "b": 20.68,
    "html": "After 3 years you get your $100 back. <b>$115</b> in total.",
    "size": 56,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 20.68,
+   "b": 27.3,
    "html": "Governments and companies borrow like this all the time. So when you hear \"bond\", think...",
    "size": 48,
    "hit": false
@@ -116,5 +124,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 27.3,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

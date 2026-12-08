@@ -39,62 +39,70 @@
    "label": "a second bet, for protection"
   },
   {
-   "at": 3.4,
+   "at": 4.545,
    "text": "+$60 / \u2212$10",
    "color": "#ffcf4a",
    "label": "ice cream: sunny day / rainy day"
   },
   {
-   "at": 6.8,
+   "at": 10.29,
    "text": "+$40 / \u2212$10",
    "color": "#5aa9ff",
    "label": "umbrellas: rainy day / sunny day"
   },
   {
-   "at": 10.2,
+   "at": 15.185,
    "text": "+$50 / +$30",
    "color": "#3ddc97",
    "label": "both together: sunny / rainy"
   },
   {
-   "at": 13.6,
+   "at": 20.53,
    "text": "SAFER",
    "color": "#3ddc97",
    "label": "a bit less on good days, no bad days"
+  },
+  {
+   "at": 24.65,
+   "text": "HEDGE",
+   "color": "#3ddc97",
+   "label": "a second bet, for protection",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 4.545,
    "html": "<b>Hedging</b> means making a second bet, so one bad day can't wipe you out.",
    "size": 50,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 4.545,
+   "b": 10.29,
    "html": "You sell ice cream. Sunny day: <b>+$60</b>. Rainy day: <u>\u2212$10</u>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 10.29,
+   "b": 15.185,
    "html": "So you also sell umbrellas. Rain: <b>+$40</b>. Sun: <u>\u2212$10</u>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 15.185,
+   "b": 20.53,
    "html": "Sunny, you make <b>$50</b>. Rainy, you make <b>$30</b>. No bad days.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 20.53,
+   "b": 25.4,
    "html": "You give up a little on your best day to stay safe on your worst. Basically...",
    "size": 50,
    "hit": false
@@ -104,5 +112,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 25.4,
+ "duration_unvoiced": 18,
+ "voiced": true
 }
