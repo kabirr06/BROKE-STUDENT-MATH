@@ -45,7 +45,7 @@
    "num": 40,
    "fmt": "money",
    "color": "#3ddc97",
-   "label": "price jumps to $150: you still pay $100",
+   "label": "worth $150, you paid $100 + $10",
    "max": 150,
    "bars": [
     {
@@ -54,8 +54,8 @@
      "color": "#3ddc97"
     },
     {
-     "name": "You pay",
-     "val": 100,
+     "name": "You paid",
+     "val": 110,
      "color": "#5aa9ff"
     }
    ]
