@@ -1,0 +1,146 @@
+{
+ "name": "bsm09_overdraft_fee",
+ "scene": "splitnum",
+ "layout": "split",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "REAL COST #3",
+ "duration": 19,
+ "bpm": 86,
+ "chords": [
+  [
+   52,
+   55,
+   59
+  ],
+  [
+   48,
+   52,
+   55
+  ],
+  [
+   45,
+   48,
+   52
+  ],
+  [
+   47,
+   50,
+   54
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "seed": 9,
+  "bg": "#1a1222",
+  "bg2": "#211629",
+  "hue": 330
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 5,
+   "fmt": "money",
+   "label": "one coffee"
+  },
+  {
+   "at": 3.0,
+   "num": 40,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "after a $35 overdraft fee",
+   "max": 40,
+   "bars": [
+    {
+     "name": "Coffee",
+     "val": 5,
+     "color": "#3ddc97"
+    },
+    {
+     "name": "Fee",
+     "val": 35,
+     "color": "#ff6b6b"
+    }
+   ]
+  },
+  {
+   "at": 7.0,
+   "num": 700,
+   "fmt": "pct",
+   "color": "#ff6b6b",
+   "label": "the fee vs. the coffee"
+  },
+  {
+   "at": 10.6,
+   "num": 105,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "3 small overdrafts in one day",
+   "max": 110,
+   "bars": [
+    {
+     "name": "Purchases",
+     "val": 15,
+     "color": "#3ddc97"
+    },
+    {
+     "name": "Fees",
+     "val": 105,
+     "color": "#ff6b6b"
+    }
+   ]
+  }
+ ],
+ "counters": [
+  [
+   3.0,
+   3.8
+  ],
+  [
+   10.6,
+   11.4
+  ]
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 2.8,
+   "html": "A <b>$5</b> coffee.",
+   "size": 70,
+   "hit": false
+  },
+  {
+   "a": 3.0,
+   "b": 6.8,
+   "html": "Your account's a few dollars short. Overdraft fee: <u>$35</u>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 7.0,
+   "b": 10.4,
+   "html": "That fee is <u>700%</u> of the coffee.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 10.6,
+   "b": 14.4,
+   "html": "Three small buys in one day? <u>$105</u> in fees.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 14.6,
+   "b": 19,
+   "html": "Many banks let you opt out of overdraft coverage. Check yours.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Typical big-bank overdraft fee ~$35 (CFPB, via Motley Fool Money 2026). Fees vary by bank. Not financial advice."
+}

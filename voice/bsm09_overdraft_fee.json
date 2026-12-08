@@ -1,0 +1,17 @@
+{
+ "name": "bsm09_overdraft_fee",
+ "voice": "auto",
+ "tone": [
+  "warning",
+  "serious"
+ ],
+ "speed": 1.08,
+ "gap": 0.4,
+ "lines": [
+  "A five-dollar coffee.",
+  "Your account is a few dollars short. The overdraft fee: thirty-five dollars.",
+  "That fee is seven hundred percent of the coffee.",
+  "Three small purchases in one day? A hundred and five dollars in fees.",
+  "Many banks let you opt out of overdraft coverage. Check yours."
+ ]
+}

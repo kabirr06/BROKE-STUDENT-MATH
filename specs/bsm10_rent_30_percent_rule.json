@@ -1,0 +1,151 @@
+{
+ "name": "bsm10_rent_30_percent_rule",
+ "scene": "splitnum",
+ "layout": "split",
+ "theme": {
+  "acc": "#5aa9ff",
+  "bg1": "#0b1426",
+  "bg2": "#102544",
+  "grid": "#1a3156"
+ },
+ "tag": "WHERE IT GOES #3",
+ "duration": 21,
+ "bpm": 94,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ],
+  [
+   53,
+   57,
+   60
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "rings",
+  "hue": 190,
+  "bg": "#0a1020"
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 20,
+   "fmt": "money",
+   "suffix": "/hr",
+   "label": "full time"
+  },
+  {
+   "at": 3.4,
+   "num": 3467,
+   "fmt": "money",
+   "label": "per month, before tax"
+  },
+  {
+   "at": 6.8,
+   "num": 1040,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "30% rule: max rent",
+   "max": 3467,
+   "bars": [
+    {
+     "name": "Rent (30%)",
+     "val": 1040,
+     "color": "#ff6b6b"
+    },
+    {
+     "name": "Everything else",
+     "val": 2427,
+     "color": "#3ddc97"
+    }
+   ]
+  },
+  {
+   "at": 10.6,
+   "num": 35,
+   "fmt": "pct",
+   "color": "#ff6b6b",
+   "label": "of your take-home pay",
+   "max": 3467,
+   "bars": [
+    {
+     "name": "Rent",
+     "val": 1040,
+     "color": "#ff6b6b"
+    },
+    {
+     "name": "Take-home",
+     "val": 2967,
+     "color": "#5aa9ff"
+    }
+   ]
+  }
+ ],
+ "counters": [
+  [
+   3.4,
+   4.2
+  ],
+  [
+   6.8,
+   7.6
+  ]
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.2,
+   "html": "<b>$20 an hour</b>. How much rent can you afford?",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "That's <b>$3,467</b> a month before tax.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.4,
+   "html": "The 30% rule says <u>$1,040</u> max for rent.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 10.6,
+   "b": 14.6,
+   "html": "After tax, that's <u>35%</u> of what you take home.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 14.8,
+   "b": 18.2,
+   "html": "Spend over 30%, and HUD calls you <i>cost burdened</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 18.4,
+   "b": 21,
+   "html": "What's your rent? Comment it.",
+   "size": 62,
+   "hit": false
+  }
+ ],
+ "foot": "HUD 30% cost-burden standard; take-home after 2026 federal tax + FICA (IRS, SSA), no state tax. Not financial advice."
+}

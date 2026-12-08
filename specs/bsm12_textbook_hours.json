@@ -1,0 +1,130 @@
+{
+ "name": "bsm12_textbook_hours",
+ "scene": "splitnum",
+ "layout": "split",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "WHERE IT GOES #4",
+ "duration": 20,
+ "bpm": 98,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ],
+  [
+   55,
+   59,
+   62
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "seed": 17,
+  "bg": "#151029",
+  "bg2": "#1b1533",
+  "hue": 200
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 1570,
+   "fmt": "money",
+   "label": "books & supplies, per year"
+  },
+  {
+   "at": 3.6,
+   "num": 105,
+   "fmt": "hours",
+   "color": "#ffcf4a",
+   "label": "of work at $15/hr, before tax"
+  },
+  {
+   "at": 7.4,
+   "num": 217,
+   "fmt": "hours",
+   "color": "#ff6b6b",
+   "label": "at the $7.25 federal minimum"
+  },
+  {
+   "at": 11.0,
+   "num": 3140,
+   "fmt": "money",
+   "label": "over a 2-year degree"
+  }
+ ],
+ "counters": [
+  [
+   3.6,
+   4.4
+  ],
+  [
+   7.4,
+   8.2
+  ],
+  [
+   11.0,
+   11.8
+  ]
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.4,
+   "html": "Books and supplies at a community college: <b>$1,570</b> a year.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 3.6,
+   "b": 7.2,
+   "html": "At $15 an hour, that's <i>105 hours</i> of work.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 7.4,
+   "b": 10.8,
+   "html": "At $7.25 an hour? <u>217 hours</u>.",
+   "size": 62,
+   "hit": true
+  },
+  {
+   "a": 11.0,
+   "b": 14.6,
+   "html": "Over a two-year degree: <b>$3,140</b>.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 14.8,
+   "b": 17.6,
+   "html": "That's an average. Yours could be more or less.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 17.8,
+   "b": 20,
+   "html": "What did your books cost? Comment it.",
+   "size": 56,
+   "hit": false
+  }
+ ],
+ "foot": "College Board, Trends in College Pricing 2025: public two-year average, 2025-26. Hours are before tax. Not financial advice."
+}

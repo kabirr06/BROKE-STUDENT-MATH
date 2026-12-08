@@ -30,5 +30,9 @@ if sc == 'pay':
     s0, s1, iv = sp['split']; sp['split'] = [w(s0), w(s1), round((w(s1 + 3 * iv) - w(s1)) / 3, 3)]
 if sc == 'subs':
     s0, iv, s2, s3 = sp['tl']; sp['tl'] = [w(s0), round((w(s0 + 3 * iv) - w(s0)) / 3, 3), w(s2), w(s3)]
+if sc == 'splitnum':
+    for st in sp['states'][1:]:
+        if 'dur' in st: st['dur'] = dur(st['at'], st['dur'])
+        st['at'] = w(st['at'])
 sp['voiced'] = True
 json.dump(sp, open(p, 'w'), indent=1); print(sp['name'], 'duration', D)

@@ -1,0 +1,167 @@
+{
+ "name": "bsm07_minimum_wage_inflation",
+ "scene": "splitnum",
+ "layout": "split",
+ "theme": {
+  "acc": "#ffcf4a",
+  "bg1": "#14130c",
+  "bg2": "#2a2410",
+  "grid": "#3a3218"
+ },
+ "tag": "REAL COST #4",
+ "duration": 19,
+ "bpm": 90,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ],
+  [
+   48,
+   52,
+   55
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "runner",
+  "seed": 21,
+  "sky1": "#2b1f4a",
+  "sky2": "#5a3a6e",
+  "hill": "#3a2a5c",
+  "lava": "#ff7a45",
+  "plat": "#24304f",
+  "top": "#ffcf4a",
+  "body": "#3ddc97"
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 7.25,
+   "fmt": "cents",
+   "label": "federal minimum wage, per hour"
+  },
+  {
+   "at": 3.2,
+   "num": 7.25,
+   "fmt": "cents",
+   "label": "unchanged since July 24, 2009"
+  },
+  {
+   "at": 6.4,
+   "num": 4.63,
+   "fmt": "cents",
+   "color": "#ff6b6b",
+   "label": "what $7.25 buys now, in 2009 money",
+   "max": 12,
+   "bars": [
+    {
+     "name": "2009",
+     "val": 7.25,
+     "color": "#3ddc97",
+     "fmt": "cents"
+    },
+    {
+     "name": "Now",
+     "val": 4.63,
+     "color": "#ff6b6b",
+     "fmt": "cents"
+    }
+   ]
+  },
+  {
+   "at": 10.0,
+   "num": 11.36,
+   "fmt": "cents",
+   "label": "needed now to match 2009",
+   "max": 12,
+   "bars": [
+    {
+     "name": "$7.25 now",
+     "val": 7.25,
+     "color": "#ff6b6b",
+     "fmt": "cents"
+    },
+    {
+     "name": "To match 2009",
+     "val": 11.36,
+     "color": "#ffcf4a",
+     "fmt": "cents"
+    }
+   ]
+  },
+  {
+   "at": 13.4,
+   "num": 36,
+   "fmt": "pct",
+   "suffix": " less",
+   "color": "#ff6b6b",
+   "label": "buying power since 2009"
+  }
+ ],
+ "counters": [
+  [
+   6.4,
+   7.2
+  ],
+  [
+   10.0,
+   10.8
+  ]
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "The federal minimum wage: <b>$7.25</b> an hour.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "It hasn't changed since <i>July 2009</i>.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.8,
+   "html": "Prices have. $7.25 now buys what <u>$4.63</u> did then.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 10.0,
+   "b": 13.2,
+   "html": "To keep up, it'd need to be <b>$11.36</b>.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 13.4,
+   "b": 16.2,
+   "html": "That's <u>36%</u> less buying power.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 16.4,
+   "b": 19,
+   "html": "Many states set a higher minimum. What's yours?",
+   "size": 56,
+   "hit": false
+  }
+ ],
+ "foot": "BLS CPI-U Jul 2009 vs Oct 2026; DOL federal minimum wage history. Not financial advice."
+}

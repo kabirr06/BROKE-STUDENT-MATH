@@ -1,0 +1,18 @@
+{
+ "name": "bsm10_rent_30_percent_rule",
+ "voice": "auto",
+ "tone": [
+  "explainer",
+  "clear"
+ ],
+ "speed": 1.08,
+ "gap": 0.4,
+ "lines": [
+  "Twenty dollars an hour. How much rent can you afford?",
+  "That's about three thousand, four hundred sixty-seven a month, before tax.",
+  "The thirty percent rule says one thousand forty, max, for rent.",
+  "But after taxes, that's thirty-five percent of what you actually take home.",
+  "Spend more than thirty percent, and HUD calls you cost burdened.",
+  "What's your rent? Comment it."
+ ]
+}

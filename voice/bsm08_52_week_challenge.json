@@ -1,0 +1,18 @@
+{
+ "name": "bsm08_52_week_challenge",
+ "voice": "auto",
+ "tone": [
+  "upbeat",
+  "energetic"
+ ],
+ "speed": 1.08,
+ "gap": 0.4,
+ "lines": [
+  "Put away one dollar in week one.",
+  "Two dollars in week two.",
+  "Keep adding a dollar every week until week fifty-two.",
+  "That's one thousand, three hundred seventy-eight dollars in one year.",
+  "An average of twenty-six fifty a week.",
+  "Would you try it?"
+ ]
+}

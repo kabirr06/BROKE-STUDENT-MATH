@@ -1,0 +1,18 @@
+{
+ "name": "bsm12_textbook_hours",
+ "voice": "auto",
+ "tone": [
+  "story",
+  "warm"
+ ],
+ "speed": 1.08,
+ "gap": 0.4,
+ "lines": [
+  "Books and supplies at a community college: about fifteen hundred seventy dollars a year.",
+  "At fifteen dollars an hour, that's a hundred and five hours of work.",
+  "At seven twenty-five an hour? Two hundred seventeen hours.",
+  "Over a two-year degree, that's three thousand, one hundred forty dollars.",
+  "That's an average. Yours could be more, or less.",
+  "What did your books cost? Comment it."
+ ]
+}

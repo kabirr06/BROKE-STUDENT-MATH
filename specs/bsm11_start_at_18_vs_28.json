@@ -1,0 +1,163 @@
+{
+ "name": "bsm11_start_at_18_vs_28",
+ "scene": "splitnum",
+ "layout": "split",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0a1a1d",
+  "bg2": "#0f2d30",
+  "grid": "#18403f"
+ },
+ "tag": "MYTH VS MATH #3",
+ "duration": 21,
+ "bpm": 96,
+ "chords": [
+  [
+   60,
+   64,
+   67
+  ],
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "runner",
+  "seed": 44,
+  "sky1": "#0d2a33",
+  "sky2": "#1d5a5a",
+  "hill": "#123f44",
+  "lava": "#ff6b6b",
+  "plat": "#1c2f3e",
+  "top": "#3ddc97",
+  "body": "#ffcf4a"
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 50,
+   "fmt": "money",
+   "suffix": "/mo",
+   "label": "a small monthly amount"
+  },
+  {
+   "at": 3.4,
+   "num": 219321,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "start at 18, by age 65",
+   "max": 220000,
+   "dur": 1.4,
+   "bars": [
+    {
+     "name": "You put in",
+     "val": 28200,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "Total at 65",
+     "val": 219321,
+     "color": "#3ddc97"
+    }
+   ]
+  },
+  {
+   "at": 8.0,
+   "num": 104827,
+   "fmt": "money",
+   "color": "#ffcf4a",
+   "label": "start at 28, by age 65",
+   "max": 220000,
+   "bars": [
+    {
+     "name": "You put in",
+     "val": 22200,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "Total at 65",
+     "val": 104827,
+     "color": "#ffcf4a"
+    }
+   ]
+  },
+  {
+   "at": 11.8,
+   "num": 114494,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "the cost of waiting 10 years"
+  }
+ ],
+ "counters": [
+  [
+   3.4,
+   4.8
+  ],
+  [
+   8.0,
+   8.8
+  ],
+  [
+   11.8,
+   12.6
+  ]
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.2,
+   "html": "Myth: <b>$50</b> a month is too small to matter.",
+   "size": 58,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 7.8,
+   "html": "Start at 18, at a hypothetical <b>7%</b> a year: <b>$219,321</b> by 65.",
+   "size": 50,
+   "hit": true
+  },
+  {
+   "a": 8.0,
+   "b": 11.6,
+   "html": "Start at 28 instead: <i>$104,827</i>.",
+   "size": 58,
+   "hit": false
+  },
+  {
+   "a": 11.8,
+   "b": 15.4,
+   "html": "Waiting ten years costs <u>$114,494</u>.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 15.6,
+   "b": 18.4,
+   "html": "Starting early, you only put in <b>$6,000</b> more.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 18.6,
+   "b": 21,
+   "html": "Hypothetical math, not a prediction.",
+   "size": 58,
+   "hit": false
+  }
+ ],
+ "foot": "Hypothetical 7%/yr compounded monthly, $50/mo. Not a prediction; real returns vary and can be negative. Not financial advice."
+}

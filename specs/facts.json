@@ -115,6 +115,48 @@
    "month": 52.96,
    "year": 635.52,
    "hours": 42.4
+  },
+  "mw": {
+   "wage": 7.25,
+   "ratio": 1.5673,
+   "needed": 11.36,
+   "buys": 4.63,
+   "lost_pct": 36
+  },
+  "w52": {
+   "total": 1378,
+   "last": 52,
+   "avg": 26.5
+  },
+  "od": {
+   "coffee": 5,
+   "fee": 35,
+   "total": 40,
+   "pct": 700,
+   "three": 105,
+   "three_items": 15
+  },
+  "rent": {
+   "month_gross": 3466.67,
+   "max30": 1040,
+   "takehome": 2967.13,
+   "pct_takehome": 35
+  },
+  "early": {
+   "pm": 50,
+   "rate": 7,
+   "at18": 219321,
+   "at28": 104827,
+   "put18": 28200,
+   "put28": 22200,
+   "diff": 114494,
+   "extra_put": 6000
+  },
+  "books": {
+   "year": 1570,
+   "hrs15": 105,
+   "hrs_mw": 217,
+   "two": 3140
   }
  },
  "sources": {
@@ -141,6 +183,26 @@
   "netflix": [
    "Netflix US Standard plan $19.99/mo (March 2026 price)",
    "https://www.cbsnews.com/news/netflix-price-increase-2026-subscription-fees"
+  ],
+  "cpi": [
+   "BLS CPI-U, U.S. city average: July 2009 = 215.351, October 2026 = 337.511",
+   "https://www.bls.gov/news.release/cpi.nr0.htm"
+  ],
+  "dol_mw": [
+   "U.S. Department of Labor: federal minimum wage $7.25 since July 24, 2009",
+   "https://www.dol.gov/agencies/whd/minimum-wage/history/chart"
+  ],
+  "od": [
+   "Typical big-bank overdraft fee about $35 (CFPB figure, reported by Motley Fool Money 2026); some banks charge up to 3 per day",
+   "https://www.fool.com/money/research/overdraft-fee-statistics"
+  ],
+  "hud30": [
+   "HUD: households paying more than 30% of income for housing are cost burdened",
+   "https://www.huduser.gov/portal/node/5796"
+  ],
+  "cb_books": [
+   "College Board Trends in College Pricing 2025: books and supplies average $1,570/yr at public two-year colleges (2025-26)",
+   "https://www.ccdaily.com/2025/11/community-college-sticker-price-up-2-7/"
   ],
   "spotify": [
    "Spotify US Premium Individual $12.99/mo (2026 price)",

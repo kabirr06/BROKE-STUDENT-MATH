@@ -7,6 +7,11 @@ SRC = {
  'fsa26': ('Federal Student Aid, Direct Loan rates for loans first disbursed Jul 1 2026 to Jun 30 2027: undergrad 6.52%', 'https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027'),
  'cc_min': ('CFPB-reported common minimum payment: 1% of balance + interest, $25 floor (varies by card)', 'https://www.nerdwallet.com/credit-cards/learn/credit-card-issuer-minimum-payment'),
  'netflix': ('Netflix US Standard plan $19.99/mo (March 2026 price)', 'https://www.cbsnews.com/news/netflix-price-increase-2026-subscription-fees'),
+ 'cpi': ('BLS CPI-U, U.S. city average: July 2009 = 215.351, October 2026 = 337.511', 'https://www.bls.gov/news.release/cpi.nr0.htm'),
+ 'dol_mw': ('U.S. Department of Labor: federal minimum wage $7.25 since July 24, 2009', 'https://www.dol.gov/agencies/whd/minimum-wage/history/chart'),
+ 'od': ('Typical big-bank overdraft fee about $35 (CFPB figure, reported by Motley Fool Money 2026); some banks charge up to 3 per day', 'https://www.fool.com/money/research/overdraft-fee-statistics'),
+ 'hud30': ('HUD: households paying more than 30% of income for housing are cost burdened', 'https://www.huduser.gov/portal/node/5796'),
+ 'cb_books': ('College Board Trends in College Pricing 2025: books and supplies average $1,570/yr at public two-year colleges (2025-26)', 'https://www.ccdaily.com/2025/11/community-college-sticker-price-up-2-7/'),
  'spotify': ('Spotify US Premium Individual $12.99/mo (2026 price)', 'https://www.macrumors.com/2026/01/15/spotify-increasing-subscription-prices/'),
 }
 BR = [(12400, .10), (50400, .12), (105700, .22), (201775, .24), (256225, .32), (640600, .35), (math.inf, .37)]
@@ -52,5 +57,16 @@ F['loan'] = dict(P=P, rate=6.52, pay=round(M, 2), total=round(M*n), interest=rou
 # S6 subscriptions
 subs = [19.99, 12.99, 9.99, 9.99]; mo = sum(subs)
 F['subs'] = dict(items=subs, month=round(mo, 2), year=round(mo*12, 2), hours=round(mo*12/15, 1))
+# ---- batch 2 ----
+r = 337.511/215.351
+F['mw'] = dict(wage=7.25, ratio=round(r, 4), needed=round(7.25*r, 2), buys=round(7.25/r, 2), lost_pct=round((1-1/r)*100))
+F['w52'] = dict(total=sum(range(1, 53)), last=52, avg=round(sum(range(1,53))/52, 2))
+F['od'] = dict(coffee=5, fee=35, total=40, pct=700, three=3*35, three_items=15)
+gm = 41600/12; F['rent'] = dict(month_gross=round(gm, 2), max30=round(gm*.3), takehome=round(35605.6/12, 2), pct_takehome=round(gm*.3/(35605.6/12)*100))
+def fv(pm, yrs, rate=.07):
+    i = rate/12; n = yrs*12; return pm*((1+i)**n-1)/i
+a18, a28 = fv(50, 47), fv(50, 37)
+F['early'] = dict(pm=50, rate=7, at18=round(a18), at28=round(a28), put18=50*12*47, put28=50*12*37, diff=round(a18-a28), extra_put=50*12*10)
+F['books'] = dict(year=1570, hrs15=round(1570/15), hrs_mw=round(1570/7.25), two=3140)
 json.dump(dict(facts=F, sources=SRC), open('specs/facts.json', 'w'), indent=1)
-for k, v in F.items(): print(k, {kk: vv for kk, vv in v.items() if not kk.startswith('hist')})
+for k, v in list(F.items())[-6:]: print(k, {kk: vv for kk, vv in v.items() if not kk.startswith('hist')})

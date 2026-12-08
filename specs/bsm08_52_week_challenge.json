@@ -1,0 +1,130 @@
+{
+ "name": "bsm08_52_week_challenge",
+ "scene": "splitnum",
+ "layout": "split",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "QUICK MATH #1",
+ "duration": 18,
+ "bpm": 102,
+ "chords": [
+  [
+   60,
+   64,
+   67
+  ],
+  [
+   55,
+   59,
+   62
+  ],
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "seed": 5,
+  "bg": "#0f1b2e"
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 1,
+   "fmt": "money",
+   "label": "saved in week 1"
+  },
+  {
+   "at": 2.8,
+   "num": 2,
+   "fmt": "money",
+   "label": "saved in week 2"
+  },
+  {
+   "at": 5.4,
+   "num": 52,
+   "fmt": "money",
+   "label": "saved in week 52",
+   "dur": 2.2
+  },
+  {
+   "at": 8.6,
+   "num": 1378,
+   "fmt": "money",
+   "label": "total after one year",
+   "dur": 1.4
+  },
+  {
+   "at": 12.0,
+   "num": 26.5,
+   "fmt": "cents",
+   "label": "average per week"
+  }
+ ],
+ "counters": [
+  [
+   5.4,
+   7.6
+  ],
+  [
+   8.6,
+   10.0
+  ]
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 2.6,
+   "html": "Put away <b>$1</b> in week one.",
+   "size": 62,
+   "hit": false
+  },
+  {
+   "a": 2.8,
+   "b": 5.2,
+   "html": "<b>$2</b> in week two.",
+   "size": 66,
+   "hit": false
+  },
+  {
+   "a": 5.4,
+   "b": 8.4,
+   "html": "Keep adding a dollar until week <b>52</b>.",
+   "size": 58,
+   "hit": false
+  },
+  {
+   "a": 8.6,
+   "b": 11.8,
+   "html": "That's <b>$1,378</b> in one year.",
+   "size": 62,
+   "hit": true
+  },
+  {
+   "a": 12.0,
+   "b": 15.0,
+   "html": "An average of <i>$26.50</i> a week.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 15.2,
+   "b": 18,
+   "html": "Would you try it?",
+   "size": 66,
+   "hit": false
+  }
+ ],
+ "foot": "Simple sum: $1 + $2 + ... + $52. No interest included. Not financial advice."
+}

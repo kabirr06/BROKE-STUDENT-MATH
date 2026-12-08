@@ -1,0 +1,18 @@
+{
+ "name": "bsm11_start_at_18_vs_28",
+ "voice": "auto",
+ "tone": [
+  "confident",
+  "clear"
+ ],
+ "speed": 1.08,
+ "gap": 0.4,
+ "lines": [
+  "Myth: fifty dollars a month is too small to matter.",
+  "Start at eighteen, at a hypothetical seven percent a year, and it grows to about two hundred nineteen thousand by sixty-five.",
+  "Start at twenty-eight instead? About a hundred and five thousand.",
+  "Waiting ten years costs over a hundred and fourteen thousand dollars.",
+  "And starting early, you only put in six thousand dollars more.",
+  "This is hypothetical math, not a prediction."
+ ]
+}

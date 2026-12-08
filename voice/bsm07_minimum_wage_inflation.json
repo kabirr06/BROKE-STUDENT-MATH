@@ -1,0 +1,18 @@
+{
+ "name": "bsm07_minimum_wage_inflation",
+ "voice": "auto",
+ "tone": [
+  "relatable",
+  "warm"
+ ],
+ "speed": 1.08,
+ "gap": 0.4,
+ "lines": [
+  "The federal minimum wage. Seven twenty-five an hour.",
+  "It hasn't changed since July of two thousand nine.",
+  "Prices have. Seven twenty-five now buys what four sixty-three did back then.",
+  "To keep up, it would need to be eleven thirty-six.",
+  "That's thirty-six percent less buying power.",
+  "Many states set a higher minimum. What's yours?"
+ ]
+}
