@@ -1,6 +1,6 @@
 {
  "name": "bsm02_minimum_payment_trap",
- "voice": "auto",
+ "voice": "bm_lewis",
  "tone": [
   "warning",
   "serious"

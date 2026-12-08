@@ -1,0 +1,26 @@
+[
+ {
+  "name": "bsm01_coffee_real_cost",
+  "voice": "am_liam"
+ },
+ {
+  "name": "bsm02_minimum_payment_trap",
+  "voice": "bm_lewis"
+ },
+ {
+  "name": "bsm03_raise_tax_bracket_myth",
+  "voice": "af_kore"
+ },
+ {
+  "name": "bsm04_20_an_hour_paycheck",
+  "voice": "af_nova"
+ },
+ {
+  "name": "bsm05_student_loan_interest",
+  "voice": "bf_isabella"
+ },
+ {
+  "name": "bsm06_subscription_creep",
+  "voice": "am_puck"
+ }
+]
