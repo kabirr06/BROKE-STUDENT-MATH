@@ -1,0 +1,27 @@
+[
+ {
+  "text": "Fifty percent off, plus an extra twenty percent off, is not seventy percent off.",
+  "start": 0.0,
+  "end": 5.3
+ },
+ {
+  "text": "Take a hundred-dollar hoodie. Fifty percent off makes it fifty.",
+  "start": 5.72,
+  "end": 9.845
+ },
+ {
+  "text": "The extra twenty percent comes off the fifty, not the hundred. So it's forty.",
+  "start": 10.265,
+  "end": 15.29
+ },
+ {
+  "text": "Your real discount is sixty percent, not seventy.",
+  "start": 15.71,
+  "end": 19.36
+ },
+ {
+  "text": "Every extra discount stacks on the new price. So remember,",
+  "start": 19.78,
+  "end": 23.83
+ }
+]

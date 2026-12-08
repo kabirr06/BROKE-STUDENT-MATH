@@ -94,5 +94,41 @@
  {
   "name": "bsm24_short_selling_explained",
   "voice": "bm_lewis"
+ },
+ {
+  "name": "bsm25_citi_bike_cap_math",
+  "voice": "af_nova"
+ },
+ {
+  "name": "bsm26_cost_of_skipping_lecture",
+  "voice": "am_liam"
+ },
+ {
+  "name": "bsm27_dorm_bundle_math",
+  "voice": "am_eric"
+ },
+ {
+  "name": "bsm28_cost_of_going_out",
+  "voice": "af_bella"
+ },
+ {
+  "name": "bsm29_how_banks_make_money",
+  "voice": "af_aoede"
+ },
+ {
+  "name": "bsm30_parallel_markets_explained",
+  "voice": "bf_lily"
+ },
+ {
+  "name": "bsm31_gta6_cheaper_than_gta5",
+  "voice": "af_heart"
+ },
+ {
+  "name": "bsm32_holiday_spending_hours",
+  "voice": "bf_isabella"
+ },
+ {
+  "name": "bsm33_stacked_discount_myth",
+  "voice": "bf_alice"
  }
 ]

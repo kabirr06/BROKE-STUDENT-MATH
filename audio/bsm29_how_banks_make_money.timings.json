@@ -1,0 +1,27 @@
+[
+ {
+  "text": "Your bank doesn't keep your money in a vault.",
+  "start": 0.0,
+  "end": 2.7
+ },
+ {
+  "text": "You deposit a thousand dollars. The bank keeps some as cash, and lends nine hundred to someone buying a car.",
+  "start": 3.12,
+  "end": 9.895
+ },
+ {
+  "text": "They pay the bank seven point five four percent interest. That's about sixty-eight dollars a year.",
+  "start": 10.315,
+  "end": 16.315
+ },
+ {
+  "text": "The bank pays you the national average, about zero point three nine percent. Around four dollars.",
+  "start": 16.735,
+  "end": 23.035
+ },
+ {
+  "text": "That gap is how banks make money. And your deposit is insured up to two hundred fifty thousand dollars. So remember,",
+  "start": 23.455,
+  "end": 31.18
+ }
+]
