@@ -1,0 +1,150 @@
+{
+ "facts": {
+  "coffee": {
+   "day": 6,
+   "week": 42,
+   "year": 2190,
+   "ten": 21900
+  },
+  "cc": {
+   "bal": 2000,
+   "apr": 22.36,
+   "months": 140,
+   "years": 11.7,
+   "interest": 2651,
+   "first_min": 57.27,
+   "m100": 26,
+   "interest100": 526,
+   "hist": [
+    2000,
+    1941,
+    1883,
+    1827,
+    1773,
+    1720,
+    1669,
+    1619,
+    1571,
+    1525,
+    1479,
+    1435,
+    1393,
+    1351,
+    1311,
+    1272,
+    1235,
+    1198,
+    1162,
+    1128,
+    1094,
+    1062,
+    1030,
+    1000,
+    970,
+    941,
+    913,
+    886,
+    860,
+    832,
+    803,
+    773,
+    740,
+    706,
+    670,
+    631,
+    591,
+    548,
+    503,
+    455,
+    405,
+    351,
+    295,
+    235,
+    172,
+    106,
+    35
+   ],
+   "hist100": [
+    2000,
+    1808,
+    1606,
+    1391,
+    1165,
+    926,
+    673,
+    406,
+    123
+   ]
+  },
+  "raise": {
+   "a": 66000,
+   "b": 67000,
+   "taxable_a": 49900,
+   "taxable_b": 50900,
+   "line": 50400,
+   "extra_fed": 170,
+   "extra_fica": 76.5,
+   "keep": 753.5
+  },
+  "pay": {
+   "gross": 41600,
+   "fed": 2812.0,
+   "ss": 2579.2,
+   "med": 603.2,
+   "keep": 35605.6,
+   "keep_week": 684.72,
+   "keep_hr": 17.12
+  },
+  "loan": {
+   "P": 25000,
+   "rate": 6.52,
+   "pay": 284.12,
+   "total": 34095,
+   "interest": 9095,
+   "m_extra": 81,
+   "interest_extra": 5934,
+   "saved": 3161
+  },
+  "subs": {
+   "items": [
+    19.99,
+    12.99,
+    9.99,
+    9.99
+   ],
+   "month": 52.96,
+   "year": 635.52,
+   "hours": 42.4
+  }
+ },
+ "sources": {
+  "fed_cc": [
+   "Federal Reserve G.19, credit card rate for accounts assessed interest, 2026 Q3: 22.36%",
+   "https://www.federalreserve.gov/releases/g19/HIST/cc_hist_tc_levels.html"
+  ],
+  "irs26": [
+   "IRS, tax year 2026 inflation adjustments (single brackets, $16,100 standard deduction)",
+   "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+  ],
+  "ssa_fica": [
+   "SSA, FICA employee rates: 6.2% Social Security + 1.45% Medicare",
+   "https://www.ssa.gov/oact/cola/cbb.html"
+  ],
+  "fsa26": [
+   "Federal Student Aid, Direct Loan rates for loans first disbursed Jul 1 2026 to Jun 30 2027: undergrad 6.52%",
+   "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027"
+  ],
+  "cc_min": [
+   "CFPB-reported common minimum payment: 1% of balance + interest, $25 floor (varies by card)",
+   "https://www.nerdwallet.com/credit-cards/learn/credit-card-issuer-minimum-payment"
+  ],
+  "netflix": [
+   "Netflix US Standard plan $19.99/mo (March 2026 price)",
+   "https://www.cbsnews.com/news/netflix-price-increase-2026-subscription-fees"
+  ],
+  "spotify": [
+   "Spotify US Premium Individual $12.99/mo (2026 price)",
+   "https://www.macrumors.com/2026/01/15/spotify-increasing-subscription-prices/"
+  ]
+ }
+}

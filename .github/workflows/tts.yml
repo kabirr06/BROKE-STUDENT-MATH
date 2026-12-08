@@ -1,0 +1,41 @@
+name: Voiceovers
+# Runs whenever a voiceover spec is pushed (or by hand from the Actions tab),
+# generates the narration with Kokoro, and commits the audio back to the repo.
+on:
+  push:
+    paths: ["voice/bsm*.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Cache the voice model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-v1
+      - name: Install
+        run: |
+          sudo apt-get -qq install -y espeak-ng
+          pip install -q kokoro soundfile
+      - name: Generate missing voiceovers
+        run: |
+          for f in voice/bsm*.json; do
+            n=$(basename "$f" .json)
+            [ -f "audio/$n.wav" ] || python tools/tts.py "$f"
+          done
+      - name: Commit audio
+        run: |
+          git config user.name "tts-bot"
+          git config user.email "tts-bot@users.noreply.github.com"
+          git add audio voice
+          git diff --cached --quiet || (git commit -m "Add voiceovers" && git push)

@@ -1,0 +1,103 @@
+{
+ "name": "bsm03_raise_tax_bracket_myth",
+ "scene": "raise",
+ "theme": {
+  "acc": "#5aa9ff",
+  "bg1": "#0b1426",
+  "bg2": "#102544",
+  "grid": "#1a3156"
+ },
+ "tag": "MYTH VS MATH #2",
+ "duration": 22,
+ "bpm": 96,
+ "chords": [
+  [
+   60,
+   64,
+   67
+  ],
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "fill": [
+  3.2,
+  6.0,
+  6.6,
+  8.0
+ ],
+ "counters": [
+  [
+   3.2,
+   6.0
+  ],
+  [
+   6.6,
+   8.0
+  ]
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "Myth: a raise can make you take home <u>less</u>.",
+   "size": 70,
+   "hit": false
+  },
+  {
+   "a": 3.2,
+   "b": 6.4,
+   "html": "You earn <b>$66,000</b>. <b>$49,900</b> of it gets taxed.",
+   "size": 62,
+   "hit": false
+  },
+  {
+   "a": 6.6,
+   "b": 9.2,
+   "html": "A <b>$1,000</b> raise crosses the 22% line.",
+   "size": 66,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.8,
+   "html": "But only the <u>$500</u> above the line pays 22%.",
+   "size": 66,
+   "hit": false
+  },
+  {
+   "a": 13.0,
+   "b": 16.6,
+   "html": "Extra tax: <u>$170</u> federal + <u>$76.50</u> FICA.",
+   "size": 62,
+   "hit": false
+  },
+  {
+   "a": 16.8,
+   "b": 20.2,
+   "html": "You keep <b>$753.50</b> of the raise.",
+   "size": 72,
+   "hit": true
+  },
+  {
+   "a": 20.4,
+   "b": 22,
+   "html": "Myth: busted.",
+   "size": 84,
+   "hit": false
+  }
+ ],
+ "foot": "2026 single filer, standard deduction, federal tax + FICA only (IRS, SSA). State tax not included. Not tax advice."
+}

@@ -1,0 +1,94 @@
+{
+ "name": "bsm02_minimum_payment_trap",
+ "scene": "cc",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "MYTH VS MATH #1",
+ "duration": 22,
+ "bpm": 84,
+ "chords": [
+  [
+   52,
+   55,
+   59
+  ],
+  [
+   48,
+   52,
+   55
+  ],
+  [
+   45,
+   48,
+   52
+  ],
+  [
+   47,
+   50,
+   54
+  ]
+ ],
+ "drawA": [
+  3.0,
+  10.0
+ ],
+ "drawB": [
+  14.6,
+  16.6
+ ],
+ "counters": [
+  [
+   3.0,
+   10.0
+  ]
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 2.8,
+   "html": "Myth: paying the minimum is <u>fine</u>.",
+   "size": 72,
+   "hit": false
+  },
+  {
+   "a": 3.0,
+   "b": 6.4,
+   "html": "<u>$2,000</u> on a card. Minimum starts at <i>$57</i>.",
+   "size": 64,
+   "hit": false
+  },
+  {
+   "a": 6.6,
+   "b": 10.2,
+   "html": "The balance drops... slowly.",
+   "size": 72,
+   "hit": false
+  },
+  {
+   "a": 10.4,
+   "b": 14.4,
+   "html": "<u>11.7 years</u> and <u>$2,651</u> in interest.",
+   "size": 68,
+   "hit": true
+  },
+  {
+   "a": 14.6,
+   "b": 18.2,
+   "html": "Pay a flat <b>$100</b> a month instead?",
+   "size": 72,
+   "hit": false
+  },
+  {
+   "a": 18.4,
+   "b": 22,
+   "html": "<b>26 months</b>. <b>$526</b> interest.",
+   "size": 72,
+   "hit": true
+  }
+ ],
+ "foot": "Avg card APR 22.36% (Federal Reserve G.19, Q3 2026). Minimum = 1% + interest, $25 floor. Cards vary. Not financial advice."
+}

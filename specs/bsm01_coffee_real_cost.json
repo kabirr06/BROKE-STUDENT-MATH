@@ -1,0 +1,129 @@
+{
+ "name": "bsm01_coffee_real_cost",
+ "scene": "coffee",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "REAL COST #1",
+ "duration": 20,
+ "bpm": 92,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ],
+  [
+   48,
+   52,
+   55
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "steps": [
+  {
+   "v": 6,
+   "n": 1,
+   "lab": "per day"
+  },
+  {
+   "at": 3.6,
+   "dur": 1.2,
+   "v": 42,
+   "n": 7,
+   "lab": "per week"
+  },
+  {
+   "at": 7.0,
+   "dur": 1.6,
+   "v": 2190,
+   "n": 365,
+   "lab": "per year"
+  },
+  {
+   "at": 10.6,
+   "dur": 2.2,
+   "v": 21900,
+   "n": 3650,
+   "lab": "in 10 years"
+  },
+  {
+   "at": 17.6,
+   "dur": 0.7,
+   "v": 6,
+   "n": 1,
+   "lab": "per day"
+  }
+ ],
+ "counters": [
+  [
+   3.6,
+   4.8
+  ],
+  [
+   7.0,
+   8.6
+  ],
+  [
+   10.6,
+   12.8
+  ]
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.4,
+   "html": "One <b>$6</b> coffee a day.",
+   "size": 78,
+   "hit": false
+  },
+  {
+   "a": 3.6,
+   "b": 6.8,
+   "html": "Doesn't sound like much, right?",
+   "size": 72,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.4,
+   "html": "That's <b>$2,190</b> a year.",
+   "size": 78,
+   "hit": true
+  },
+  {
+   "a": 10.6,
+   "b": 14.2,
+   "html": "<i>$21,900</i> in 10 years.",
+   "size": 84,
+   "hit": true
+  },
+  {
+   "a": 14.4,
+   "b": 17.4,
+   "html": "Not saying quit coffee. Just know the number.",
+   "size": 62,
+   "hit": false
+  },
+  {
+   "a": 17.6,
+   "b": 20,
+   "html": "Comment your daily habit. I'll do the math.",
+   "size": 62,
+   "hit": false
+  }
+ ],
+ "foot": "Assumes $6 every day, no price changes, no interest. Education only, not financial advice."
+}

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:M;src:local('Montserrat');font-weight:100 900}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0e1424}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Montserrat,Inter,sans-serif;color:#fff}
+#bg{position:absolute;inset:0}
+.abs{position:absolute}
+#tag{position:absolute;left:70px;top:250px;padding:12px 26px;border-radius:40px;font-weight:800;font-size:30px;letter-spacing:3px}
+#beats{position:absolute;left:70px;right:170px;top:1160px;height:300px;display:flex;align-items:center;justify-content:center;text-align:center}
+.beat{position:absolute;left:0;right:0;font-weight:800;line-height:1.12;text-wrap:balance}
+.beat b{color:var(--acc)} .beat i{font-style:normal;color:#ffcf4a} .beat u{text-decoration:none;color:#ff6b6b}
+#foot{position:absolute;left:70px;right:170px;top:1452px;font-size:24px;color:#8fa0c4;font-weight:600;text-align:center;line-height:1.25}
+#vis{position:absolute;left:0;top:0;width:1080px;height:1920px}
+</style></head>
+<body><div id="stage"><svg id="bg" width="1080" height="1920"></svg><div id="vis"></div><div id="tag"></div><div id="beats"></div><div id="foot"></div></div>
+<script>
+let SPEC=null, F=null;
+const $=s=>document.querySelector(s);
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const lerp=(a,b,k)=>a+(b-a)*k;
+const eo=k=>1-Math.pow(1-clamp(k),3);           // ease out
+const eio=k=>{k=clamp(k);return k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2};
+const prog=(t,a,b)=>clamp((t-a)/(b-a));
+const money=(v,d=0)=>'$'+Number(v).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const NS='http://www.w3.org/2000/svg';
+function el(tag,attrs={},parent){const e=document.createElementNS(NS,tag);for(const k in attrs)e.setAttribute(k,attrs[k]);if(parent)parent.appendChild(e);return e}
+function div(cls,css,parent,html=''){const d=document.createElement('div');d.className=cls;d.style.cssText=css;d.innerHTML=html;(parent||$('#vis')).appendChild(d);return d}
+
+function preload(){
+  const th=SPEC.theme;
+  document.documentElement.style.setProperty('--acc',th.acc);
+  const bg=$('#bg');
+  const g=el('linearGradient',{id:'g',x1:0,y1:0,x2:.3,y2:1},el('defs',{},bg));
+  el('stop',{offset:0,'stop-color':th.bg1},g);el('stop',{offset:1,'stop-color':th.bg2},g);
+  el('rect',{width:1080,height:1920,fill:'url(#g)'},bg);
+  const p=el('pattern',{id:'grid',width:60,height:60,patternUnits:'userSpaceOnUse'},bg.querySelector('defs'));
+  el('path',{d:'M60 0H0V60',fill:'none',stroke:th.grid,'stroke-width':1.5},p);
+  window.GRID=el('rect',{x:-60,y:-60,width:1200,height:2040,fill:'url(#grid)',opacity:.5},bg);
+  const tag=$('#tag');tag.textContent=SPEC.tag;tag.style.background=th.acc;tag.style.color=th.bg1;
+  $('#foot').innerHTML=SPEC.foot||'';
+  for(const B of SPEC.beats){const d=div('beat',`font-size:${B.size||78}px;opacity:0`,$('#beats'),B.html);B.el=d}
+  SCENES[SPEC.scene].init();
+}
+function render(t){
+  GRID.setAttribute('transform',`translate(${(t*6)%60},${(t*14)%60})`);
+  for(const B of SPEC.beats){
+    const a=B.a,b=B.b,inK=a<=0?1:eo(prog(t,a,a+.22)),outK=prog(t,b-.14,b);
+    const on=t>=a&&t<b;
+    B.el.style.opacity=on?(inK*(1-outK)):0;
+    B.el.style.transform=`translateY(${(1-inK)*30}px) scale(${.9+.1*inK})`;
+  }
+  SCENES[SPEC.scene].draw(t);
+}
+
+/* ---------------- scenes ---------------- */
+const SCENES={};
+
+/* 1. Real Cost: odometer number + a field of cups (dots) that fills as the time unit grows */
+SCENES.coffee={init(){
+  this.num=div('abs','left:0;right:0;top:430px;text-align:center;font-weight:900;font-size:210px;letter-spacing:-4px;color:var(--acc)');
+  this.lab=div('abs','left:0;right:0;top:665px;text-align:center;font-weight:700;font-size:52px;color:#c9d4ec');
+  const s=el('svg',{width:1080,height:460},null);s.style.cssText='position:absolute;left:0;top:760px';$('#vis').appendChild(s);
+  this.dots=[];const cols=73,rows=50,cw=11.2,x0=540-cols*cw/2;
+  for(let i=0;i<3650;i++){const c=i%cols,r=Math.floor(i/cols);this.dots.push(el('circle',{cx:x0+c*cw+5,cy:20+r*7.9,r:3.3,fill:'#ffcf4a',opacity:0},s))}
+  this.steps=SPEC.steps;
+ },draw(t){
+  let v=this.steps[0].v,lab=this.steps[0].lab,n=this.steps[0].n;
+  for(let i=1;i<this.steps.length;i++){const S=this.steps[i],P=this.steps[i-1];
+    if(t>=S.at){const k=eio(prog(t,S.at,S.at+S.dur));v=lerp(P.v,S.v,k);n=Math.round(lerp(P.n,S.n,k));lab=S.lab}}
+  this.num.textContent=money(Math.round(v));this.lab.textContent=lab;
+  this.dots.forEach((d,i)=>d.setAttribute('opacity',i<n?.95:.07));
+ }};
+
+/* 2. Credit card: balance line drawn month by month, then a faster line for $100/mo */
+SCENES.cc={init(){
+  const s=el('svg',{width:1080,height:760});s.style.cssText='position:absolute;left:0;top:400px';$('#vis').appendChild(s);this.s=s;
+  this.X0=150;this.X1=900;this.Y0=80;this.Y1=600;const H=F.cc.hist,N=(H.length-1)*3;this.N=N;
+  for(let y=0;y<=12;y+=2){const x=this.X0+(this.X1-this.X0)*(y*12/N);el('line',{x1:x,x2:x,y1:this.Y0,y2:this.Y1,stroke:'#2a3b63','stroke-width':2},s);
+    const tx=el('text',{x,y:this.Y1+50,fill:'#8fa0c4','font-size':30,'font-weight':700,'text-anchor':'middle'},s);tx.textContent=y+'y'}
+  [0,1000,2000].forEach(v=>{const y=this.yv(v);el('line',{x1:this.X0,x2:this.X1,y1:y,y2:y,stroke:'#2a3b63','stroke-width':2},s);
+    const tx=el('text',{x:this.X0-18,y:y+10,fill:'#8fa0c4','font-size':30,'font-weight':700,'text-anchor':'end'},s);tx.textContent=v?('$'+v/1000+'k'):'$0'});
+  this.l1=el('polyline',{fill:'none',stroke:'#ff6b6b','stroke-width':9,'stroke-linejoin':'round','stroke-linecap':'round'},s);
+  this.l2=el('polyline',{fill:'none',stroke:'#3ddc97','stroke-width':9,'stroke-linejoin':'round','stroke-linecap':'round'},s);
+  this.dot=el('circle',{r:16,fill:'#ff6b6b'},s);
+  this.big=div('abs','left:0;right:0;top:1060px;text-align:center;font-weight:900;font-size:64px;color:#ff6b6b');
+ },yv(v){return this.Y1-(this.Y1-this.Y0)*v/2000},
+ pts(H,k){const n=Math.max(1,Math.floor((H.length-1)*k)),out=[];for(let i=0;i<=n;i++)out.push(`${this.X0+(this.X1-this.X0)*(i*3/this.N)},${this.yv(H[i])}`);return out},
+ draw(t){const A=SPEC.drawA,B=SPEC.drawB;
+  const k1=prog(t,A[0],A[1]),p1=this.pts(F.cc.hist,k1);this.l1.setAttribute('points',p1.join(' '));
+  const last=p1[p1.length-1].split(',');this.dot.setAttribute('cx',last[0]);this.dot.setAttribute('cy',last[1]);
+  const mo=Math.round(k1*F.cc.months);this.big.innerHTML=t<A[0]?'':(k1<1?`Month ${mo}`:`${F.cc.months} months`);
+  this.big.style.color='#ff6b6b';
+  const k2=prog(t,B[0],B[1]);this.l2.setAttribute('points',k2>0?this.pts(F.cc.hist100,k2).join(' '):'');
+  if(t>=B[0]){this.big.innerHTML=`<span style="color:#ff6b6b">${F.cc.months} mo</span> &nbsp;vs&nbsp; <span style="color:#3ddc97">${Math.round(k2*F.cc.m100)||0} mo</span>`}
+ }};
+
+/* 3. Raise myth: column of taxable income by bracket; zooms in on the 22% line for the raise */
+SCENES.raise={init(){
+  const s=el('svg',{width:1080,height:760});s.style.cssText='position:absolute;left:0;top:380px';$('#vis').appendChild(s);this.s=s;
+  this.bx=330;this.bw=300;this.base=700;this.sc=600/52000;this.ly=this.base-50400*this.sc;
+  const cp=el('clipPath',{id:'cp'},el('defs',{},s));el('rect',{x:0,y:90,width:1080,height:620},cp);
+  const wrap=el('g',{'clip-path':'url(#cp)'},s);this.G=el('g',{},wrap);
+  const segs=[[0,12400,'#3a7bd5','10%'],[12400,50400,'#3ddc97','12%'],[50400,52000,'#ff6b6b','22%']];
+  this.lbl=[];
+  this.r=segs.map(([lo,hi,c,l])=>{const y=this.base-hi*this.sc,h=(hi-lo)*this.sc;
+    el('rect',{x:this.bx,y,width:this.bw,height:h,fill:c,opacity:.16},this.G);
+    const fill=el('rect',{x:this.bx,y:this.base-lo*this.sc,width:this.bw,height:0,fill:c},this.G);
+    const tx=el('text',{x:this.bx-24,y:y+Math.min(h,120)/2+14,fill:c,'font-size':40,'font-weight':900,'text-anchor':'end'},s);tx.textContent=l;this.lbl.push(tx);
+    return {lo,hi,fill}});
+  this.ln=el('line',{x1:this.bx-10,x2:this.bx+this.bw+40,y1:this.ly,y2:this.ly,stroke:'#fff','stroke-width':4,'stroke-dasharray':'14 10'},s);
+  const lt=this.lt=el('text',{x:this.bx+this.bw+52,y:this.ly+12,fill:'#fff','font-size':34,'font-weight':800},s);lt.textContent='$50,400';
+  this.z22=el('text',{x:this.bx-24,y:this.ly-40,fill:'#ff6b6b','font-size':48,'font-weight':900,'text-anchor':'end',opacity:0},s);this.z22.textContent='22%';
+  this.z12=el('text',{x:this.bx-24,y:this.ly+80,fill:'#3ddc97','font-size':48,'font-weight':900,'text-anchor':'end',opacity:0},s);this.z12.textContent='12%';
+  this.zm=el('text',{x:this.bx+this.bw/2,y:this.base-10,fill:'#c9d4ec','font-size':30,'font-weight':700,'text-anchor':'middle',opacity:0},s);this.zm.textContent='zoomed in';
+  this.val=el('text',{x:540,y:50,fill:'#c9d4ec','font-size':44,'font-weight':800,'text-anchor':'middle'},s);
+  this.arrow=el('text',{x:this.bx+this.bw+52,y:this.ly-50,fill:'#ff6b6b','font-size':38,'font-weight':900,opacity:0},s);this.arrow.textContent='only this $500';
+ },draw(t){const S=SPEC.fill;let v=0;
+  if(t>=S[0])v=lerp(0,F.raise.taxable_a,eio(prog(t,S[0],S[1])));
+  if(t>=S[2])v=lerp(F.raise.taxable_a,F.raise.taxable_b,eio(prog(t,S[2]+.5,S[3])));
+  for(const R of this.r){const h=clamp(v-R.lo,0,R.hi-R.lo)*this.sc;R.fill.setAttribute('y',this.base-R.lo*this.sc-h);R.fill.setAttribute('height',h)}
+  const zk=eio(prog(t,S[2],S[2]+.6)),Z=1+11*zk,Ly=lerp(this.ly,400,zk);
+  this.G.setAttribute('transform',`translate(0,${Ly}) scale(1,${Z}) translate(0,${-this.ly})`);
+  this.ln.setAttribute('y1',Ly);this.ln.setAttribute('y2',Ly);this.lt.setAttribute('y',Ly+12);
+  this.z22.setAttribute('y',Ly-40);this.z12.setAttribute('y',Ly+80);this.arrow.setAttribute('y',Ly-90);
+  this.lbl.forEach(x=>x.setAttribute('opacity',1-zk));[this.z22,this.z12,this.zm].forEach(x=>x.setAttribute('opacity',zk));
+  this.val.textContent=v?`taxed: ${money(Math.round(v))}`:'';
+  this.arrow.setAttribute('opacity',eo(prog(t,S[3],S[3]+.4)));
+ }};
+
+/* 4. Paycheck: one bar that splits into where the money goes */
+SCENES.pay={init(){
+  const P=F.pay;this.parts=[['Federal income tax',P.fed,'#ff6b6b'],['Social Security',P.ss,'#ffcf4a'],['Medicare',P.med,'#3a7bd5'],['You keep',P.keep,'#3ddc97']];
+  this.head=div('abs','left:0;right:0;top:420px;text-align:center;font-weight:900;font-size:120px','');
+  this.sub=div('abs','left:0;right:0;top:565px;text-align:center;font-weight:700;font-size:44px;color:#c9d4ec','');
+  this.bar=div('abs','left:90px;width:820px;top:660px;height:110px;border-radius:22px;overflow:hidden;display:flex;background:#22304f','');
+  this.seg=this.parts.map(p=>div('', `height:100%;width:0;background:${p[2]}`,this.bar));
+  this.rows=this.parts.map((p,i)=>div('abs',`left:90px;width:820px;top:${810+i*82}px;display:flex;justify-content:space-between;font-size:46px;font-weight:800;opacity:0`,null,
+     `<span style="color:${p[2]}">${p[0]}</span><span>${money(p[1],2)}</span>`));
+ },draw(t){const S=SPEC.split,P=F.pay;
+  if(t<S[0]){this.head.textContent='$20/hr';this.sub.textContent='full time'}else{this.head.textContent=money(Math.round(lerp(0,P.gross,eio(prog(t,S[0],S[0]+1.2)))));this.sub.textContent='$20/hr × 40 hrs × 52 weeks'}
+  let acc=0;this.parts.forEach((p,i)=>{const k=eio(prog(t,S[1]+i*S[2],S[1]+i*S[2]+.5));
+    this.seg[i].style.width=(i===3?(t<S[1]+3*S[2]?0:k):k)*p[1]/P.gross*100+'%';this.rows[i].style.opacity=k;});
+  if(t<S[1]){this.seg.forEach(s=>s.style.width='0');}
+ }};
+
+/* 5. Student loan: 120 month dots + principal vs interest bars, then the +$100 version */
+SCENES.loan={init(){
+  const s=el('svg',{width:1080,height:760});s.style.cssText='position:absolute;left:0;top:390px';$('#vis').appendChild(s);this.s=s;
+  this.d=[];for(let i=0;i<120;i++){const c=i%12,r=Math.floor(i/12);this.d.push(el('rect',{x:186+c*58,y:10+r*40,width:44,height:28,rx:7,fill:'#3a7bd5',opacity:.12},s))}
+  const yl=el('text',{x:150,y:32,fill:'#8fa0c4','font-size':26,'font-weight':700,'text-anchor':'end'},s);yl.textContent='yr 1';
+  const yl2=el('text',{x:150,y:32+9*40,fill:'#8fa0c4','font-size':26,'font-weight':700,'text-anchor':'end'},s);yl2.textContent='yr 10';
+  this.cap=div('abs','left:0;right:0;top:820px;text-align:center;font-weight:800;font-size:46px;color:#c9d4ec','');
+  this.b1=div('abs','left:140px;top:900px;height:70px;border-radius:14px;background:#3a7bd5;width:0','');
+  this.b2=div('abs','left:140px;top:990px;height:70px;border-radius:14px;background:#ff6b6b;width:0','');
+  this.t1=div('abs','left:150px;top:907px;font-size:40px;font-weight:900;color:#0e1424;white-space:nowrap','');
+  this.t2=div('abs','left:150px;top:997px;font-size:40px;font-weight:900;color:#fff;white-space:nowrap','');
+ },draw(t){const S=SPEC.tl,L=F.loan,sc=620/25000;
+  const extra=t>=S[3];const N=extra?L.m_extra:120;
+  const k=extra?eio(prog(t,S[3],S[3]+1.6)):eio(prog(t,S[0],S[1]));const n=Math.round(k*N);
+  this.d.forEach((r,i)=>{r.setAttribute('opacity',i<n?.95:.12);r.setAttribute('fill',extra?'#3ddc97':'#3a7bd5')});
+  this.cap.innerHTML=t<S[0]?'':(extra?`${money(L.pay+100,2)}/mo → done in ${Math.round(k*L.m_extra)} months`:`${money(L.pay,2)}/mo × ${n} months`);
+  const kb=eo(prog(t,S[2],S[2]+.8));const I=extra?lerp(L.interest,L.interest_extra,eio(prog(t,S[3]+1.6,S[3]+2.4))):L.interest;
+  this.b1.style.width=25000*sc*kb+'px';this.b2.style.width=I*sc*kb+'px';
+  this.t1.textContent=kb>.6?'Borrowed $25,000':'';this.t2.textContent=kb>.6?('Interest '+money(Math.round(I))):'';this.t2.style.left=(140+I*sc*kb+20)+'px';
+ }};
+
+/* 6. Subscriptions: cards drop into a stack, total counts up, then hours of work */
+SCENES.subs={init(){
+  const items=SPEC.items;this.cards=items.map((it,i)=>div('abs',`left:150px;width:700px;top:${400+i*118}px;height:98px;border-radius:22px;background:#1c2a4a;border:3px solid ${it.c};display:flex;align-items:center;justify-content:space-between;padding:0 36px;box-sizing:border-box;font-size:42px;font-weight:800;opacity:0`,null,
+     `<span>${it.name}</span><span style="color:${it.c}">${money(it.p,2)}</span>`));
+  this.tot=div('abs','left:0;right:0;top:900px;text-align:center;font-weight:900;font-size:120px;color:var(--acc)','');
+  this.lab=div('abs','left:0;right:0;top:1040px;text-align:center;font-weight:700;font-size:46px;color:#c9d4ec','');
+ },draw(t){const S=SPEC.tl,Fs=F.subs;
+  this.cards.forEach((c,i)=>{const k=t<=0&&i===0?1:eo(prog(t,S[0]+i*S[1],S[0]+i*S[1]+.35));c.style.opacity=k;c.style.transform=`translateY(${(1-k)*-80}px)`});
+  let v=0,lab='';const ks=SPEC.items.length;
+  for(let i=0;i<ks;i++)if(t>=S[0]+i*S[1]+(i?.2:0))v+=SPEC.items[i].p;
+  if(t>=S[0])lab='per month';
+  if(t>=S[2]){v=lerp(Fs.month,Fs.year,eio(prog(t,S[2],S[2]+1.2)));lab='per year'}
+  if(t>=S[3]){this.tot.textContent=Math.round(lerp(0,Fs.hours,eio(prog(t,S[3],S[3]+1))))+' hours';this.lab.textContent='of work at $15/hr (before tax)';return}
+  this.tot.textContent=v?money(v,2):'';this.lab.textContent=lab;
+ }};
+</script></body></html>
