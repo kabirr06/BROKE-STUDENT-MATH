@@ -130,5 +130,17 @@
  {
   "name": "bsm33_stacked_discount_myth",
   "voice": "bf_alice"
+ },
+ {
+  "name": "bsm34_credit_score_explained",
+  "voice": "af_sarah"
+ },
+ {
+  "name": "bsm35_inflation_explained",
+  "voice": "bm_fable"
+ },
+ {
+  "name": "bsm36_phone_upgrade_math",
+  "voice": "af_jessica"
  }
 ]

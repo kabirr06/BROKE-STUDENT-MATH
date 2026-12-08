@@ -1,0 +1,27 @@
+[
+ {
+  "text": "A new phone costs about eleven hundred dollars.",
+  "start": 0.0,
+  "end": 3.25
+ },
+ {
+  "text": "Split over thirty-six months, it feels like only thirty dollars a month.",
+  "start": 3.67,
+  "end": 7.92
+ },
+ {
+  "text": "Upgrade every two years for eight years, and that's about forty-four hundred dollars.",
+  "start": 8.34,
+  "end": 12.915
+ },
+ {
+  "text": "Upgrade every four years instead? About twenty-two hundred.",
+  "start": 13.335,
+  "end": 16.91
+ },
+ {
+  "text": "Same eight years, twenty-two hundred dollars kept, just by waiting. So next time you want an upgrade, remember,",
+  "start": 17.33,
+  "end": 23.38
+ }
+]
