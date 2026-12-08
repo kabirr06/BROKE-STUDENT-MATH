@@ -1,0 +1,17 @@
+{
+ "name": "bsm15_car_loan_real_cost",
+ "voice": "auto",
+ "tone": [
+  "explainer",
+  "calm"
+ ],
+ "speed": 1.08,
+ "gap": 0.42,
+ "lines": [
+  "A thirty-thousand-dollar car loan.",
+  "At seven point five four percent for five years, that's about six hundred and two dollars a month.",
+  "You pay back around thirty-six thousand, one hundred.",
+  "Over six thousand dollars of that is interest.",
+  "And that's before insurance, gas and repairs. All on top of"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "name": "bsm15_car_loan_real_cost",
+ "theme": {
+  "acc": "#5aa9ff",
+  "bg1": "#0b1426",
+  "bg2": "#102544",
+  "grid": "#1a3156"
+ },
+ "tag": "WHERE IT GOES #5",
+ "bpm": 92,
+ "chords": [
+  [
+   55,
+   59,
+   62
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "gears",
+  "turns": 2,
+  "bg": "#0b1426",
+  "cols": [
+   "#5aa9ff",
+   "#3ddc97",
+   "#ffcf4a",
+   "#ff6b6b"
+  ]
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 30000,
+   "fmt": "money",
+   "label": "car loan"
+  },
+  {
+   "at": 3.2,
+   "num": 601.71,
+   "fmt": "cents",
+   "suffix": "/mo",
+   "color": "#5aa9ff",
+   "label": "7.54% for 60 months"
+  },
+  {
+   "at": 6.8,
+   "num": 36103,
+   "fmt": "money",
+   "color": "#ffcf4a",
+   "label": "total paid back",
+   "max": 36103,
+   "bars": [
+    {
+     "name": "Borrowed",
+     "val": 30000,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "Interest",
+     "val": 6103,
+     "color": "#ff6b6b"
+    }
+   ]
+  },
+  {
+   "at": 10.4,
+   "num": 6103,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "just interest"
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "A <b>$30,000</b> car loan.",
+   "size": 66,
+   "hit": false
+  },
+  {
+   "a": 3.2,
+   "b": 6.6,
+   "html": "At 7.54% for 5 years: <b>$601.71</b> a month.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.2,
+   "html": "You pay back <i>$36,103</i>.",
+   "size": 60,
+   "hit": true
+  },
+  {
+   "a": 10.4,
+   "b": 13.8,
+   "html": "<u>$6,103</u> of that is interest.",
+   "size": 60,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.4,
+   "html": "And that's before insurance, gas and repairs, on top of...",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Avg 60-month new car rate 7.54% at commercial banks (Federal Reserve G.19, Q3 2026). Example loan. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

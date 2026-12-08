@@ -157,6 +157,48 @@
    "hrs15": 105,
    "hrs_mw": 217,
    "two": 3140
+  },
+  "hourly": {
+   "wage": 25,
+   "quick": 50000,
+   "exact": 52000,
+   "hours": 2080
+  },
+  "double": {
+   "apr": 22.36,
+   "rule72": 3.2,
+   "exact_years": 3.1,
+   "start": 1000,
+   "x2": 2000,
+   "x4": 4000,
+   "x4_years": 6.3
+  },
+  "car": {
+   "P": 30000,
+   "rate": 7.54,
+   "pay": 601.71,
+   "total": 36103,
+   "interest": 6103
+  },
+  "lunch": {
+   "out": 15,
+   "home": 5,
+   "week": 75,
+   "weeks": 50,
+   "year": 3750,
+   "home_year": 1250,
+   "diff": 2500
+  },
+  "inschool": {
+   "P": 5500,
+   "rate": 6.52,
+   "years": 4.5,
+   "interest": 1613.7
+  },
+  "earn": {
+   "spend": 100,
+   "keep_c": 80,
+   "earn": 124.46
   }
  },
  "sources": {
@@ -203,6 +245,14 @@
   "cb_books": [
    "College Board Trends in College Pricing 2025: books and supplies average $1,570/yr at public two-year colleges (2025-26)",
    "https://www.ccdaily.com/2025/11/community-college-sticker-price-up-2-7/"
+  ],
+  "fed_car": [
+   "Federal Reserve G.19: 60-month new car loan rate at commercial banks, 2026 Q3: 7.54%",
+   "https://www.federalreserve.gov/releases/g19/HIST/cc_hist_tc_levels.html"
+  ],
+  "fsa_sub": [
+   "Federal Student Aid: subsidized loans are not charged interest in school or during the 6-month grace period; unsubsidized loans are",
+   "https://studentaid.gov/articles/subsidized-vs-unsubsidized-loans/"
   ],
   "spotify": [
    "Spotify US Premium Individual $12.99/mo (2026 price)",

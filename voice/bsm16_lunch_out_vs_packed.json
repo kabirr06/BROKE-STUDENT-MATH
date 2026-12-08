@@ -1,0 +1,17 @@
+{
+ "name": "bsm16_lunch_out_vs_packed",
+ "voice": "auto",
+ "tone": [
+  "relatable",
+  "casual"
+ ],
+ "speed": 1.08,
+ "gap": 0.42,
+ "lines": [
+  "Fifteen dollars, five days a week.",
+  "That's seventy-five dollars a week on lunch.",
+  "About three thousand, seven hundred fifty a year.",
+  "Pack it for about five dollars, and it's twelve fifty.",
+  "That's a twenty-five-hundred-dollar difference, just from"
+ ]
+}

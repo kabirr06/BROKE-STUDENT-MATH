@@ -1,0 +1,135 @@
+{
+ "name": "bsm14_credit_card_debt_doubles",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "MYTH VS MATH #4",
+ "bpm": 84,
+ "chords": [
+  [
+   52,
+   55,
+   59
+  ],
+  [
+   48,
+   52,
+   55
+  ]
+ ],
+ "loop": {
+  "kind": "squares",
+  "steps": 8,
+  "pal": [
+   "#2a1426",
+   "#ff6b6b",
+   "#160f1c",
+   "#ffcf4a"
+  ]
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 3.1,
+   "fmt": "raw1",
+   "suffix": " years",
+   "color": "#ff6b6b",
+   "label": "for card debt to double at 22.36%"
+  },
+  {
+   "at": 3.6,
+   "text": "72 \u00f7 22.36",
+   "label": "the rule of 72 \u2248 3.2 years"
+  },
+  {
+   "at": 7.2,
+   "num": 2000,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "$1,000 becomes...",
+   "max": 4000,
+   "bars": [
+    {
+     "name": "Start",
+     "val": 1000,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "~3 years",
+     "val": 2000,
+     "color": "#ff6b6b"
+    }
+   ]
+  },
+  {
+   "at": 10.6,
+   "num": 4000,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "...in about 6.3 years",
+   "max": 4000,
+   "bars": [
+    {
+     "name": "Start",
+     "val": 1000,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "~3 years",
+     "val": 2000,
+     "color": "#ff6b6b"
+    },
+    {
+     "name": "~6 years",
+     "val": 4000,
+     "color": "#ff6b6b"
+    }
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.4,
+   "html": "At 22% interest, card debt <u>doubles</u> in about 3 years.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.6,
+   "b": 7.0,
+   "html": "That's the rule of 72: 72 divided by the rate.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.2,
+   "b": 10.4,
+   "html": "<b>$1,000</b> becomes <u>$2,000</u>...",
+   "size": 62,
+   "hit": false
+  },
+  {
+   "a": 10.6,
+   "b": 14.0,
+   "html": "...then <u>$4,000</u>, in about 6.3 years.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 14.2,
+   "b": 17.6,
+   "html": "If the balance just sits there, it keeps going, because...",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Avg APR 22.36% (Federal Reserve G.19, Q3 2026), monthly compounding, no payments or fees. Hypothetical. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

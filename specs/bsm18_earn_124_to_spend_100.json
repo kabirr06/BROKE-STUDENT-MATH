@@ -1,0 +1,123 @@
+{
+ "name": "bsm18_earn_124_to_spend_100",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "MYTH VS MATH #5",
+ "bpm": 98,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#130f24",
+  "hue": 250,
+  "cycles": 5
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 124.46,
+   "fmt": "cents",
+   "color": "#ffcf4a",
+   "label": "earned, to spend $100"
+  },
+  {
+   "at": 3.4,
+   "num": 12,
+   "fmt": "pct",
+   "label": "federal tax (12% bracket)"
+  },
+  {
+   "at": 6.8,
+   "num": 7.65,
+   "fmt": "raw2",
+   "suffix": "%",
+   "label": "payroll tax (FICA)"
+  },
+  {
+   "at": 10.0,
+   "num": 80,
+   "fmt": "int",
+   "suffix": "\u00a2",
+   "color": "#3ddc97",
+   "label": "kept from each extra dollar",
+   "max": 100,
+   "bars": [
+    {
+     "name": "You keep",
+     "val": 80.35,
+     "color": "#3ddc97",
+     "fmt": "raw1"
+    },
+    {
+     "name": "Taxes",
+     "val": 19.65,
+     "color": "#ff6b6b",
+     "fmt": "raw1"
+    }
+   ]
+  },
+  {
+   "at": 13.4,
+   "num": 124.46,
+   "fmt": "cents",
+   "color": "#ffcf4a",
+   "label": "earned, to spend $100"
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.2,
+   "html": "To spend <b>$100</b>, you have to earn about <i>$124</i>.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "In the 12% bracket, federal tax takes 12 cents of each extra dollar.",
+   "size": 50,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 9.8,
+   "html": "Payroll tax takes another <u>7.65</u> cents.",
+   "size": 58,
+   "hit": false
+  },
+  {
+   "a": 10.0,
+   "b": 13.2,
+   "html": "So you keep about <b>80 cents</b> of every dollar.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 13.4,
+   "b": 17.0,
+   "html": "Which means that $100 purchase really costs you more, because...",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "2026 federal 12% bracket + 7.65% FICA (IRS, SSA). State tax not included. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

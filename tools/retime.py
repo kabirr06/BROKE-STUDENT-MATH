@@ -8,7 +8,9 @@ T = json.load(open(os.path.join('audio', sp['name'] + '.timings.json')))
 B = sp['beats']; assert len(T) == len(B), 'one narration line per on-screen line'
 old = [b['a'] for b in B] + [sp.get('duration_unvoiced', sp['duration'])]
 new = [0.0] + [round(x['start'], 3) for x in T[1:]]
-D = round(T[-1]['end'] + 1.4, 2); new.append(D)
+D = round(T[-1]['end'] + (0.42 if sp.get('seamless') else 1.4), 2)
+if sp.get('seamless'): D = round(round(D * 30) / 30, 4)
+new.append(D)
 def w(t):
     for i in range(len(old) - 1):
         if t <= old[i + 1] or i == len(old) - 2:
@@ -34,5 +36,9 @@ if sc == 'splitnum':
     for st in sp['states'][1:]:
         if 'dur' in st: st['dur'] = dur(st['at'], st['dur'])
         st['at'] = w(st['at'])
+if sp.get('seamless') and sc == 'splitnum':
+    back = dict(sp['states'][0]); back['at'] = round(D - .75, 3); back['dur'] = .6
+    sp['states'] = [x for x in sp['states'] if not x.get('back')] + [dict(back, back=True)]
+    if 'counters' in sp: sp['counters'].append([round(D - .75, 3), round(D - .15, 3)])
 sp['voiced'] = True
 json.dump(sp, open(p, 'w'), indent=1); print(sp['name'], 'duration', D)

@@ -1,0 +1,17 @@
+{
+ "name": "bsm13_hourly_to_salary_trick",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "confident"
+ ],
+ "speed": 1.08,
+ "gap": 0.42,
+ "lines": [
+  "Double it, and add three zeros.",
+  "That's how you turn an hourly wage into a yearly salary.",
+  "Twenty-five dollars an hour? About fifty thousand a year.",
+  "Full time is two thousand eighty hours, so it's really fifty-two thousand.",
+  "That's before tax. So next time you see an hourly wage, just"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "bsm14_credit_card_debt_doubles",
+ "voice": "auto",
+ "tone": [
+  "warning",
+  "deep"
+ ],
+ "speed": 1.08,
+ "gap": 0.42,
+ "lines": [
+  "At twenty-two percent interest, credit card debt doubles in about three years.",
+  "That's the rule of seventy-two. Seventy-two, divided by the interest rate.",
+  "A thousand dollars becomes two thousand.",
+  "Then four thousand, in about six years.",
+  "If the balance just sits there, it keeps going. Because"
+ ]
+}

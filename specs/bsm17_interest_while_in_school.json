@@ -1,0 +1,117 @@
+{
+ "name": "bsm17_interest_while_in_school",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0a1a1d",
+  "bg2": "#0f2d30",
+  "grid": "#18403f"
+ },
+ "tag": "WHERE IT GOES #6",
+ "bpm": 90,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ]
+ ],
+ "loop": {
+  "kind": "runloop",
+  "seed": 61,
+  "sky1": "#0d2a33",
+  "sky2": "#1d5a5a",
+  "hill": "#123f44",
+  "lava": "#ff6b6b",
+  "plat": "#1c2f3e",
+  "top": "#3ddc97",
+  "body": "#5aa9ff"
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 0,
+   "fmt": "cents",
+   "label": "payments made so far"
+  },
+  {
+   "at": 3.6,
+   "num": 5500,
+   "fmt": "money",
+   "label": "unsubsidized loan at 6.52%"
+  },
+  {
+   "at": 7.2,
+   "num": 4.5,
+   "fmt": "raw1",
+   "suffix": " years",
+   "label": "4 years of school + 6-month grace"
+  },
+  {
+   "at": 10.6,
+   "num": 1613.7,
+   "fmt": "cents",
+   "color": "#ff6b6b",
+   "label": "interest built up before payment 1",
+   "max": 7200,
+   "bars": [
+    {
+     "name": "Borrowed",
+     "val": 5500,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "Interest",
+     "val": 1613.7,
+     "color": "#ff6b6b"
+    }
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.4,
+   "html": "Your student loan charges interest before you pay a <u>cent</u>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 3.6,
+   "b": 7.0,
+   "html": "Take a <b>$5,500</b> unsubsidized loan at <b>6.52%</b>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.2,
+   "b": 10.4,
+   "html": "Four years of school, plus a six-month grace period...",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 10.6,
+   "b": 14.0,
+   "html": "...and it builds up about <u>$1,614</u> in interest.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 14.2,
+   "b": 18.0,
+   "html": "Subsidized loans don't do this in school. Unsubsidized ones do. Which means...",
+   "size": 50,
+   "hit": false
+  }
+ ],
+ "foot": "2026-27 undergrad rate 6.52%; simple interest over 4.5 years (Federal Student Aid). Example loan. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

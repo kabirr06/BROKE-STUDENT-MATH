@@ -1,0 +1,121 @@
+{
+ "name": "bsm16_lunch_out_vs_packed",
+ "theme": {
+  "acc": "#ffcf4a",
+  "bg1": "#14130c",
+  "bg2": "#2a2410",
+  "grid": "#3a3218"
+ },
+ "tag": "REAL COST #5",
+ "bpm": 100,
+ "chords": [
+  [
+   60,
+   64,
+   67
+  ],
+  [
+   57,
+   60,
+   64
+  ]
+ ],
+ "loop": {
+  "kind": "rollcircle",
+  "bg": "#14130c",
+  "hue": 30,
+  "n": 14,
+  "cycles": 6
+ },
+ "states": [
+  {
+   "at": 0,
+   "num": 15,
+   "fmt": "money",
+   "suffix": " \u00d7 5",
+   "label": "lunch out, every work day"
+  },
+  {
+   "at": 3.0,
+   "num": 75,
+   "fmt": "money",
+   "label": "per week"
+  },
+  {
+   "at": 6.2,
+   "num": 3750,
+   "fmt": "money",
+   "color": "#ffcf4a",
+   "label": "per year (50 work weeks)"
+  },
+  {
+   "at": 9.6,
+   "num": 1250,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "packed at ~$5 a day",
+   "max": 3750,
+   "bars": [
+    {
+     "name": "Eating out",
+     "val": 3750,
+     "color": "#ffcf4a"
+    },
+    {
+     "name": "Packed",
+     "val": 1250,
+     "color": "#3ddc97"
+    }
+   ]
+  },
+  {
+   "at": 13.0,
+   "num": 2500,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "the difference"
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 2.8,
+   "html": "<b>$15</b>, five days a week.",
+   "size": 64,
+   "hit": false
+  },
+  {
+   "a": 3.0,
+   "b": 6.0,
+   "html": "That's <b>$75</b> a week on lunch.",
+   "size": 62,
+   "hit": false
+  },
+  {
+   "a": 6.2,
+   "b": 9.4,
+   "html": "About <i>$3,750</i> a year.",
+   "size": 62,
+   "hit": true
+  },
+  {
+   "a": 9.6,
+   "b": 12.8,
+   "html": "Pack it for about $5, and it's <b>$1,250</b>.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 13.0,
+   "b": 16.6,
+   "html": "That's a <b>$2,500</b> difference, just from...",
+   "size": 58,
+   "hit": true
+  }
+ ],
+ "foot": "Example prices: $15 lunch out vs ~$5 packed, 5 days a week, 50 weeks. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

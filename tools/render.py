@@ -12,7 +12,10 @@ FACTS = json.load(open(os.path.join(ROOT, 'specs/facts.json')))['facts']
 
 
 def synth(spec, path, voice=None):
-    D = spec['duration']; n = int(D * SR); out = np.zeros(n)
+    D = spec['duration']; n = int(D * SR); seam = spec.get('seamless'); pad = int(2.5 * SR) if seam else 0
+    if seam:  # fit a whole, even number of bars into the video so the music loops cleanly
+        bar0 = 240 / spec['bpm']; nb = max(2, int(round(D / bar0 / 2)) * 2); spec = dict(spec, bpm=240 * nb / D)
+    n_out = n; n = n + pad; out = np.zeros(n)
     rng = np.random.default_rng(abs(hash(spec['name'])) % 2**32)
     def add(at, sig, g=1.0):
         i = int(at * SR)
@@ -52,14 +55,17 @@ def synth(spec, path, voice=None):
     sfx = out.copy()
     duck = np.ones(n)
     if voice is not None:
-        v = np.zeros(n); v[:min(n, len(voice))] = voice[:n]
+        v = np.zeros(n); m_ = min(n, len(voice)); v[:m_] = voice[:m_]
         lvl = np.convolve(np.abs(v), np.ones(4410) / 4410, mode='same')
         duck = 1 - .6 * np.clip(lvl / (lvl.max() + 1e-9) * 4, 0, 1)
         mix = music * duck * .8 + sfx * .7 + v * 1.0
     else:
         mix = music + sfx
+    if seam:  # wrap the tail that runs past the end back onto the start, then cut to length
+        mix[:pad] += mix[n_out:n_out + pad]; mix = mix[:n_out]
     mix = mix / max(1e-9, np.max(np.abs(mix))) * .9
-    fade = int(.3 * SR); mix[:int(.02 * SR)] *= np.linspace(0, 1, int(.02 * SR)); mix[-fade:] *= np.linspace(1, .2, fade)
+    if not seam:
+        fade = int(.3 * SR); mix[:int(.02 * SR)] *= np.linspace(0, 1, int(.02 * SR)); mix[-fade:] *= np.linspace(1, .2, fade)
     with wave.open(path, 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
 

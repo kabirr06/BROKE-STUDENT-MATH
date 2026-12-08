@@ -1,0 +1,17 @@
+{
+ "name": "bsm18_earn_124_to_spend_100",
+ "voice": "auto",
+ "tone": [
+  "playful",
+  "upbeat"
+ ],
+ "speed": 1.08,
+ "gap": 0.42,
+ "lines": [
+  "To spend a hundred dollars, you have to earn about a hundred and twenty-four.",
+  "In the twelve percent bracket, federal tax takes twelve cents of each extra dollar.",
+  "Payroll tax takes another seven point six five cents.",
+  "So you keep about eighty cents of every dollar you earn.",
+  "Which means that hundred-dollar purchase really costs you more. Because"
+ ]
+}

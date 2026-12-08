@@ -1,0 +1,17 @@
+{
+ "name": "bsm17_interest_while_in_school",
+ "voice": "auto",
+ "tone": [
+  "story",
+  "warm"
+ ],
+ "speed": 1.08,
+ "gap": 0.42,
+ "lines": [
+  "Your student loan can charge interest before you ever pay a cent.",
+  "Take a fifty-five hundred dollar unsubsidized loan, at six point five two percent.",
+  "Four years of school, plus a six-month grace period.",
+  "And it builds up about sixteen hundred dollars in interest.",
+  "Subsidized loans don't do this while you're in school. Unsubsidized ones do. Which means"
+ ]
+}

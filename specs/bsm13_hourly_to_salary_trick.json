@@ -1,0 +1,112 @@
+{
+ "name": "bsm13_hourly_to_salary_trick",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "QUICK MATH #2",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "pendulum",
+  "bg": "#0b1220",
+  "hue": 150,
+  "k": 8
+ },
+ "states": [
+  {
+   "at": 0,
+   "text": "\u00d7 2, + 000",
+   "label": "hourly pay \u2192 yearly salary"
+  },
+  {
+   "at": 3.4,
+   "num": 25,
+   "fmt": "money",
+   "suffix": "/hr",
+   "label": "for example"
+  },
+  {
+   "at": 6.6,
+   "num": 50000,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "about, per year"
+  },
+  {
+   "at": 10.0,
+   "num": 52000,
+   "fmt": "money",
+   "color": "#ffcf4a",
+   "label": "exact: $25 \u00d7 2,080 hours",
+   "max": 52000,
+   "bars": [
+    {
+     "name": "Quick trick",
+     "val": 50000,
+     "color": "#3ddc97"
+    },
+    {
+     "name": "Exact",
+     "val": 52000,
+     "color": "#ffcf4a"
+    }
+   ]
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.2,
+   "html": "Double it, and add three zeros.",
+   "size": 62,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.4,
+   "html": "That's how you turn an hourly wage into a yearly salary.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 6.6,
+   "b": 9.8,
+   "html": "<b>$25</b> an hour? About <b>$50,000</b> a year.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 10.0,
+   "b": 13.6,
+   "html": "Full time is 2,080 hours, so it's really <i>$52,000</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 13.8,
+   "b": 17,
+   "html": "Before tax. Next time you see an hourly wage, just...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Full time = 40 hrs \u00d7 52 weeks = 2,080 hours, before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

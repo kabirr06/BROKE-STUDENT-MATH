@@ -12,6 +12,8 @@ SRC = {
  'od': ('Typical big-bank overdraft fee about $35 (CFPB figure, reported by Motley Fool Money 2026); some banks charge up to 3 per day', 'https://www.fool.com/money/research/overdraft-fee-statistics'),
  'hud30': ('HUD: households paying more than 30% of income for housing are cost burdened', 'https://www.huduser.gov/portal/node/5796'),
  'cb_books': ('College Board Trends in College Pricing 2025: books and supplies average $1,570/yr at public two-year colleges (2025-26)', 'https://www.ccdaily.com/2025/11/community-college-sticker-price-up-2-7/'),
+ 'fed_car': ('Federal Reserve G.19: 60-month new car loan rate at commercial banks, 2026 Q3: 7.54%', 'https://www.federalreserve.gov/releases/g19/HIST/cc_hist_tc_levels.html'),
+ 'fsa_sub': ('Federal Student Aid: subsidized loans are not charged interest in school or during the 6-month grace period; unsubsidized loans are', 'https://studentaid.gov/articles/subsidized-vs-unsubsidized-loans/'),
  'spotify': ('Spotify US Premium Individual $12.99/mo (2026 price)', 'https://www.macrumors.com/2026/01/15/spotify-increasing-subscription-prices/'),
 }
 BR = [(12400, .10), (50400, .12), (105700, .22), (201775, .24), (256225, .32), (640600, .35), (math.inf, .37)]
@@ -68,5 +70,16 @@ def fv(pm, yrs, rate=.07):
 a18, a28 = fv(50, 47), fv(50, 37)
 F['early'] = dict(pm=50, rate=7, at18=round(a18), at28=round(a28), put18=50*12*47, put28=50*12*37, diff=round(a18-a28), extra_put=50*12*10)
 F['books'] = dict(year=1570, hrs15=round(1570/15), hrs_mw=round(1570/7.25), two=3140)
+# ---- batch 3 (seamless loops) ----
+F['hourly'] = dict(wage=25, quick=50000, exact=25*2080, hours=2080)
+import math as _m
+mo = _m.log(2)/_m.log(1+.2236/12)
+F['double'] = dict(apr=22.36, rule72=round(72/22.36, 1), exact_years=round(mo/12, 1), start=1000, x2=2000, x4=4000, x4_years=round(2*mo/12, 1))
+P_, i_, n_ = 30000, .0754/12, 60; pay = P_*i_/(1-(1+i_)**-n_)
+F['car'] = dict(P=P_, rate=7.54, pay=round(pay, 2), total=round(pay*n_), interest=round(pay*n_-P_))
+F['lunch'] = dict(out=15, home=5, week=75, weeks=50, year=3750, home_year=1250, diff=2500)
+F['inschool'] = dict(P=5500, rate=6.52, years=4.5, interest=round(5500*.0652*4.5, 2))
+keep = 1-.12-.0765
+F['earn'] = dict(spend=100, keep_c=round(keep*100), earn=round(100/keep, 2))
 json.dump(dict(facts=F, sources=SRC), open('specs/facts.json', 'w'), indent=1)
 for k, v in list(F.items())[-6:]: print(k, {kk: vv for kk, vv in v.items() if not kk.startswith('hist')})
