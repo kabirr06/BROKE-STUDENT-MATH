@@ -1,0 +1,18 @@
+{
+ "name": "bsm02_minimum_payment_trap",
+ "voice": "auto",
+ "tone": [
+  "warning",
+  "serious"
+ ],
+ "speed": 1.08,
+ "gap": 0.45,
+ "lines": [
+  "Myth: paying the minimum is fine.",
+  "Two thousand dollars on a card. The minimum starts around fifty-seven dollars.",
+  "And the balance drops... slowly.",
+  "It takes eleven point seven years, and two thousand, six hundred fifty-one dollars in interest.",
+  "Now pay a flat hundred dollars a month instead.",
+  "Twenty-six months. Five hundred twenty-six dollars in interest."
+ ]
+}

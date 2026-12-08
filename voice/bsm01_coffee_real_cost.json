@@ -1,0 +1,18 @@
+{
+ "name": "bsm01_coffee_real_cost",
+ "voice": "auto",
+ "tone": [
+  "relatable",
+  "casual"
+ ],
+ "speed": 1.08,
+ "gap": 0.45,
+ "lines": [
+  "One six-dollar coffee a day.",
+  "Doesn't sound like much, right?",
+  "That's two thousand, one hundred ninety dollars a year.",
+  "And twenty-one thousand, nine hundred dollars in ten years.",
+  "Not saying quit coffee. Just know the number.",
+  "Comment your daily habit, and I'll do the math."
+ ]
+}

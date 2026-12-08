@@ -1,0 +1,19 @@
+{
+ "name": "bsm03_raise_tax_bracket_myth",
+ "voice": "auto",
+ "tone": [
+  "myth",
+  "confident"
+ ],
+ "speed": 1.08,
+ "gap": 0.45,
+ "lines": [
+  "Myth: a raise can make you take home less.",
+  "Say you earn sixty-six thousand. Forty-nine thousand, nine hundred of it gets taxed.",
+  "A thousand-dollar raise crosses the twenty-two percent line.",
+  "But only the five hundred dollars above the line pays twenty-two percent.",
+  "Extra tax: one hundred seventy dollars federal, plus seventy-six fifty in payroll tax.",
+  "You keep seven hundred fifty-three dollars and fifty cents of the raise.",
+  "Myth: busted."
+ ]
+}

@@ -20,7 +20,7 @@ import numpy as np
 import soundfile as sf
 from kokoro import KPipeline
 
-SR, GAP, RECENT = 24000, 0.15, 12
+SR, RECENT = 24000, 12
 root = pathlib.Path(".")
 spec_path = pathlib.Path(sys.argv[1])
 spec = json.loads(spec_path.read_text())
@@ -48,8 +48,8 @@ for line in spec["lines"]:
                             pipe(line, voice=voice, speed=spec.get("speed", 1.0))])
     dur = len(audio) / SR
     timings.append({"text": line, "start": round(t, 3), "end": round(t + dur, 3)})
-    clips += [audio, np.zeros(int(GAP * SR), dtype=audio.dtype)]
-    t += dur + GAP
+    GAP = spec.get("gap", .15); clips += [audio, np.zeros(int(GAP * SR), dtype=audio.dtype)]
+    t += dur + spec.get("gap", .15)
 
 sf.write(out / f"{spec['name']}.wav", np.concatenate(clips), SR)
 (out / f"{spec['name']}.timings.json").write_text(json.dumps(timings, indent=1))

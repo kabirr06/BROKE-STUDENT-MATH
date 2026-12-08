@@ -1,0 +1,18 @@
+{
+ "name": "bsm04_20_an_hour_paycheck",
+ "voice": "auto",
+ "tone": [
+  "explainer",
+  "clear"
+ ],
+ "speed": 1.08,
+ "gap": 0.45,
+ "lines": [
+  "Twenty dollars an hour, full time.",
+  "That's forty-one thousand, six hundred a year. So where does it go?",
+  "Taxes come out first.",
+  "You keep about thirty-five thousand, six hundred.",
+  "That's around six hundred eighty-five a week, or seventeen twelve an hour.",
+  "And that's before state tax, rent, and everything else."
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "name": "bsm06_subscription_creep",
+ "voice": "auto",
+ "tone": [
+  "playful",
+  "upbeat"
+ ],
+ "speed": 1.08,
+ "gap": 0.45,
+ "lines": [
+  "Just a few subscriptions.",
+  "Each one feels small.",
+  "Together, that's fifty-two ninety-six a month.",
+  "Or six hundred thirty-five dollars and fifty-two cents a year.",
+  "That's forty-two hours of work at fifteen dollars an hour.",
+  "So, which ones do you actually use?"
+ ]
+}
