@@ -35,20 +35,20 @@
    "label": "earned, to spend $100"
   },
   {
-   "at": 3.4,
+   "at": 5.02,
    "num": 12,
    "fmt": "pct",
    "label": "federal tax (12% bracket)"
   },
   {
-   "at": 6.8,
+   "at": 10.44,
    "num": 7.65,
    "fmt": "raw2",
    "suffix": "%",
    "label": "payroll tax (FICA)"
   },
   {
-   "at": 10.0,
+   "at": 14.61,
    "num": 80,
    "fmt": "int",
    "suffix": "\u00a2",
@@ -71,45 +71,54 @@
    ]
   },
   {
-   "at": 13.4,
+   "at": 18.555,
    "num": 124.46,
    "fmt": "cents",
    "color": "#ffcf4a",
    "label": "earned, to spend $100"
+  },
+  {
+   "at": 22.517,
+   "num": 124.46,
+   "fmt": "cents",
+   "color": "#ffcf4a",
+   "label": "earned, to spend $100",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.2,
+   "a": 0.0,
+   "b": 5.02,
    "html": "To spend <b>$100</b>, you have to earn about <i>$124</i>.",
    "size": 56,
    "hit": true
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 5.02,
+   "b": 10.44,
    "html": "In the 12% bracket, federal tax takes 12 cents of each extra dollar.",
    "size": 50,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 9.8,
+   "a": 10.44,
+   "b": 14.61,
    "html": "Payroll tax takes another <u>7.65</u> cents.",
    "size": 58,
    "hit": false
   },
   {
-   "a": 10.0,
-   "b": 13.2,
+   "a": 14.61,
+   "b": 18.555,
    "html": "So you keep about <b>80 cents</b> of every dollar.",
    "size": 56,
    "hit": true
   },
   {
-   "a": 13.4,
-   "b": 17.0,
+   "a": 18.555,
+   "b": 23.2667,
    "html": "Which means that $100 purchase really costs you more, because...",
    "size": 52,
    "hit": false
@@ -119,5 +128,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 23.2667,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

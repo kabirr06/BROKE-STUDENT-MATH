@@ -33,21 +33,21 @@
    "label": "hourly pay \u2192 yearly salary"
   },
   {
-   "at": 3.4,
+   "at": 2.995,
    "num": 25,
    "fmt": "money",
    "suffix": "/hr",
    "label": "for example"
   },
   {
-   "at": 6.6,
+   "at": 7.04,
    "num": 50000,
    "fmt": "money",
    "color": "#3ddc97",
    "label": "about, per year"
   },
   {
-   "at": 10.0,
+   "at": 11.235,
    "num": 52000,
    "fmt": "money",
    "color": "#ffcf4a",
@@ -65,40 +65,47 @@
      "color": "#ffcf4a"
     }
    ]
+  },
+  {
+   "at": 20.183,
+   "text": "\u00d7 2, + 000",
+   "label": "hourly pay \u2192 yearly salary",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.2,
+   "a": 0.0,
+   "b": 2.995,
    "html": "Double it, and add three zeros.",
    "size": 62,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.4,
+   "a": 2.995,
+   "b": 7.04,
    "html": "That's how you turn an hourly wage into a yearly salary.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 6.6,
-   "b": 9.8,
+   "a": 7.04,
+   "b": 11.235,
    "html": "<b>$25</b> an hour? About <b>$50,000</b> a year.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 10.0,
-   "b": 13.6,
+   "a": 11.235,
+   "b": 16.33,
    "html": "Full time is 2,080 hours, so it's really <i>$52,000</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 13.8,
-   "b": 17,
+   "a": 16.33,
+   "b": 20.9333,
    "html": "Before tax. Next time you see an hourly wage, just...",
    "size": 54,
    "hit": false
@@ -108,5 +115,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 20.9333,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

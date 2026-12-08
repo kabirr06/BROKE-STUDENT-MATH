@@ -39,20 +39,20 @@
    "label": "payments made so far"
   },
   {
-   "at": 3.6,
+   "at": 4.645,
    "num": 5500,
    "fmt": "money",
    "label": "unsubsidized loan at 6.52%"
   },
   {
-   "at": 7.2,
+   "at": 10.515,
    "num": 4.5,
    "fmt": "raw1",
    "suffix": " years",
    "label": "4 years of school + 6-month grace"
   },
   {
-   "at": 10.6,
+   "at": 14.635,
    "num": 1613.7,
    "fmt": "cents",
    "color": "#ff6b6b",
@@ -70,40 +70,48 @@
      "color": "#ff6b6b"
     }
    ]
+  },
+  {
+   "at": 24.283,
+   "num": 0,
+   "fmt": "cents",
+   "label": "payments made so far",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.4,
+   "a": 0.0,
+   "b": 4.645,
    "html": "Your student loan charges interest before you pay a <u>cent</u>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 3.6,
-   "b": 7.0,
+   "a": 4.645,
+   "b": 10.515,
    "html": "Take a <b>$5,500</b> unsubsidized loan at <b>6.52%</b>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 7.2,
-   "b": 10.4,
+   "a": 10.515,
+   "b": 14.635,
    "html": "Four years of school, plus a six-month grace period...",
    "size": 54,
    "hit": false
   },
   {
-   "a": 10.6,
-   "b": 14.0,
+   "a": 14.635,
+   "b": 18.805,
    "html": "...and it builds up about <u>$1,614</u> in interest.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 14.2,
-   "b": 18.0,
+   "a": 18.805,
+   "b": 25.0333,
    "html": "Subsidized loans don't do this in school. Unsubsidized ones do. Which means...",
    "size": 50,
    "hit": false
@@ -113,5 +121,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 25.0333,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

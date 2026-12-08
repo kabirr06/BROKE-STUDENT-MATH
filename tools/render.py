@@ -123,8 +123,10 @@ def main():
             sr = wf.getframerate(); v = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(float) / 32768
         voice = np.interp(np.arange(0, len(v) / sr, 1 / SR), np.arange(len(v)) / sr, v)
     synth(spec, wav, voice)
+    N = int(round(spec['duration'] * FPS)); exact = f'{N / FPS:.6f}'
+    af = ['-af', f'apad,atrim=end={exact},loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100', '-t', exact] if spec.get('seamless') else ['-shortest']
     r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vid, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
-                        '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', final])
+                        '-c:a', 'aac', '-b:a', '160k', *af, '-movflags', '+faststart', final])
     if r.returncode == 0: os.remove(vid); os.remove(wav); print(final)
 
 

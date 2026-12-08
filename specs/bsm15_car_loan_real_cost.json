@@ -39,7 +39,7 @@
    "label": "car loan"
   },
   {
-   "at": 3.2,
+   "at": 3.095,
    "num": 601.71,
    "fmt": "cents",
    "suffix": "/mo",
@@ -47,7 +47,7 @@
    "label": "7.54% for 60 months"
   },
   {
-   "at": 6.8,
+   "at": 9.165,
    "num": 36103,
    "fmt": "money",
    "color": "#ffcf4a",
@@ -67,45 +67,53 @@
    ]
   },
   {
-   "at": 10.4,
+   "at": 13.135,
    "num": 6103,
    "fmt": "money",
    "color": "#ff6b6b",
    "label": "just interest"
+  },
+  {
+   "at": 20.483,
+   "num": 30000,
+   "fmt": "money",
+   "label": "car loan",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 3.095,
    "html": "A <b>$30,000</b> car loan.",
    "size": 66,
    "hit": false
   },
   {
-   "a": 3.2,
-   "b": 6.6,
+   "a": 3.095,
+   "b": 9.165,
    "html": "At 7.54% for 5 years: <b>$601.71</b> a month.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.2,
+   "a": 9.165,
+   "b": 13.135,
    "html": "You pay back <i>$36,103</i>.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 10.4,
-   "b": 13.8,
+   "a": 13.135,
+   "b": 16.705,
    "html": "<u>$6,103</u> of that is interest.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.4,
+   "a": 16.705,
+   "b": 21.2333,
    "html": "And that's before insurance, gas and repairs, on top of...",
    "size": 52,
    "hit": false
@@ -115,5 +123,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 21.2333,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

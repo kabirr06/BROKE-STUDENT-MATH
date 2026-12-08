@@ -36,20 +36,20 @@
    "label": "lunch out, every work day"
   },
   {
-   "at": 3.0,
+   "at": 3.02,
    "num": 75,
    "fmt": "money",
    "label": "per week"
   },
   {
-   "at": 6.2,
+   "at": 6.39,
    "num": 3750,
    "fmt": "money",
    "color": "#ffcf4a",
    "label": "per year (50 work weeks)"
   },
   {
-   "at": 9.6,
+   "at": 9.885,
    "num": 1250,
    "fmt": "money",
    "color": "#3ddc97",
@@ -69,45 +69,54 @@
    ]
   },
   {
-   "at": 13.0,
+   "at": 13.43,
    "num": 2500,
    "fmt": "money",
    "color": "#3ddc97",
    "label": "the difference"
+  },
+  {
+   "at": 16.25,
+   "num": 15,
+   "fmt": "money",
+   "suffix": " \u00d7 5",
+   "label": "lunch out, every work day",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 2.8,
+   "a": 0.0,
+   "b": 3.02,
    "html": "<b>$15</b>, five days a week.",
    "size": 64,
    "hit": false
   },
   {
-   "a": 3.0,
-   "b": 6.0,
+   "a": 3.02,
+   "b": 6.39,
    "html": "That's <b>$75</b> a week on lunch.",
    "size": 62,
    "hit": false
   },
   {
-   "a": 6.2,
-   "b": 9.4,
+   "a": 6.39,
+   "b": 9.885,
    "html": "About <i>$3,750</i> a year.",
    "size": 62,
    "hit": true
   },
   {
-   "a": 9.6,
-   "b": 12.8,
+   "a": 9.885,
+   "b": 13.43,
    "html": "Pack it for about $5, and it's <b>$1,250</b>.",
    "size": 56,
    "hit": false
   },
   {
-   "a": 13.0,
-   "b": 16.6,
+   "a": 13.43,
+   "b": 17.0,
    "html": "That's a <b>$2,500</b> difference, just from...",
    "size": 58,
    "hit": true
@@ -117,5 +126,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 17.0,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

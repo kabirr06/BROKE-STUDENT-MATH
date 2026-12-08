@@ -40,12 +40,12 @@
    "label": "for card debt to double at 22.36%"
   },
   {
-   "at": 3.6,
+   "at": 5.87,
    "text": "72 \u00f7 22.36",
    "label": "the rule of 72 \u2248 3.2 years"
   },
   {
-   "at": 7.2,
+   "at": 11.59,
    "num": 2000,
    "fmt": "money",
    "color": "#ff6b6b",
@@ -65,7 +65,7 @@
    ]
   },
   {
-   "at": 10.6,
+   "at": 15.31,
    "num": 4000,
    "fmt": "money",
    "color": "#ff6b6b",
@@ -88,40 +88,50 @@
      "color": "#ff6b6b"
     }
    ]
+  },
+  {
+   "at": 22.75,
+   "num": 3.1,
+   "fmt": "raw1",
+   "suffix": " years",
+   "color": "#ff6b6b",
+   "label": "for card debt to double at 22.36%",
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.4,
+   "a": 0.0,
+   "b": 5.87,
    "html": "At 22% interest, card debt <u>doubles</u> in about 3 years.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.6,
-   "b": 7.0,
+   "a": 5.87,
+   "b": 11.59,
    "html": "That's the rule of 72: 72 divided by the rate.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 7.2,
-   "b": 10.4,
+   "a": 11.59,
+   "b": 15.31,
    "html": "<b>$1,000</b> becomes <u>$2,000</u>...",
    "size": 62,
    "hit": false
   },
   {
-   "a": 10.6,
-   "b": 14.0,
+   "a": 15.31,
+   "b": 19.08,
    "html": "...then <u>$4,000</u>, in about 6.3 years.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 14.2,
-   "b": 17.6,
+   "a": 19.08,
+   "b": 23.5,
    "html": "If the balance just sits there, it keeps going, because...",
    "size": 52,
    "hit": false
@@ -131,5 +141,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 23.5,
+ "duration_unvoiced": 18,
+ "voiced": true
 }
