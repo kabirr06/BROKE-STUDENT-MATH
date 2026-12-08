@@ -46,5 +46,29 @@
  {
   "name": "bsm12_textbook_hours",
   "voice": "af_aoede"
+ },
+ {
+  "name": "bsm13_hourly_to_salary_trick",
+  "voice": "bf_emma"
+ },
+ {
+  "name": "bsm14_credit_card_debt_doubles",
+  "voice": "bm_george"
+ },
+ {
+  "name": "bsm15_car_loan_real_cost",
+  "voice": "bm_daniel"
+ },
+ {
+  "name": "bsm16_lunch_out_vs_packed",
+  "voice": "af_jessica"
+ },
+ {
+  "name": "bsm17_interest_while_in_school",
+  "voice": "bm_fable"
+ },
+ {
+  "name": "bsm18_earn_124_to_spend_100",
+  "voice": "af_sky"
  }
 ]

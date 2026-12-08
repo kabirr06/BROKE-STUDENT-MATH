@@ -1,0 +1,27 @@
+[
+ {
+  "text": "A thirty-thousand-dollar car loan.",
+  "start": 0.0,
+  "end": 2.675
+ },
+ {
+  "text": "At seven point five four percent for five years, that's about six hundred and two dollars a month.",
+  "start": 3.095,
+  "end": 8.745
+ },
+ {
+  "text": "You pay back around thirty-six thousand, one hundred.",
+  "start": 9.165,
+  "end": 12.715
+ },
+ {
+  "text": "Over six thousand dollars of that is interest.",
+  "start": 13.135,
+  "end": 16.285
+ },
+ {
+  "text": "And that's before insurance, gas and repairs. All on top of",
+  "start": 16.705,
+  "end": 20.805
+ }
+]
