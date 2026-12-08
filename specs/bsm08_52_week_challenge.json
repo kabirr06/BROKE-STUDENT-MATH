@@ -9,7 +9,7 @@
   "grid": "#1f2e50"
  },
  "tag": "QUICK MATH #1",
- "duration": 18,
+ "duration": 20.45,
  "bpm": 102,
  "chords": [
   [
@@ -46,27 +46,27 @@
    "label": "saved in week 1"
   },
   {
-   "at": 2.8,
+   "at": 2.775,
    "num": 2,
    "fmt": "money",
    "label": "saved in week 2"
   },
   {
-   "at": 5.4,
+   "at": 5.175,
    "num": 52,
    "fmt": "money",
    "label": "saved in week 52",
-   "dur": 2.2
+   "dur": 2.905
   },
   {
-   "at": 8.6,
+   "at": 9.4,
    "num": 1378,
    "fmt": "money",
    "label": "total after one year",
-   "dur": 1.4
+   "dur": 1.966
   },
   {
-   "at": 12.0,
+   "at": 14.175,
    "num": 26.5,
    "fmt": "cents",
    "label": "average per week"
@@ -74,57 +74,59 @@
  ],
  "counters": [
   [
-   5.4,
-   7.6
+   5.175,
+   8.08
   ],
   [
-   8.6,
-   10.0
+   9.4,
+   11.366
   ]
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 2.6,
+   "a": 0.0,
+   "b": 2.775,
    "html": "Put away <b>$1</b> in week one.",
    "size": 62,
    "hit": false
   },
   {
-   "a": 2.8,
-   "b": 5.2,
+   "a": 2.775,
+   "b": 5.175,
    "html": "<b>$2</b> in week two.",
    "size": 66,
    "hit": false
   },
   {
-   "a": 5.4,
-   "b": 8.4,
+   "a": 5.175,
+   "b": 9.4,
    "html": "Keep adding a dollar until week <b>52</b>.",
    "size": 58,
    "hit": false
   },
   {
-   "a": 8.6,
-   "b": 11.8,
+   "a": 9.4,
+   "b": 14.175,
    "html": "That's <b>$1,378</b> in one year.",
    "size": 62,
    "hit": true
   },
   {
-   "a": 12.0,
-   "b": 15.0,
+   "a": 14.175,
+   "b": 17.45,
    "html": "An average of <i>$26.50</i> a week.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 15.2,
-   "b": 18,
+   "a": 17.45,
+   "b": 20.45,
    "html": "Would you try it?",
    "size": 66,
    "hit": false
   }
  ],
- "foot": "Simple sum: $1 + $2 + ... + $52. No interest included. Not financial advice."
+ "foot": "Simple sum: $1 + $2 + ... + $52. No interest included. Not financial advice.",
+ "duration_unvoiced": 18,
+ "voiced": true
 }

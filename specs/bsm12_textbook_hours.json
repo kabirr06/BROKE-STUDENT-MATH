@@ -9,7 +9,7 @@
   "grid": "#2e2357"
  },
  "tag": "WHERE IT GOES #4",
- "duration": 20,
+ "duration": 26.97,
  "bpm": 98,
  "chords": [
   [
@@ -48,21 +48,21 @@
    "label": "books & supplies, per year"
   },
   {
-   "at": 3.6,
+   "at": 6.05,
    "num": 105,
    "fmt": "hours",
    "color": "#ffcf4a",
    "label": "of work at $15/hr, before tax"
   },
   {
-   "at": 7.4,
+   "at": 10.7,
    "num": 217,
    "fmt": "hours",
    "color": "#ff6b6b",
    "label": "at the $7.25 federal minimum"
   },
   {
-   "at": 11.0,
+   "at": 15.075,
    "num": 3140,
    "fmt": "money",
    "label": "over a 2-year degree"
@@ -70,61 +70,63 @@
  ],
  "counters": [
   [
-   3.6,
-   4.4
+   6.05,
+   7.029
   ],
   [
-   7.4,
-   8.2
+   10.7,
+   11.672
   ],
   [
-   11.0,
-   11.8
+   15.075,
+   16.086
   ]
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.4,
+   "a": 0.0,
+   "b": 6.05,
    "html": "Books and supplies at a community college: <b>$1,570</b> a year.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 3.6,
-   "b": 7.2,
+   "a": 6.05,
+   "b": 10.7,
    "html": "At $15 an hour, that's <i>105 hours</i> of work.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 7.4,
-   "b": 10.8,
+   "a": 10.7,
+   "b": 15.075,
    "html": "At $7.25 an hour? <u>217 hours</u>.",
    "size": 62,
    "hit": true
   },
   {
-   "a": 11.0,
-   "b": 14.6,
+   "a": 15.075,
+   "b": 19.875,
    "html": "Over a two-year degree: <b>$3,140</b>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 14.8,
-   "b": 17.6,
+   "a": 19.875,
+   "b": 23.225,
    "html": "That's an average. Yours could be more or less.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 17.8,
-   "b": 20,
+   "a": 23.225,
+   "b": 26.97,
    "html": "What did your books cost? Comment it.",
    "size": 56,
    "hit": false
   }
  ],
- "foot": "College Board, Trends in College Pricing 2025: public two-year average, 2025-26. Hours are before tax. Not financial advice."
+ "foot": "College Board, Trends in College Pricing 2025: public two-year average, 2025-26. Hours are before tax. Not financial advice.",
+ "duration_unvoiced": 20,
+ "voiced": true
 }

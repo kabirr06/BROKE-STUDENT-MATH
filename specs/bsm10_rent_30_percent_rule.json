@@ -9,7 +9,7 @@
   "grid": "#1a3156"
  },
  "tag": "WHERE IT GOES #3",
- "duration": 21,
+ "duration": 24.27,
  "bpm": 94,
  "chords": [
   [
@@ -47,13 +47,13 @@
    "label": "full time"
   },
   {
-   "at": 3.4,
+   "at": 3.45,
    "num": 3467,
    "fmt": "money",
    "label": "per month, before tax"
   },
   {
-   "at": 6.8,
+   "at": 8.025,
    "num": 1040,
    "fmt": "money",
    "color": "#ff6b6b",
@@ -73,7 +73,7 @@
    ]
   },
   {
-   "at": 10.6,
+   "at": 12.3,
    "num": 35,
    "fmt": "pct",
    "color": "#ff6b6b",
@@ -95,57 +95,59 @@
  ],
  "counters": [
   [
-   3.4,
-   4.2
+   3.45,
+   4.526
   ],
   [
-   6.8,
-   7.6
+   8.025,
+   8.925
   ]
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.2,
+   "a": 0.0,
+   "b": 3.45,
    "html": "<b>$20 an hour</b>. How much rent can you afford?",
    "size": 56,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 3.45,
+   "b": 8.025,
    "html": "That's <b>$3,467</b> a month before tax.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.4,
+   "a": 8.025,
+   "b": 12.3,
    "html": "The 30% rule says <u>$1,040</u> max for rent.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 10.6,
-   "b": 14.6,
+   "a": 12.3,
+   "b": 16.875,
    "html": "After tax, that's <u>35%</u> of what you take home.",
    "size": 56,
    "hit": true
   },
   {
-   "a": 14.8,
-   "b": 18.2,
+   "a": 16.875,
+   "b": 21.0,
    "html": "Spend over 30%, and HUD calls you <i>cost burdened</i>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 18.4,
-   "b": 21,
+   "a": 21.0,
+   "b": 24.27,
    "html": "What's your rent? Comment it.",
    "size": 62,
    "hit": false
   }
  ],
- "foot": "HUD 30% cost-burden standard; take-home after 2026 federal tax + FICA (IRS, SSA), no state tax. Not financial advice."
+ "foot": "HUD 30% cost-burden standard; take-home after 2026 federal tax + FICA (IRS, SSA), no state tax. Not financial advice.",
+ "duration_unvoiced": 21,
+ "voiced": true
 }

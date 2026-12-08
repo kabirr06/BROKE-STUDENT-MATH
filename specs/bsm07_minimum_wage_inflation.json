@@ -9,7 +9,7 @@
   "grid": "#3a3218"
  },
  "tag": "REAL COST #4",
- "duration": 19,
+ "duration": 24.3,
  "bpm": 90,
  "chords": [
   [
@@ -52,13 +52,13 @@
    "label": "federal minimum wage, per hour"
   },
   {
-   "at": 3.2,
+   "at": 3.975,
    "num": 7.25,
    "fmt": "cents",
    "label": "unchanged since July 24, 2009"
   },
   {
-   "at": 6.4,
+   "at": 7.625,
    "num": 4.63,
    "fmt": "cents",
    "color": "#ff6b6b",
@@ -80,7 +80,7 @@
    ]
   },
   {
-   "at": 10.0,
+   "at": 13.1,
    "num": 11.36,
    "fmt": "cents",
    "label": "needed now to match 2009",
@@ -101,7 +101,7 @@
    ]
   },
   {
-   "at": 13.4,
+   "at": 16.65,
    "num": 36,
    "fmt": "pct",
    "suffix": " less",
@@ -111,57 +111,59 @@
  ],
  "counters": [
   [
-   6.4,
-   7.2
+   7.625,
+   8.842
   ],
   [
-   10.0,
-   10.8
+   13.1,
+   13.935
   ]
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 3.975,
    "html": "The federal minimum wage: <b>$7.25</b> an hour.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 3.975,
+   "b": 7.625,
    "html": "It hasn't changed since <i>July 2009</i>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.8,
+   "a": 7.625,
+   "b": 13.1,
    "html": "Prices have. $7.25 now buys what <u>$4.63</u> did then.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 10.0,
-   "b": 13.2,
+   "a": 13.1,
+   "b": 16.65,
    "html": "To keep up, it'd need to be <b>$11.36</b>.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 13.4,
-   "b": 16.2,
+   "a": 16.65,
+   "b": 19.825,
    "html": "That's <u>36%</u> less buying power.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 16.4,
-   "b": 19,
+   "a": 19.825,
+   "b": 24.3,
    "html": "Many states set a higher minimum. What's yours?",
    "size": 56,
    "hit": false
   }
  ],
- "foot": "BLS CPI-U Jul 2009 vs Oct 2026; DOL federal minimum wage history. Not financial advice."
+ "foot": "BLS CPI-U Jul 2009 vs Oct 2026; DOL federal minimum wage history. Not financial advice.",
+ "duration_unvoiced": 19,
+ "voiced": true
 }
