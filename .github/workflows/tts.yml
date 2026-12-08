@@ -18,6 +18,7 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
+          cache-dependency-path: requirements-tts.txt
       - name: Cache the voice model
         uses: actions/cache@v4
         with:
@@ -26,7 +27,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get -qq install -y espeak-ng
-          pip install -q kokoro soundfile
+          pip install -q -r requirements-tts.txt
       - name: Generate missing voiceovers
         run: |
           for f in voice/bsm*.json; do
