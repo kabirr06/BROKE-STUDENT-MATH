@@ -8,7 +8,7 @@
   "grid": "#18403f"
  },
  "tag": "WHERE IT GOES #2",
- "duration": 22,
+ "duration": 29.57,
  "bpm": 88,
  "chords": [
   [
@@ -33,60 +33,62 @@
   ]
  ],
  "tl": [
-  3.0,
-  8.0,
-  10.4,
-  14.6
+  3.775,
+  10.855,
+  13.35,
+  19.7
  ],
  "counters": [
   [
-   3.0,
-   8.0
+   3.775,
+   10.855
   ]
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 2.8,
+   "a": 0.0,
+   "b": 3.775,
    "html": "<u>$25,000</u> in student loans.",
    "size": 80,
    "hit": false
   },
   {
-   "a": 3.0,
-   "b": 6.4,
+   "a": 3.775,
+   "b": 9.4,
    "html": "At <b>6.52%</b>, the standard plan is <b>$284</b> a month.",
    "size": 62,
    "hit": false
   },
   {
-   "a": 6.6,
-   "b": 10.2,
+   "a": 9.4,
+   "b": 13.35,
    "html": "For ten years. 120 payments.",
    "size": 72,
    "hit": false
   },
   {
-   "a": 10.4,
-   "b": 14.4,
+   "a": 13.35,
+   "b": 19.7,
    "html": "You pay back <u>$34,095</u>. <u>$9,095</u> is interest.",
    "size": 62,
    "hit": true
   },
   {
-   "a": 14.6,
-   "b": 18.4,
+   "a": 19.7,
+   "b": 22.825,
    "html": "Add <b>$100</b> a month?",
    "size": 80,
    "hit": false
   },
   {
-   "a": 18.6,
-   "b": 22,
+   "a": 22.825,
+   "b": 29.57,
    "html": "Done in <b>81 months</b>. <b>$3,161</b> less interest.",
    "size": 64,
    "hit": true
   }
  ],
- "foot": "2026-27 undergrad federal loan rate (Federal Student Aid). Ignores interest while in school. Not financial advice."
+ "foot": "2026-27 undergrad federal loan rate (Federal Student Aid). Ignores interest while in school. Not financial advice.",
+ "duration_unvoiced": 22,
+ "voiced": true
 }

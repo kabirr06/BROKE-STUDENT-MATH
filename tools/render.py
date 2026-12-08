@@ -113,8 +113,9 @@ def main():
     asyncio.run(frames(spec, vid))
     vpath = os.path.join(ROOT, 'audio', spec['name'] + '.wav'); voice = None
     if os.path.exists(vpath):
-        import soundfile as sf
-        v, sr = sf.read(vpath); voice = np.interp(np.arange(0, len(v) / sr, 1 / SR), np.arange(len(v)) / sr, v)
+        with wave.open(vpath) as wf:
+            sr = wf.getframerate(); v = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(float) / 32768
+        voice = np.interp(np.arange(0, len(v) / sr, 1 / SR), np.arange(len(v)) / sr, v)
     synth(spec, wav, voice)
     r = subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', vid, '-i', wav, '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
                         '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', final])

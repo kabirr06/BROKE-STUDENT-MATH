@@ -8,7 +8,7 @@
   "grid": "#2e2357"
  },
  "tag": "REAL COST #2",
- "duration": 20,
+ "duration": 19.8,
  "bpm": 104,
  "chords": [
   [
@@ -55,64 +55,66 @@
   }
  ],
  "tl": [
-  0,
-  1.4,
-  8.4,
-  13.0
+  0.0,
+  1.127,
+  7.875,
+  12.2
  ],
  "counters": [
   [
-   8.4,
-   9.6
+   7.875,
+   9.003
   ],
   [
-   13.0,
-   14.0
+   12.2,
+   13.259
   ]
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 2.6,
+   "a": 0.0,
+   "b": 2.4,
    "html": "Just a few subscriptions.",
    "size": 78,
    "hit": false
   },
   {
-   "a": 2.8,
-   "b": 5.6,
+   "a": 2.4,
+   "b": 4.5,
    "html": "Each one feels small.",
    "size": 78,
    "hit": false
   },
   {
-   "a": 5.8,
-   "b": 8.2,
+   "a": 4.5,
+   "b": 7.875,
    "html": "Together: <b>$52.96</b> a month.",
    "size": 72,
    "hit": false
   },
   {
-   "a": 8.4,
-   "b": 12.8,
+   "a": 7.875,
+   "b": 12.2,
    "html": "That's <b>$635.52</b> a year.",
    "size": 76,
    "hit": true
   },
   {
-   "a": 13.0,
-   "b": 16.6,
+   "a": 12.2,
+   "b": 16.225,
    "html": "Or <i>42 hours</i> of work at $15 an hour.",
    "size": 64,
    "hit": true
   },
   {
-   "a": 16.8,
-   "b": 20,
+   "a": 16.225,
+   "b": 19.8,
    "html": "Which ones do you actually use?",
    "size": 72,
    "hit": false
   }
  ],
- "foot": "Netflix Standard $19.99, Spotify Premium $12.99 (2026 US prices). Other two are example prices. Not financial advice."
+ "foot": "Netflix Standard $19.99, Spotify Premium $12.99 (2026 US prices). Other two are example prices. Not financial advice.",
+ "duration_unvoiced": 20,
+ "voiced": true
 }

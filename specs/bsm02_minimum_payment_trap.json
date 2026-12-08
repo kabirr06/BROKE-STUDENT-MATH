@@ -8,7 +8,7 @@
   "grid": "#3a1f33"
  },
  "tag": "MYTH VS MATH #1",
- "duration": 22,
+ "duration": 29.35,
  "bpm": 84,
  "chords": [
   [
@@ -33,62 +33,64 @@
   ]
  ],
  "drawA": [
-  3.0,
-  10.0
+  3.1,
+  12.036
  ],
  "drawB": [
-  14.6,
-  16.6
+  19.15,
+  21.334
  ],
  "counters": [
   [
-   3.0,
-   10.0
+   3.1,
+   12.036
   ]
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 2.8,
+   "a": 0.0,
+   "b": 3.1,
    "html": "Myth: paying the minimum is <u>fine</u>.",
    "size": 72,
    "hit": false
   },
   {
-   "a": 3.0,
-   "b": 6.4,
+   "a": 3.1,
+   "b": 9.15,
    "html": "<u>$2,000</u> on a card. Minimum starts at <i>$57</i>.",
    "size": 64,
    "hit": false
   },
   {
-   "a": 6.6,
-   "b": 10.2,
+   "a": 9.15,
+   "b": 12.375,
    "html": "The balance drops... slowly.",
    "size": 72,
    "hit": false
   },
   {
-   "a": 10.4,
-   "b": 14.4,
+   "a": 12.375,
+   "b": 19.15,
    "html": "<u>11.7 years</u> and <u>$2,651</u> in interest.",
    "size": 68,
    "hit": true
   },
   {
-   "a": 14.6,
-   "b": 18.2,
+   "a": 19.15,
+   "b": 23.3,
    "html": "Pay a flat <b>$100</b> a month instead?",
    "size": 72,
    "hit": false
   },
   {
-   "a": 18.4,
-   "b": 22,
+   "a": 23.3,
+   "b": 29.35,
    "html": "<b>26 months</b>. <b>$526</b> interest.",
    "size": 72,
    "hit": true
   }
  ],
- "foot": "Avg card APR 22.36% (Federal Reserve G.19, Q3 2026). Minimum = 1% + interest, $25 floor. Cards vary. Not financial advice."
+ "foot": "Avg card APR 22.36% (Federal Reserve G.19, Q3 2026). Minimum = 1% + interest, $25 floor. Cards vary. Not financial advice.",
+ "duration_unvoiced": 22,
+ "voiced": true
 }

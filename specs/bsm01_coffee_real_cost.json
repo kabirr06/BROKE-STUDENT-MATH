@@ -8,7 +8,7 @@
   "grid": "#1f2e50"
  },
  "tag": "REAL COST #1",
- "duration": 20,
+ "duration": 20.82,
  "bpm": 92,
  "chords": [
   [
@@ -39,29 +39,29 @@
    "lab": "per day"
   },
   {
-   "at": 3.6,
-   "dur": 1.2,
+   "at": 2.85,
+   "dur": 0.926,
    "v": 42,
    "n": 7,
    "lab": "per week"
   },
   {
-   "at": 7.0,
-   "dur": 1.6,
+   "at": 5.475,
+   "dur": 1.633,
    "v": 2190,
    "n": 365,
    "lab": "per year"
   },
   {
-   "at": 10.6,
-   "dur": 2.2,
+   "at": 9.15,
+   "dur": 2.374,
    "v": 21900,
    "n": 3650,
    "lab": "in 10 years"
   },
   {
-   "at": 17.6,
-   "dur": 0.7,
+   "at": 19.92,
+   "dur": 0.6,
    "v": 6,
    "n": 1,
    "lab": "per day"
@@ -69,61 +69,63 @@
  ],
  "counters": [
   [
-   3.6,
-   4.8
+   2.85,
+   3.776
   ],
   [
-   7.0,
-   8.6
+   5.475,
+   7.108
   ],
   [
-   10.6,
-   12.8
+   9.15,
+   11.524
   ]
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.4,
+   "a": 0.0,
+   "b": 2.85,
    "html": "One <b>$6</b> coffee a day.",
    "size": 78,
    "hit": false
   },
   {
-   "a": 3.6,
-   "b": 6.8,
+   "a": 2.85,
+   "b": 5.475,
    "html": "Doesn't sound like much, right?",
    "size": 72,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.4,
+   "a": 5.475,
+   "b": 9.15,
    "html": "That's <b>$2,190</b> a year.",
    "size": 78,
    "hit": true
   },
   {
-   "a": 10.6,
-   "b": 14.2,
+   "a": 9.15,
+   "b": 13.25,
    "html": "<i>$21,900</i> in 10 years.",
    "size": 84,
    "hit": true
   },
   {
-   "a": 14.4,
-   "b": 17.4,
+   "a": 13.25,
+   "b": 16.6,
    "html": "Not saying quit coffee. Just know the number.",
    "size": 62,
    "hit": false
   },
   {
-   "a": 17.6,
-   "b": 20,
+   "a": 16.6,
+   "b": 20.82,
    "html": "Comment your daily habit. I'll do the math.",
    "size": 62,
    "hit": false
   }
  ],
- "foot": "Assumes $6 every day, no price changes, no interest. Education only, not financial advice."
+ "foot": "Assumes $6 every day, no price changes, no interest. Education only, not financial advice.",
+ "duration_unvoiced": 20,
+ "voiced": true
 }
