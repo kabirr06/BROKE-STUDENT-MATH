@@ -1,0 +1,27 @@
+[
+ {
+  "text": "Short selling is betting that a price will go down.",
+  "start": 0.0,
+  "end": 3.825
+ },
+ {
+  "text": "Your friend lends you their video game, and you sell it for sixty dollars.",
+  "start": 4.245,
+  "end": 8.92
+ },
+ {
+  "text": "The price drops to forty. You buy it back, return it, and keep twenty.",
+  "start": 9.34,
+  "end": 14.49
+ },
+ {
+  "text": "But if the price climbs to ninety, you still owe the game. Now you're down thirty.",
+  "start": 14.91,
+  "end": 20.535
+ },
+ {
+  "text": "And prices can keep climbing, so the losses have no ceiling. Remember,",
+  "start": 20.955,
+  "end": 26.205
+ }
+]

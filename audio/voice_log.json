@@ -70,5 +70,29 @@
  {
   "name": "bsm18_earn_124_to_spend_100",
   "voice": "af_sky"
+ },
+ {
+  "name": "bsm19_options_explained",
+  "voice": "af_alloy"
+ },
+ {
+  "name": "bsm20_bonds_explained",
+  "voice": "am_michael"
+ },
+ {
+  "name": "bsm21_leverage_explained",
+  "voice": "am_fenrir"
+ },
+ {
+  "name": "bsm22_hedging_explained",
+  "voice": "af_river"
+ },
+ {
+  "name": "bsm23_stocks_explained",
+  "voice": "am_puck"
+ },
+ {
+  "name": "bsm24_short_selling_explained",
+  "voice": "bm_lewis"
  }
 ]

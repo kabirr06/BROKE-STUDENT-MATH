@@ -1,0 +1,27 @@
+[
+ {
+  "text": "An option is the right to buy something later, at a price you lock in today.",
+  "start": 0.0,
+  "end": 5.1
+ },
+ {
+  "text": "Say sneakers cost a hundred dollars. You pay the store ten dollars to hold that price for a month.",
+  "start": 5.52,
+  "end": 11.745
+ },
+ {
+  "text": "If the price jumps to a hundred and fifty, you still pay a hundred. You're up forty.",
+  "start": 12.165,
+  "end": 17.34
+ },
+ {
+  "text": "If the price drops, you just walk away. You only lose the ten.",
+  "start": 17.76,
+  "end": 22.06
+ },
+ {
+  "text": "Stock options work the same way, just with shares instead of shoes. Remember,",
+  "start": 22.48,
+  "end": 27.755
+ }
+]

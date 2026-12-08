@@ -1,0 +1,27 @@
+[
+ {
+  "text": "A stock is a tiny slice of a real company.",
+  "start": 0.0,
+  "end": 2.8
+ },
+ {
+  "text": "Picture a pizza shop split into a hundred slices. You buy one for ten dollars.",
+  "start": 3.22,
+  "end": 8.67
+ },
+ {
+  "text": "Now you own one percent of the shop.",
+  "start": 9.09,
+  "end": 11.24
+ },
+ {
+  "text": "If the shop grows to be worth fifteen hundred, your slice is worth fifteen. If it struggles, your slice shrinks.",
+  "start": 11.66,
+  "end": 18.41
+ },
+ {
+  "text": "Big companies are split into millions of slices, but the idea is the same:",
+  "start": 18.83,
+  "end": 23.68
+ }
+]
