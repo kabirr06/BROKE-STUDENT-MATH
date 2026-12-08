@@ -1,0 +1,127 @@
+{
+ "name": "bsm34_credit_score_explained",
+ "theme": {
+  "acc": "#5aa9ff",
+  "bg1": "#0b1426",
+  "bg2": "#102544",
+  "grid": "#1a3156"
+ },
+ "tag": "LIKE I'M 10 #9",
+ "bpm": 94,
+ "chords": [
+  [
+   55,
+   59,
+   62
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "rollcircle",
+  "bg": "#0b1426",
+  "hue": 220,
+  "n": 14,
+  "cycles": 5
+ },
+ "states": [
+  {
+   "text": "300\u2013850",
+   "color": "#5aa9ff",
+   "label": "a credit score = your money report card",
+   "at": 0
+  },
+  {
+   "num": 35,
+   "fmt": "pct",
+   "color": "#3ddc97",
+   "label": "paying on time: the biggest part",
+   "at": 3.4
+  },
+  {
+   "num": 30,
+   "fmt": "pct",
+   "color": "#ffcf4a",
+   "label": "how much of your limit you use",
+   "max": 35,
+   "bars": [
+    {
+     "name": "On time",
+     "val": 35,
+     "color": "#3ddc97",
+     "fmt": "pct"
+    },
+    {
+     "name": "Amount owed",
+     "val": 30,
+     "color": "#ffcf4a",
+     "fmt": "pct"
+    },
+    {
+     "name": "History length",
+     "val": 15,
+     "color": "#5aa9ff",
+     "fmt": "pct"
+    }
+   ],
+   "at": 6.8
+  },
+  {
+   "text": "7 YEARS",
+   "color": "#ff6b6b",
+   "label": "how long a late payment can stay on your report",
+   "at": 10.2
+  },
+  {
+   "text": "TRUST",
+   "color": "#5aa9ff",
+   "label": "lenders use it to decide, and to set your rate",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "A <b>credit score</b> is a report card for how you handle borrowed money.",
+   "size": 50,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "The biggest part, about <b>35%</b>: do you pay on time?",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Next, about <i>30%</i>: how much of your credit limit you're using.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Miss a payment and it can stay on your report for up to <u>7 years</u>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Lenders use it to decide if they trust you, and what rate you pay. So...",
+   "size": 50,
+   "hit": false
+  }
+ ],
+ "foot": "FICO score weights per myFICO; late payments can stay up to 7 years (FCRA). Simplified. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

@@ -1,0 +1,17 @@
+{
+ "name": "bsm35_inflation_explained",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Inflation means prices go up, so each dollar buys a little less.",
+  "Over the year to September, prices in the US rose about three point seven percent.",
+  "So a hundred dollars of stuff from a year ago now costs about a hundred and three seventy.",
+  "Over five years? That same hundred dollars of stuff costs about a hundred and twenty-two.",
+  "If your pay grows slower than prices, you're falling behind. And that's why"
+ ]
+}

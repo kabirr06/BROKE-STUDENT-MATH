@@ -1,0 +1,17 @@
+{
+ "name": "bsm36_phone_upgrade_math",
+ "voice": "auto",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "A new phone costs about eleven hundred dollars.",
+  "Split over thirty-six months, it feels like only thirty dollars a month.",
+  "Upgrade every two years for eight years, and that's about forty-four hundred dollars.",
+  "Upgrade every four years instead? About twenty-two hundred.",
+  "Same eight years, twenty-two hundred dollars kept, just by waiting. So next time you want an upgrade, remember,"
+ ]
+}

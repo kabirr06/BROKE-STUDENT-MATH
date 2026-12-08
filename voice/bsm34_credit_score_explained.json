@@ -1,0 +1,17 @@
+{
+ "name": "bsm34_credit_score_explained",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "teacher"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "A credit score is a report card for how you handle borrowed money.",
+  "The biggest part, about thirty-five percent, is simple. Do you pay on time?",
+  "Next, about thirty percent, is how much of your credit limit you're using.",
+  "Miss a payment, and it can stay on your credit report for up to seven years.",
+  "Lenders use your score to decide if they trust you, and what interest rate you pay. So,"
+ ]
+}

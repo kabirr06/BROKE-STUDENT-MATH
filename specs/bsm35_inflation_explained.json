@@ -1,0 +1,120 @@
+{
+ "name": "bsm35_inflation_explained",
+ "theme": {
+  "acc": "#ffcf4a",
+  "bg1": "#14130c",
+  "bg2": "#2a2410",
+  "grid": "#3a3218"
+ },
+ "tag": "LIKE I'M 10 #10",
+ "bpm": 96,
+ "chords": [
+  [
+   60,
+   64,
+   67
+  ],
+  [
+   57,
+   60,
+   64
+  ]
+ ],
+ "loop": {
+  "kind": "pendulum",
+  "bg": "#14130c",
+  "hue": 45,
+  "k": 7
+ },
+ "states": [
+  {
+   "text": "INFLATION",
+   "color": "#ffcf4a",
+   "label": "when prices go up, your dollar buys less",
+   "at": 0
+  },
+  {
+   "num": 3.7,
+   "fmt": "raw1",
+   "suffix": "%",
+   "color": "#ff6b6b",
+   "label": "US prices, 12 months to Sept 2026 (CPI)",
+   "at": 3.4
+  },
+  {
+   "num": 103.7,
+   "fmt": "cents",
+   "color": "#ff6b6b",
+   "label": "what $100 of stuff from a year ago costs",
+   "at": 6.8
+  },
+  {
+   "num": 122,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "$100 of stuff from Oct 2021, today",
+   "max": 122,
+   "bars": [
+    {
+     "name": "Oct 2021",
+     "val": 100,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "Oct 2026",
+     "val": 122,
+     "color": "#ff6b6b"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "text": "RAISE?",
+   "color": "#ffcf4a",
+   "label": "if your pay grows slower, you fall behind",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "<b>Inflation</b> means prices go up, so each dollar buys a bit less.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Over the year to September, US prices rose about <u>3.7%</u>.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "So $100 of stuff from a year ago now costs about <b>$103.70</b>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Over five years? That same $100 of stuff costs about <u>$122</u>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "If your pay grows slower than that, you're falling behind. That's why...",
+   "size": 50,
+   "hit": false
+  }
+ ],
+ "foot": "BLS CPI-U: +3.7% for 12 months to Sept 2026; +22.0% over 5 years to Oct 2026. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

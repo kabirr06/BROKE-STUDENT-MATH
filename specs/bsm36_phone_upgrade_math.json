@@ -1,0 +1,127 @@
+{
+ "name": "bsm36_phone_upgrade_math",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0a1a1d",
+  "bg2": "#0f2d30",
+  "grid": "#18403f"
+ },
+ "tag": "REAL COST #8",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "gears",
+  "turns": 2,
+  "bg": "#0a1a1d",
+  "cols": [
+   "#3ddc97",
+   "#5aa9ff",
+   "#ffcf4a",
+   "#b48cff"
+  ]
+ },
+ "states": [
+  {
+   "num": 1099,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "example new phone price",
+   "at": 0
+  },
+  {
+   "num": 30.52777777777778,
+   "fmt": "cents",
+   "suffix": "/mo",
+   "color": "#5aa9ff",
+   "label": "spread over 36 months",
+   "at": 3.4
+  },
+  {
+   "num": 4396,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "new phone every 2 years, for 8 years",
+   "at": 6.8
+  },
+  {
+   "num": 2198,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "new phone every 4 years, for 8 years",
+   "max": 4396,
+   "bars": [
+    {
+     "name": "Every 2 yrs",
+     "val": 4396,
+     "color": "#ff6b6b"
+    },
+    {
+     "name": "Every 4 yrs",
+     "val": 2198,
+     "color": "#3ddc97"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "num": 2198,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "kept by waiting",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "A new phone costs about <b>$1,099</b>.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Split over 36 months it feels like only <i>$30.53</i> a month.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Upgrade every 2 years for 8 years: <u>$4,396</u>.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Every 4 years instead: <b>$2,198</b>.",
+   "size": 60,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Same 8 years, $2,198 kept, just by waiting. Next time you want to upgrade...",
+   "size": 50,
+   "hit": false
+  }
+ ],
+ "foot": "Example price before tax, trade-ins and plan costs. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}
