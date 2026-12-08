@@ -38,14 +38,14 @@
    "text": "GIFTS + MORE",
    "color": "#3ddc97",
    "label": "gifts, food, decor, experiences",
-   "at": 3.4
+   "at": 5.745
   },
   {
    "num": 110.26666666666667,
    "fmt": "hours",
    "color": "#ffcf4a",
    "label": "of work at $15/hour (before tax)",
-   "at": 6.8
+   "at": 9.915
   },
   {
    "num": 228.13793103448276,
@@ -67,47 +67,56 @@
      "fmt": "hours"
     }
    ],
-   "at": 10.2
+   "at": 15.01
   },
   {
    "text": "SET A NUMBER",
    "color": "#3ddc97",
    "label": "before you shop",
-   "at": 13.6
+   "at": 20.43
+  },
+  {
+   "num": 1654,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "avg household holiday spending, 2026",
+   "at": 24.583,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 5.745,
    "html": "The holidays cost the average household about <b>$1,654</b>.",
    "size": 56,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 5.745,
+   "b": 9.915,
    "html": "That's gifts, food, decorations and experiences.",
    "size": 58,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 9.915,
+   "b": 15.01,
    "html": "At $15 an hour, that's about <i>110 hours</i> of work.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 15.01,
+   "b": 20.43,
    "html": "At the $7.25 federal minimum, it's <u>228 hours</u>.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 20.43,
+   "b": 25.3333,
    "html": "Before tax. So set a number before you shop, because...",
    "size": 56,
    "hit": false
@@ -117,5 +126,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 25.3333,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

@@ -37,14 +37,14 @@
    "num": 12290,
    "fmt": "money",
    "label": "avg in-state public tuition & fees, 2026-27",
-   "at": 3.4
+   "at": 3.17
   },
   {
    "num": 40.96666666666667,
    "fmt": "cents",
    "color": "#ffcf4a",
    "label": "per lecture (300 lectures a year)",
-   "at": 6.8
+   "at": 9.04
   },
   {
    "num": 109.1,
@@ -69,48 +69,56 @@
      "color": "#ff6b6b"
     }
    ],
-   "at": 10.2
+   "at": 15.21
   },
   {
    "num": 1229.0,
    "fmt": "money",
    "color": "#ff6b6b",
    "label": "skip 1 a week all year (in-state)",
-   "at": 13.6
+   "at": 21.08
+  },
+  {
+   "text": "SKIP?",
+   "color": "#ffcf4a",
+   "label": "every lecture has a price tag",
+   "at": 27.283,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 3.17,
    "html": "Every lecture you skip has a <b>price tag</b>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 3.17,
+   "b": 9.04,
    "html": "In-state public tuition averages <b>$12,290</b> a year.",
    "size": 56,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 9.04,
+   "b": 15.21,
    "html": "5 classes, twice a week, 30 weeks: 300 lectures. About <i>$41</i> each.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 15.21,
+   "b": 21.08,
    "html": "Out of state: <u>$109</u>. Private: <u>$155</u>.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 21.08,
+   "b": 28.0333,
    "html": "Skip one a week? <u>$1,229</u> a year. A day off for your sanity, though? You can't price peace. But...",
    "size": 46,
    "hit": false
@@ -120,5 +128,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 28.0333,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

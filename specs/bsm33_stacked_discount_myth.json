@@ -41,14 +41,14 @@
    "num": 50,
    "fmt": "money",
    "label": "$100 hoodie, 50% off",
-   "at": 3.4
+   "at": 5.72
   },
   {
    "num": 40,
    "fmt": "money",
    "color": "#ffcf4a",
    "label": "extra 20% off the $50",
-   "at": 6.8
+   "at": 10.265
   },
   {
    "num": 60,
@@ -68,47 +68,55 @@
      "color": "#3ddc97"
     }
    ],
-   "at": 10.2
+   "at": 15.71
   },
   {
    "text": "NEW PRICE",
    "color": "#b48cff",
    "label": "each discount hits the new price",
-   "at": 13.6
+   "at": 19.78
+  },
+  {
+   "text": "\u2260 70%",
+   "color": "#b48cff",
+   "label": "50% off + extra 20% off",
+   "at": 23.517,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 5.72,
    "html": "50% off, plus an extra 20% off, is <u>not</u> 70% off.",
    "size": 56,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 5.72,
+   "b": 10.265,
    "html": "Take a $100 hoodie. 50% off: <b>$50</b>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 10.265,
+   "b": 15.71,
    "html": "The extra 20% comes off the $50, not the $100: <i>$40</i>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 15.71,
+   "b": 19.78,
    "html": "So your real discount is <b>60%</b>, not 70%.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 19.78,
+   "b": 24.2667,
    "html": "Every extra discount stacks on the new price. So remember...",
    "size": 54,
    "hit": false
@@ -118,5 +126,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 24.2667,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

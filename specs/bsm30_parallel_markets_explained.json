@@ -42,60 +42,68 @@
    "num": 1,
    "fmt": "money",
    "label": "official cookie price: 1 per kid",
-   "at": 3.4
+   "at": 5.02
   },
   {
    "num": 2,
    "fmt": "money",
    "color": "#ff6b6b",
    "label": "behind the cafeteria, for extras",
-   "at": 6.8
+   "at": 9.715
   },
   {
    "text": "$1 vs $2",
    "color": "#ffcf4a",
    "label": "same cookie, two prices",
-   "at": 10.2
+   "at": 14.71
   },
   {
    "text": "$ vs $",
    "color": "#ffcf4a",
    "label": "countries with fixed exchange rates",
-   "at": 13.6
+   "at": 20.805
+  },
+  {
+   "text": "PARALLEL",
+   "color": "#ffcf4a",
+   "label": "a second, unofficial market",
+   "at": 27.017,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 5.02,
    "html": "A <b>parallel market</b> is a second, unofficial market for the same thing.",
    "size": 50,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 5.02,
+   "b": 9.715,
    "html": "Your cafeteria sells cookies for <b>$1</b>, but only one per kid.",
    "size": 56,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 9.715,
+   "b": 14.71,
    "html": "Kids who want more buy extras behind the cafeteria for <u>$2</u>.",
    "size": 56,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 14.71,
+   "b": 20.805,
    "html": "Two prices, one cookie. The gap shows the official deal is too cheap or too limited.",
    "size": 50,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 20.805,
+   "b": 27.7667,
    "html": "Countries get this with dollars when rates are fixed. It's often illegal and risky. So...",
    "size": 48,
    "hit": false
@@ -105,5 +113,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 27.7667,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

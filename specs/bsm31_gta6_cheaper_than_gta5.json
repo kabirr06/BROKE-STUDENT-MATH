@@ -43,14 +43,14 @@
    "num": 59.99,
    "fmt": "cents",
    "label": "GTA 5 at launch, September 2013",
-   "at": 3.4
+   "at": 6.095
   },
   {
    "num": 44,
    "fmt": "pct",
    "color": "#ffcf4a",
    "label": "prices up since then (CPI)",
-   "at": 6.8
+   "at": 10.99
   },
   {
    "num": 86.47,
@@ -72,47 +72,56 @@
      "fmt": "cents"
     }
    ],
-   "at": 10.2
+   "at": 14.835
   },
   {
    "text": "CHEAPER",
    "color": "#3ddc97",
    "label": "in real terms",
-   "at": 13.6
+   "at": 20.18
+  },
+  {
+   "num": 79.99,
+   "fmt": "cents",
+   "color": "#ff6b6b",
+   "label": "GTA 6 standard edition (US)",
+   "at": 24.717,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 6.095,
    "html": "GTA 6 costs <b>$80</b>. GTA 5 was $60. But here's the twist.",
    "size": 56,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 6.095,
+   "b": 10.99,
    "html": "GTA 5 launched in 2013 at <b>$59.99</b>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 10.99,
+   "b": 14.835,
    "html": "Prices have gone up about <i>44%</i> since then.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 14.835,
+   "b": 20.18,
    "html": "So GTA 5 would cost about <u>$86</u> in today's money.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 20.18,
+   "b": 25.4667,
    "html": "In real terms, GTA 6 is the cheaper game. And yet everyone says...",
    "size": 54,
    "hit": false
@@ -122,5 +131,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 25.4667,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

@@ -42,7 +42,7 @@
    "num": 13900,
    "fmt": "money",
    "label": "avg room & board, public 4-year, per year",
-   "at": 3.4
+   "at": 3.195
   },
   {
    "num": 1544.4444444444443,
@@ -50,7 +50,7 @@
    "suffix": "/mo",
    "color": "#ffcf4a",
    "label": "over a 9-month school year",
-   "at": 6.8
+   "at": 9.24
   },
   {
    "num": 323.41999999999996,
@@ -76,47 +76,55 @@
      "color": "#3ddc97"
     }
    ],
-   "at": 10.2
+   "at": 14.56
   },
   {
    "text": "+ BED + FOOD",
    "color": "#3ddc97",
    "label": "furniture and a meal plan, also included",
-   "at": 13.6
+   "at": 21.305
+  },
+  {
+   "text": "THE BUNDLE",
+   "color": "#3ddc97",
+   "label": "what your dorm price includes",
+   "at": 26.383,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 3.195,
    "html": "Your dorm isn't just a bed. It's a <b>bundle</b>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 3.195,
+   "b": 9.24,
    "html": "Room and board at a public college: about <b>$13,900</b> a year.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 9.24,
+   "b": 14.56,
    "html": "Over a 9-month school year, that's about <i>$1,544</i> a month.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 14.56,
+   "b": 21.305,
    "html": "Off campus, internet, power and water average about <b>$323</b> a month.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 21.305,
+   "b": 27.1333,
    "html": "Plus a bed, mattress, desk and a meal plan. So before you compare it to rent, remember...",
    "size": 48,
    "hit": false
@@ -126,5 +134,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 27.1333,
+ "duration_unvoiced": 18,
+ "voiced": true
 }
