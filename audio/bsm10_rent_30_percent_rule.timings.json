@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Twenty dollars an hour. How much rent can you afford?",
+  "start": 0.0,
+  "end": 3.05
+ },
+ {
+  "text": "That's about three thousand, four hundred sixty-seven a month, before tax.",
+  "start": 3.45,
+  "end": 7.625
+ },
+ {
+  "text": "The thirty percent rule says one thousand forty, max, for rent.",
+  "start": 8.025,
+  "end": 11.9
+ },
+ {
+  "text": "But after taxes, that's thirty-five percent of what you actually take home.",
+  "start": 12.3,
+  "end": 16.475
+ },
+ {
+  "text": "Spend more than thirty percent, and HUD calls you cost burdened.",
+  "start": 16.875,
+  "end": 20.6
+ },
+ {
+  "text": "What's your rent? Comment it.",
+  "start": 21.0,
+  "end": 22.875
+ }
+]

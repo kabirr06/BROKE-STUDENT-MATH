@@ -22,5 +22,29 @@
  {
   "name": "bsm06_subscription_creep",
   "voice": "am_puck"
+ },
+ {
+  "name": "bsm07_minimum_wage_inflation",
+  "voice": "af_heart"
+ },
+ {
+  "name": "bsm08_52_week_challenge",
+  "voice": "af_bella"
+ },
+ {
+  "name": "bsm09_overdraft_fee",
+  "voice": "am_onyx"
+ },
+ {
+  "name": "bsm10_rent_30_percent_rule",
+  "voice": "am_eric"
+ },
+ {
+  "name": "bsm11_start_at_18_vs_28",
+  "voice": "af_sarah"
+ },
+ {
+  "name": "bsm12_textbook_hours",
+  "voice": "af_aoede"
  }
 ]

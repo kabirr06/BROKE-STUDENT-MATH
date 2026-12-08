@@ -1,0 +1,32 @@
+[
+ {
+  "text": "Put away one dollar in week one.",
+  "start": 0.0,
+  "end": 2.375
+ },
+ {
+  "text": "Two dollars in week two.",
+  "start": 2.775,
+  "end": 4.775
+ },
+ {
+  "text": "Keep adding a dollar every week until week fifty-two.",
+  "start": 5.175,
+  "end": 9.0
+ },
+ {
+  "text": "That's one thousand, three hundred seventy-eight dollars in one year.",
+  "start": 9.4,
+  "end": 13.775
+ },
+ {
+  "text": "An average of twenty-six fifty a week.",
+  "start": 14.175,
+  "end": 17.05
+ },
+ {
+  "text": "Would you try it?",
+  "start": 17.45,
+  "end": 19.05
+ }
+]

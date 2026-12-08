@@ -1,0 +1,27 @@
+[
+ {
+  "text": "A five-dollar coffee.",
+  "start": 0.0,
+  "end": 2.3
+ },
+ {
+  "text": "Your account is a few dollars short. The overdraft fee: thirty-five dollars.",
+  "start": 2.7,
+  "end": 7.525
+ },
+ {
+  "text": "That fee is seven hundred percent of the coffee.",
+  "start": 7.925,
+  "end": 11.375
+ },
+ {
+  "text": "Three small purchases in one day? A hundred and five dollars in fees.",
+  "start": 11.775,
+  "end": 16.65
+ },
+ {
+  "text": "Many banks let you opt out of overdraft coverage. Check yours.",
+  "start": 17.05,
+  "end": 21.35
+ }
+]
