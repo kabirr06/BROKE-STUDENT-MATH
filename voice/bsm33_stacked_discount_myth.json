@@ -1,0 +1,17 @@
+{
+ "name": "bsm33_stacked_discount_myth",
+ "voice": "auto",
+ "tone": [
+  "crisp",
+  "myth"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Fifty percent off, plus an extra twenty percent off, is not seventy percent off.",
+  "Take a hundred-dollar hoodie. Fifty percent off makes it fifty.",
+  "The extra twenty percent comes off the fifty, not the hundred. So it's forty.",
+  "Your real discount is sixty percent, not seventy.",
+  "Every extra discount stacks on the new price. So remember,"
+ ]
+}

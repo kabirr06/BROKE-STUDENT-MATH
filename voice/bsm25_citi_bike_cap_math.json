@@ -1,0 +1,17 @@
+{
+ "name": "bsm25_citi_bike_cap_math",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "confident"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Citi Bike e-bikes are getting cheaper. Here's the math.",
+  "Right now, members pay twenty-seven cents a minute. A thirty-minute ride costs eight dollars and ten cents.",
+  "From January nineteenth, a deal between Mayor Mamdani and Lyft caps member rides up to forty-five minutes at three sixty-five.",
+  "Three hundred long rides a year? About twenty-six seventy now, with the membership. About thirteen thirty-four after.",
+  "A short thirteen-minute ride already costs less than three sixty-five, so the cap matters most on long rides. So yes,"
+ ]
+}

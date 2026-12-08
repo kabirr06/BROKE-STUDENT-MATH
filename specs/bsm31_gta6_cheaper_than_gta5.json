@@ -1,0 +1,126 @@
+{
+ "name": "bsm31_gta6_cheaper_than_gta5",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "MYTH VS MATH #6",
+ "bpm": 100,
+ "chords": [
+  [
+   52,
+   55,
+   59
+  ],
+  [
+   48,
+   52,
+   55
+  ]
+ ],
+ "loop": {
+  "kind": "runloop",
+  "seed": 131,
+  "sky1": "#1c0f1f",
+  "sky2": "#3a1f4a",
+  "hill": "#2a1426",
+  "lava": "#ffcf4a",
+  "plat": "#2b1e33",
+  "top": "#b48cff",
+  "body": "#ff6b6b"
+ },
+ "states": [
+  {
+   "num": 79.99,
+   "fmt": "cents",
+   "color": "#ff6b6b",
+   "label": "GTA 6 standard edition (US)",
+   "at": 0
+  },
+  {
+   "num": 59.99,
+   "fmt": "cents",
+   "label": "GTA 5 at launch, September 2013",
+   "at": 3.4
+  },
+  {
+   "num": 44,
+   "fmt": "pct",
+   "color": "#ffcf4a",
+   "label": "prices up since then (CPI)",
+   "at": 6.8
+  },
+  {
+   "num": 86.47,
+   "fmt": "cents",
+   "color": "#ffcf4a",
+   "label": "GTA 5 in today's dollars",
+   "max": 86.47,
+   "bars": [
+    {
+     "name": "GTA 5 (today $)",
+     "val": 86.47,
+     "color": "#ffcf4a",
+     "fmt": "cents"
+    },
+    {
+     "name": "GTA 6",
+     "val": 79.99,
+     "color": "#3ddc97",
+     "fmt": "cents"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "text": "CHEAPER",
+   "color": "#3ddc97",
+   "label": "in real terms",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "GTA 6 costs <b>$80</b>. GTA 5 was $60. But here's the twist.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "GTA 5 launched in 2013 at <b>$59.99</b>.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Prices have gone up about <i>44%</i> since then.",
+   "size": 60,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "So GTA 5 would cost about <u>$86</u> in today's money.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "In real terms, GTA 6 is the cheaper game. And yet everyone says...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "CPI-U Sep 2013 234.149, Oct 2026 337.511 (BLS). Prices per Rockstar/retailers. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

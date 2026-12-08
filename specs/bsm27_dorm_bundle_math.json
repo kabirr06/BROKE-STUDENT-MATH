@@ -1,0 +1,130 @@
+{
+ "name": "bsm27_dorm_bundle_math",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0a1a1d",
+  "bg2": "#0f2d30",
+  "grid": "#18403f"
+ },
+ "tag": "WHERE IT GOES #7",
+ "bpm": 90,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ]
+ ],
+ "loop": {
+  "kind": "gears",
+  "turns": 2,
+  "bg": "#0a1a1d",
+  "cols": [
+   "#3ddc97",
+   "#ffcf4a",
+   "#5aa9ff",
+   "#ff6b6b"
+  ]
+ },
+ "states": [
+  {
+   "text": "THE BUNDLE",
+   "color": "#3ddc97",
+   "label": "what your dorm price includes",
+   "at": 0
+  },
+  {
+   "num": 13900,
+   "fmt": "money",
+   "label": "avg room & board, public 4-year, per year",
+   "at": 3.4
+  },
+  {
+   "num": 1544.4444444444443,
+   "fmt": "money",
+   "suffix": "/mo",
+   "color": "#ffcf4a",
+   "label": "over a 9-month school year",
+   "at": 6.8
+  },
+  {
+   "num": 323.41999999999996,
+   "fmt": "money",
+   "suffix": "/mo",
+   "color": "#3ddc97",
+   "label": "avg household internet + power + water",
+   "max": 150,
+   "bars": [
+    {
+     "name": "Internet",
+     "val": 81.16,
+     "color": "#5aa9ff"
+    },
+    {
+     "name": "Electric",
+     "val": 142.26,
+     "color": "#ffcf4a"
+    },
+    {
+     "name": "Water",
+     "val": 100,
+     "color": "#3ddc97"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "text": "+ BED + FOOD",
+   "color": "#3ddc97",
+   "label": "furniture and a meal plan, also included",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "Your dorm isn't just a bed. It's a <b>bundle</b>.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Room and board at a public college: about <b>$13,900</b> a year.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Over a 9-month school year, that's about <i>$1,544</i> a month.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Off campus, internet, power and water average about <b>$323</b> a month.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Plus a bed, mattress, desk and a meal plan. So before you compare it to rent, remember...",
+   "size": 48,
+   "hit": false
+  }
+ ],
+ "foot": "College Board 2025-26 room & board; household bills: BroadbandNow 2026, EIA 2024, J.D. Power 2026. Roommates may split bills. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

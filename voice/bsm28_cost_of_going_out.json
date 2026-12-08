@@ -1,0 +1,17 @@
+{
+ "name": "bsm28_cost_of_going_out",
+ "voice": "auto",
+ "tone": [
+  "energetic",
+  "upbeat"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Going out once a week in college costs more than you think.",
+  "Say forty dollars a night. Entry, drinks or food, and a ride home.",
+  "Once a week for a fifteen-week semester, that's six hundred dollars.",
+  "Over four years, forty-eight hundred. Twice a week? Ninety-six hundred.",
+  "Not saying stay in. Just know the number. Because"
+ ]
+}

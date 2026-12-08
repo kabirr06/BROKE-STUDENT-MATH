@@ -1,0 +1,122 @@
+{
+ "name": "bsm33_stacked_discount_myth",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "MYTH VS MATH #7",
+ "bpm": 98,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   53,
+   57,
+   60
+  ]
+ ],
+ "loop": {
+  "kind": "squares",
+  "steps": 8,
+  "pal": [
+   "#211741",
+   "#b48cff",
+   "#130f24",
+   "#ffcf4a"
+  ]
+ },
+ "states": [
+  {
+   "text": "\u2260 70%",
+   "color": "#b48cff",
+   "label": "50% off + extra 20% off",
+   "at": 0
+  },
+  {
+   "num": 50,
+   "fmt": "money",
+   "label": "$100 hoodie, 50% off",
+   "at": 3.4
+  },
+  {
+   "num": 40,
+   "fmt": "money",
+   "color": "#ffcf4a",
+   "label": "extra 20% off the $50",
+   "at": 6.8
+  },
+  {
+   "num": 60,
+   "fmt": "pct",
+   "color": "#3ddc97",
+   "label": "your real total discount",
+   "max": 100,
+   "bars": [
+    {
+     "name": "You pay",
+     "val": 40,
+     "color": "#ffcf4a"
+    },
+    {
+     "name": "You save",
+     "val": 60,
+     "color": "#3ddc97"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "text": "NEW PRICE",
+   "color": "#b48cff",
+   "label": "each discount hits the new price",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "50% off, plus an extra 20% off, is <u>not</u> 70% off.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Take a $100 hoodie. 50% off: <b>$50</b>.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "The extra 20% comes off the $50, not the $100: <i>$40</i>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "So your real discount is <b>60%</b>, not 70%.",
+   "size": 60,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Every extra discount stacks on the new price. So remember...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Simple example. Always check the final price at checkout. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

@@ -1,0 +1,192 @@
+"""Batches 5-7 (Dec 12-14, 3 a day). Same split-screen seamless-loop format as batches 3-4.
+Sourced figures are noted inline; anything that is an example is labelled as one on screen."""
+import json
+TH = {'gold': dict(acc='#ffcf4a', bg1='#14130c', bg2='#2a2410', grid='#3a3218'), 'red': dict(acc='#ff6b6b', bg1='#160f1c', bg2='#2a1426', grid='#3a1f33'),
+      'mint': dict(acc='#3ddc97', bg1='#0e1424', bg2='#14233f', grid='#1f2e50'), 'blue': dict(acc='#5aa9ff', bg1='#0b1426', bg2='#102544', grid='#1a3156'),
+      'teal': dict(acc='#3ddc97', bg1='#0a1a1d', bg2='#0f2d30', grid='#18403f'), 'violet': dict(acc='#b48cff', bg1='#130f24', bg2='#211741', grid='#2e2357')}
+B = lambda a, b, h, size=56, hit=False: dict(a=a, b=b, html=h, size=size, hit=hit)
+G, R, Y, BL, V = '#3ddc97', '#ff6b6b', '#ffcf4a', '#5aa9ff', '#b48cff'
+T = [0, 3.4, 6.8, 10.2, 13.6, 17.4]
+def beats(*hs):
+    return [B(T[i], T[i + 1] - .2, h[0], h[1], h[2] if len(h) > 2 else False) for i, h in enumerate(hs)]
+def st(i, **k):
+    k['at'] = T[i]; return k
+# ---- figures ----
+RATE, CAP, MEMB, RIDES = 0.27, 3.65, 239, 300           # Citi Bike member e-bike $/min, new cap, annual membership; ~300 rides/yr (estimate)
+NOW30 = round(30 * RATE, 2); Y_NOW = MEMB + RIDES * NOW30; Y_NEW = MEMB + RIDES * CAP
+TUI = dict(instate=12290, outstate=32730, private=46350)  # College Board Trends 2026, 2026-27 sticker tuition & fees
+LEC = 5 * 2 * 15 * 2                                      # 5 classes x 2 meetings/wk x 15 wks x 2 semesters = 300
+RB = 13900                                                # College Board 2025-26 room & board, public 4-yr
+NET, ELEC, WATER = 81.16, 142.26, 100                     # BroadbandNow 2026, EIA 2024, J.D. Power Q1 2026
+CPI13, CPI26 = 234.149, 337.511                           # CPI-U Sep 2013, Oct 2026
+GTA5_NOW = round(59.99 * CPI26 / CPI13, 2)
+HOL = 1654                                                # Deloitte 2026 holiday survey, avg household
+S = []
+S.append(dict(name='bsm25_citi_bike_cap_math', theme=TH['blue'], tag='NYC STUDENT #1', bpm=96, chords=[[55, 59, 62], [52, 55, 59]],
+  loop=dict(kind='rollcircle', bg='#0b1426', hue=205, n=16, cycles=6),
+  states=[st(0, text='CITI BIKE', color=BL, label='member e-bike math, NYC'),
+          st(1, num=NOW30, fmt='cents', color=R, label='30-min member e-bike ride today (27¢/min)'),
+          st(2, num=CAP, fmt='cents', color=G, label='cap on member rides up to 45 min, from Jan 19'),
+          st(3, num=Y_NEW, fmt='money', color=G, label=f'{RIDES} long rides + $239 membership, after the cap', max=Y_NOW,
+             bars=[dict(name='Now', val=Y_NOW, color=R), dict(name='After cap', val=Y_NEW, color=G)]),
+          st(4, num=3.51, fmt='cents', color=Y, label='a 13-minute ride: already under the cap')],
+  beats=beats(('Citi Bike e-bikes are getting <b>cheaper</b>. Here\'s the math.', 56),
+              ('Right now members pay 27¢ a minute. A 30-minute ride: <u>$8.10</u>.', 54),
+              ('From Jan 19, member rides up to 45 minutes are capped at <b>$3.65</b>.', 52, True),
+              ('300 long rides a year: <u>$2,669</u> now, about <b>$1,334</b> after.', 54, True),
+              ('A short 13-minute ride is already under $3.65, so the cap matters most on long rides. So...', 48)),
+  foot='Member pricing per Citi Bike/NYC Mayor\'s Office (Nov 2026). 300 rides/yr is an example. Not financial advice.',
+  voice=['clear', 'confident'], lines=["Citi Bike e-bikes are getting cheaper. Here's the math.",
+         "Right now, members pay twenty-seven cents a minute. A thirty-minute ride costs eight dollars and ten cents.",
+         "From January nineteenth, a deal between Mayor Mamdani and Lyft caps member rides up to forty-five minutes at three sixty-five.",
+         "Three hundred long rides a year? About twenty-six seventy now, with the membership. About thirteen thirty-four after.",
+         "A short thirteen-minute ride already costs less than three sixty-five, so the cap matters most on long rides. So yes,"]))
+S.append(dict(name='bsm26_cost_of_skipping_lecture', theme=TH['gold'], tag='REAL BROKE MATH #1', bpm=92, chords=[[60, 64, 67], [57, 60, 64]],
+  loop=dict(kind='pendulum', bg='#14130c', hue=40, k=9),
+  states=[st(0, text='SKIP?', color=Y, label='every lecture has a price tag'),
+          st(1, num=TUI['instate'], fmt='money', label='avg in-state public tuition & fees, 2026-27'),
+          st(2, num=TUI['instate'] / LEC, fmt='cents', color=Y, label='per lecture (300 lectures a year)'),
+          st(3, num=TUI['outstate'] / LEC, fmt='cents', color=R, label='out-of-state, per lecture', max=TUI['private'] / LEC,
+             bars=[dict(name='In-state', val=TUI['instate'] / LEC, color=G), dict(name='Out-of-state', val=TUI['outstate'] / LEC, color=Y),
+                   dict(name='Private', val=TUI['private'] / LEC, color=R)]),
+          st(4, num=TUI['instate'] / 10, fmt='money', color=R, label='skip 1 a week all year (in-state)')],
+  beats=beats(('Every lecture you skip has a <b>price tag</b>.', 60),
+              ('In-state public tuition averages <b>$12,290</b> a year.', 56),
+              ('5 classes, twice a week, 30 weeks: 300 lectures. About <i>$41</i> each.', 52, True),
+              ('Out of state: <u>$109</u>. Private: <u>$155</u>.', 58, True),
+              ('Skip one a week? <u>$1,229</u> a year. A day off for your sanity, though? You can\'t price peace. But...', 46)),
+  foot='College Board Trends in College Pricing 2026 sticker tuition & fees. Assumes 5 classes x 2/wk x 15 wks x 2 semesters. Not financial advice.',
+  voice=['relatable', 'casual'], lines=["Every lecture you skip has a price tag.",
+         "In-state public tuition averages about twelve thousand, two hundred ninety dollars a year.",
+         "Five classes, twice a week, thirty weeks. That's three hundred lectures, about forty-one dollars each.",
+         "Out of state, it's about a hundred and nine. At a private college, about a hundred and fifty-five.",
+         "Skip one a week, and that's twelve hundred dollars a year. A day off for your sanity, though? You can't put a price on peace. But"]))
+S.append(dict(name='bsm27_dorm_bundle_math', theme=TH['teal'], tag='WHERE IT GOES #7', bpm=90, chords=[[57, 60, 64], [53, 57, 60]],
+  loop=dict(kind='gears', turns=2, bg='#0a1a1d', cols=['#3ddc97', '#ffcf4a', '#5aa9ff', '#ff6b6b']),
+  states=[st(0, text='THE BUNDLE', color=G, label='what your dorm price includes'),
+          st(1, num=RB, fmt='money', label='avg room & board, public 4-year, per year'),
+          st(2, num=RB / 9, fmt='money', suffix='/mo', color=Y, label='over a 9-month school year'),
+          st(3, num=NET + ELEC + WATER, fmt='money', suffix='/mo', color=G, label='avg household internet + power + water', max=150,
+             bars=[dict(name='Internet', val=NET, color=BL), dict(name='Electric', val=ELEC, color=Y), dict(name='Water', val=WATER, color=G)]),
+          st(4, text='+ BED + FOOD', color=G, label='furniture and a meal plan, also included')],
+  beats=beats(('Your dorm isn\'t just a bed. It\'s a <b>bundle</b>.', 60),
+              ('Room and board at a public college: about <b>$13,900</b> a year.', 54),
+              ('Over a 9-month school year, that\'s about <i>$1,544</i> a month.', 54, True),
+              ('Off campus, internet, power and water average about <b>$323</b> a month.', 52, True),
+              ('Plus a bed, mattress, desk and a meal plan. So before you compare it to rent, remember...', 48)),
+  foot='College Board 2025-26 room & board; household bills: BroadbandNow 2026, EIA 2024, J.D. Power 2026. Roommates may split bills. Not financial advice.',
+  voice=['explainer', 'calm'], lines=["Your dorm isn't just a bed. It's a bundle.",
+         "Room and board at a public college averages about thirteen thousand, nine hundred dollars a year.",
+         "Over a nine-month school year, that's about fifteen hundred and forty-four dollars a month.",
+         "Off campus, an average household pays about three hundred and twenty-three a month just for internet, power and water.",
+         "Plus a bed, a mattress, a desk, and a meal plan. So before you compare it to rent, remember,"]))
+S.append(dict(name='bsm28_cost_of_going_out', theme=TH['violet'], tag='REAL COST #6', bpm=104, chords=[[57, 60, 64], [52, 55, 59]],
+  loop=dict(kind='wavebars', bg='#130f24', hue=300, cycles=6),
+  states=[st(0, text='NIGHT OUT', color=V, label='the college going-out math'),
+          st(1, num=40, fmt='money', label='example night: entry, drinks or food, ride home'),
+          st(2, num=600, fmt='money', color=Y, label='once a week, 15-week semester'),
+          st(3, num=4800, fmt='money', color=R, label='once a week, 4 years (8 semesters)', max=9600,
+             bars=[dict(name='Once a week', val=4800, color=Y), dict(name='Twice a week', val=9600, color=R)]),
+          st(4, text='YOUR CALL', color=V, label='just know the number')],
+  beats=beats(('Going out once a week in college costs more than you think.', 54),
+              ('Say <b>$40</b> a night: entry, drinks or food, and a ride home.', 54),
+              ('Once a week for a 15-week semester: <i>$600</i>.', 58, True),
+              ('Four years: <u>$4,800</u>. Twice a week: <u>$9,600</u>.', 58, True),
+              ('Not saying stay in. Just know the number, because...', 56)),
+  foot='Example spending; your costs vary. Surveys suggest many students go out less than once a week. Not financial advice.',
+  voice=['energetic', 'upbeat'], lines=["Going out once a week in college costs more than you think.",
+         "Say forty dollars a night. Entry, drinks or food, and a ride home.", "Once a week for a fifteen-week semester, that's six hundred dollars.",
+         "Over four years, forty-eight hundred. Twice a week? Ninety-six hundred.", "Not saying stay in. Just know the number. Because"]))
+S.append(dict(name='bsm29_how_banks_make_money', theme=TH['mint'], tag="LIKE I'M 10 #7", bpm=92, chords=[[55, 59, 62], [57, 60, 64]],
+  loop=dict(kind='squares', steps=8, pal=['#14233f', '#3ddc97', '#0e1424', '#5aa9ff']),
+  states=[st(0, text='YOUR $1,000', color=G, label='where it goes after you deposit it'),
+          st(1, num=900, fmt='money', color=BL, label='lent out, e.g. as a car loan (bank keeps some cash)'),
+          st(2, num=67.86, fmt='cents', suffix='/yr', color=G, label='interest the bank earns at 7.54%'),
+          st(3, num=3.90, fmt='cents', suffix='/yr', color=Y, label='interest you earn at 0.39%', max=70,
+             bars=[dict(name='Bank earns', val=67.86, color=G), dict(name='You earn', val=3.90, color=Y)]),
+          st(4, text='THE SPREAD', color=G, label='that gap is the bank\'s business')],
+  beats=beats(('Your bank doesn\'t keep your money in a <b>vault</b>.', 58),
+              ('You deposit $1,000. The bank keeps some, and lends <b>$900</b> to someone buying a car.', 48),
+              ('They pay the bank 7.54% interest: about <i>$68</i> a year.', 56, True),
+              ('The bank pays you about 0.39%: around <u>$4</u>.', 58, True),
+              ('That gap is how banks make money. And deposits are insured up to $250,000. So remember...', 46)),
+  foot='Rates: Fed G.19 avg 60-mo new car loan 7.54% (Q3 2026); FDIC national savings avg 0.39% (Nov 2026). Simplified example. Not financial advice.',
+  voice=['warm', 'trustworthy'], lines=["Your bank doesn't keep your money in a vault.",
+         "You deposit a thousand dollars. The bank keeps some as cash, and lends nine hundred to someone buying a car.",
+         "They pay the bank seven point five four percent interest. That's about sixty-eight dollars a year.",
+         "The bank pays you the national average, about zero point three nine percent. Around four dollars.",
+         "That gap is how banks make money. And your deposit is insured up to two hundred fifty thousand dollars. So remember,"]))
+S.append(dict(name='bsm30_parallel_markets_explained', theme=TH['gold'], tag="LIKE I'M 10 #8", bpm=94, chords=[[60, 64, 67], [55, 59, 62]],
+  loop=dict(kind='runloop', seed=97, sky1='#1a160b', sky2='#4a3a14', hill='#2a2410', lava='#ff6b6b', plat='#2b2614', top='#ffcf4a', body='#3ddc97'),
+  states=[st(0, text='PARALLEL', color=Y, label='a second, unofficial market'),
+          st(1, num=1, fmt='money', label='official cookie price: 1 per kid'),
+          st(2, num=2, fmt='money', color=R, label='behind the cafeteria, for extras'),
+          st(3, text='$1 vs $2', color=Y, label='same cookie, two prices'),
+          st(4, text='$ vs $', color=Y, label='countries with fixed exchange rates')],
+  beats=beats(('A <b>parallel market</b> is a second, unofficial market for the same thing.', 50),
+              ('Your cafeteria sells cookies for <b>$1</b>, but only one per kid.', 56),
+              ('Kids who want more buy extras behind the cafeteria for <u>$2</u>.', 56, True),
+              ('Two prices, one cookie. The gap shows the official deal is too cheap or too limited.', 50, True),
+              ('Countries get this with dollars when rates are fixed. It\'s often illegal and risky. So...', 48)),
+  foot='Simple made-up example. Parallel currency markets are often illegal and risky (scams, fakes). Not financial advice.',
+  voice=['bright', 'young'], lines=["A parallel market is a second, unofficial market for the same thing.",
+         "Your cafeteria sells cookies for a dollar, but only one per kid.", "Kids who want more buy extras behind the cafeteria, for two dollars.",
+         "Two prices, one cookie. That gap tells you the official deal is too cheap, or too limited.",
+         "Countries get this with dollars, when the government fixes the exchange rate. It's often illegal, and risky. So,"]))
+S.append(dict(name='bsm31_gta6_cheaper_than_gta5', theme=TH['red'], tag='MYTH VS MATH #6', bpm=100, chords=[[52, 55, 59], [48, 52, 55]],
+  loop=dict(kind='runloop', seed=131, sky1='#1c0f1f', sky2='#3a1f4a', hill='#2a1426', lava='#ffcf4a', plat='#2b1e33', top='#b48cff', body='#ff6b6b'),
+  states=[st(0, num=79.99, fmt='cents', color=R, label='GTA 6 standard edition (US)'),
+          st(1, num=59.99, fmt='cents', label='GTA 5 at launch, September 2013'),
+          st(2, num=44, fmt='pct', color=Y, label='prices up since then (CPI)'),
+          st(3, num=GTA5_NOW, fmt='cents', color=Y, label='GTA 5 in today\'s dollars', max=GTA5_NOW,
+             bars=[dict(name='GTA 5 (today $)', val=GTA5_NOW, color=Y, fmt='cents'), dict(name='GTA 6', val=79.99, color=G, fmt='cents')]),
+          st(4, text='CHEAPER', color=G, label='in real terms')],
+  beats=beats(('GTA 6 costs <b>$80</b>. GTA 5 was $60. But here\'s the twist.', 56),
+              ('GTA 5 launched in 2013 at <b>$59.99</b>.', 60),
+              ('Prices have gone up about <i>44%</i> since then.', 60, True),
+              ('So GTA 5 would cost about <u>$86</u> in today\'s money.', 58, True),
+              ('In real terms, GTA 6 is the cheaper game. And yet everyone says...', 54)),
+  foot='CPI-U Sep 2013 234.149, Oct 2026 337.511 (BLS). Prices per Rockstar/retailers. Not financial advice.',
+  voice=['punchy', 'hype'], lines=["G T A 6 costs eighty dollars. G T A 5 was sixty. But here's the twist.",
+         "G T A 5 launched in twenty thirteen, at fifty-nine ninety-nine.", "Prices have gone up about forty-four percent since then.",
+         "So G T A 5 would cost about eighty-six dollars in today's money.", "In real terms, G T A 6 is the cheaper game. And yet everyone says"]))
+S.append(dict(name='bsm32_holiday_spending_hours', theme=TH['mint'], tag='REAL COST #7', bpm=96, chords=[[60, 64, 67], [57, 60, 64]],
+  loop=dict(kind='pendulum', bg='#0e1424', hue=140, k=8),
+  states=[st(0, num=HOL, fmt='money', color=G, label='avg household holiday spending, 2026'),
+          st(1, text='GIFTS + MORE', color=G, label='gifts, food, decor, experiences'),
+          st(2, num=HOL / 15, fmt='hours', color=Y, label='of work at $15/hour (before tax)'),
+          st(3, num=HOL / 7.25, fmt='hours', color=R, label='at the $7.25 federal minimum', max=230,
+             bars=[dict(name='At $15/hr', val=HOL / 15, color=Y, fmt='hours'), dict(name='At $7.25/hr', val=HOL / 7.25, color=R, fmt='hours')]),
+          st(4, text='SET A NUMBER', color=G, label='before you shop')],
+  beats=beats(('The holidays cost the average household about <b>$1,654</b>.', 56),
+              ('That\'s gifts, food, decorations and experiences.', 58),
+              ('At $15 an hour, that\'s about <i>110 hours</i> of work.', 58, True),
+              ('At the $7.25 federal minimum, it\'s <u>228 hours</u>.', 58, True),
+              ('Before tax. So set a number before you shop, because...', 56)),
+  foot='Deloitte 2026 holiday survey (avg household $1,654). Hours before tax. Not financial advice.',
+  voice=['warm', 'story'], lines=["The holidays cost the average household about sixteen hundred and fifty-four dollars.",
+         "That's gifts, food, decorations, and experiences.", "At fifteen dollars an hour, that's about a hundred and ten hours of work.",
+         "At the seven twenty-five federal minimum, it's two hundred and twenty-eight hours.", "And that's before tax. So set a number before you shop. Because"]))
+S.append(dict(name='bsm33_stacked_discount_myth', theme=TH['violet'], tag='MYTH VS MATH #7', bpm=98, chords=[[57, 60, 64], [53, 57, 60]],
+  loop=dict(kind='squares', steps=8, pal=['#211741', '#b48cff', '#130f24', '#ffcf4a']),
+  states=[st(0, text='≠ 70%', color=V, label='50% off + extra 20% off'),
+          st(1, num=50, fmt='money', label='$100 hoodie, 50% off'),
+          st(2, num=40, fmt='money', color=Y, label='extra 20% off the $50'),
+          st(3, num=60, fmt='pct', color=G, label='your real total discount', max=100,
+             bars=[dict(name='You pay', val=40, color=Y), dict(name='You save', val=60, color=G)]),
+          st(4, text='NEW PRICE', color=V, label='each discount hits the new price')],
+  beats=beats(('50% off, plus an extra 20% off, is <u>not</u> 70% off.', 56),
+              ('Take a $100 hoodie. 50% off: <b>$50</b>.', 60),
+              ('The extra 20% comes off the $50, not the $100: <i>$40</i>.', 54, True),
+              ('So your real discount is <b>60%</b>, not 70%.', 60, True),
+              ('Every extra discount stacks on the new price. So remember...', 54)),
+  foot='Simple example. Always check the final price at checkout. Not financial advice.',
+  voice=['crisp', 'myth'], lines=["Fifty percent off, plus an extra twenty percent off, is not seventy percent off.",
+         "Take a hundred-dollar hoodie. Fifty percent off makes it fifty.", "The extra twenty percent comes off the fifty, not the hundred. So it's forty.",
+         "Your real discount is sixty percent, not seventy.", "Every extra discount stacks on the new price. So remember,"]))
+for sp in S:
+    sp.update(scene='splitnum', layout='split', seamless=True, duration=18)
+    lines, tone = sp.pop('lines'), sp.pop('voice'); assert len(lines) == len(sp['beats']), sp['name']
+    json.dump(sp, open(f"specs/{sp['name']}.json", 'w'), indent=1)
+    json.dump(dict(name=sp['name'], voice='auto', tone=tone, speed=1.06, gap=.42, lines=lines), open(f"voice/{sp['name']}.json", 'w'), indent=1)
+    print(sp['name'])

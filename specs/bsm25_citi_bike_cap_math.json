@@ -1,0 +1,121 @@
+{
+ "name": "bsm25_citi_bike_cap_math",
+ "theme": {
+  "acc": "#5aa9ff",
+  "bg1": "#0b1426",
+  "bg2": "#102544",
+  "grid": "#1a3156"
+ },
+ "tag": "NYC STUDENT #1",
+ "bpm": 96,
+ "chords": [
+  [
+   55,
+   59,
+   62
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "rollcircle",
+  "bg": "#0b1426",
+  "hue": 205,
+  "n": 16,
+  "cycles": 6
+ },
+ "states": [
+  {
+   "text": "CITI BIKE",
+   "color": "#5aa9ff",
+   "label": "member e-bike math, NYC",
+   "at": 0
+  },
+  {
+   "num": 8.1,
+   "fmt": "cents",
+   "color": "#ff6b6b",
+   "label": "30-min member e-bike ride today (27\u00a2/min)",
+   "at": 3.4
+  },
+  {
+   "num": 3.65,
+   "fmt": "cents",
+   "color": "#3ddc97",
+   "label": "cap on member rides up to 45 min, from Jan 19",
+   "at": 6.8
+  },
+  {
+   "num": 1334.0,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "300 long rides + $239 membership, after the cap",
+   "max": 2669.0,
+   "bars": [
+    {
+     "name": "Now",
+     "val": 2669.0,
+     "color": "#ff6b6b"
+    },
+    {
+     "name": "After cap",
+     "val": 1334.0,
+     "color": "#3ddc97"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "num": 3.51,
+   "fmt": "cents",
+   "color": "#ffcf4a",
+   "label": "a 13-minute ride: already under the cap",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "Citi Bike e-bikes are getting <b>cheaper</b>. Here's the math.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Right now members pay 27\u00a2 a minute. A 30-minute ride: <u>$8.10</u>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "From Jan 19, member rides up to 45 minutes are capped at <b>$3.65</b>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "300 long rides a year: <u>$2,669</u> now, about <b>$1,334</b> after.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "A short 13-minute ride is already under $3.65, so the cap matters most on long rides. So...",
+   "size": 48,
+   "hit": false
+  }
+ ],
+ "foot": "Member pricing per Citi Bike/NYC Mayor's Office (Nov 2026). 300 rides/yr is an example. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

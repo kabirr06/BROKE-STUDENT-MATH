@@ -1,0 +1,17 @@
+{
+ "name": "bsm27_dorm_bundle_math",
+ "voice": "auto",
+ "tone": [
+  "explainer",
+  "calm"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Your dorm isn't just a bed. It's a bundle.",
+  "Room and board at a public college averages about thirteen thousand, nine hundred dollars a year.",
+  "Over a nine-month school year, that's about fifteen hundred and forty-four dollars a month.",
+  "Off campus, an average household pays about three hundred and twenty-three a month just for internet, power and water.",
+  "Plus a bed, a mattress, a desk, and a meal plan. So before you compare it to rent, remember,"
+ ]
+}

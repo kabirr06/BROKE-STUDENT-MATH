@@ -1,0 +1,124 @@
+{
+ "name": "bsm26_cost_of_skipping_lecture",
+ "theme": {
+  "acc": "#ffcf4a",
+  "bg1": "#14130c",
+  "bg2": "#2a2410",
+  "grid": "#3a3218"
+ },
+ "tag": "REAL BROKE MATH #1",
+ "bpm": 92,
+ "chords": [
+  [
+   60,
+   64,
+   67
+  ],
+  [
+   57,
+   60,
+   64
+  ]
+ ],
+ "loop": {
+  "kind": "pendulum",
+  "bg": "#14130c",
+  "hue": 40,
+  "k": 9
+ },
+ "states": [
+  {
+   "text": "SKIP?",
+   "color": "#ffcf4a",
+   "label": "every lecture has a price tag",
+   "at": 0
+  },
+  {
+   "num": 12290,
+   "fmt": "money",
+   "label": "avg in-state public tuition & fees, 2026-27",
+   "at": 3.4
+  },
+  {
+   "num": 40.96666666666667,
+   "fmt": "cents",
+   "color": "#ffcf4a",
+   "label": "per lecture (300 lectures a year)",
+   "at": 6.8
+  },
+  {
+   "num": 109.1,
+   "fmt": "cents",
+   "color": "#ff6b6b",
+   "label": "out-of-state, per lecture",
+   "max": 154.5,
+   "bars": [
+    {
+     "name": "In-state",
+     "val": 40.96666666666667,
+     "color": "#3ddc97"
+    },
+    {
+     "name": "Out-of-state",
+     "val": 109.1,
+     "color": "#ffcf4a"
+    },
+    {
+     "name": "Private",
+     "val": 154.5,
+     "color": "#ff6b6b"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "num": 1229.0,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "skip 1 a week all year (in-state)",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "Every lecture you skip has a <b>price tag</b>.",
+   "size": 60,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "In-state public tuition averages <b>$12,290</b> a year.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "5 classes, twice a week, 30 weeks: 300 lectures. About <i>$41</i> each.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Out of state: <u>$109</u>. Private: <u>$155</u>.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Skip one a week? <u>$1,229</u> a year. A day off for your sanity, though? You can't price peace. But...",
+   "size": 46,
+   "hit": false
+  }
+ ],
+ "foot": "College Board Trends in College Pricing 2026 sticker tuition & fees. Assumes 5 classes x 2/wk x 15 wks x 2 semesters. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

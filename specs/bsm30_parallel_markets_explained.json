@@ -1,0 +1,109 @@
+{
+ "name": "bsm30_parallel_markets_explained",
+ "theme": {
+  "acc": "#ffcf4a",
+  "bg1": "#14130c",
+  "bg2": "#2a2410",
+  "grid": "#3a3218"
+ },
+ "tag": "LIKE I'M 10 #8",
+ "bpm": 94,
+ "chords": [
+  [
+   60,
+   64,
+   67
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "runloop",
+  "seed": 97,
+  "sky1": "#1a160b",
+  "sky2": "#4a3a14",
+  "hill": "#2a2410",
+  "lava": "#ff6b6b",
+  "plat": "#2b2614",
+  "top": "#ffcf4a",
+  "body": "#3ddc97"
+ },
+ "states": [
+  {
+   "text": "PARALLEL",
+   "color": "#ffcf4a",
+   "label": "a second, unofficial market",
+   "at": 0
+  },
+  {
+   "num": 1,
+   "fmt": "money",
+   "label": "official cookie price: 1 per kid",
+   "at": 3.4
+  },
+  {
+   "num": 2,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "behind the cafeteria, for extras",
+   "at": 6.8
+  },
+  {
+   "text": "$1 vs $2",
+   "color": "#ffcf4a",
+   "label": "same cookie, two prices",
+   "at": 10.2
+  },
+  {
+   "text": "$ vs $",
+   "color": "#ffcf4a",
+   "label": "countries with fixed exchange rates",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "A <b>parallel market</b> is a second, unofficial market for the same thing.",
+   "size": 50,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Your cafeteria sells cookies for <b>$1</b>, but only one per kid.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Kids who want more buy extras behind the cafeteria for <u>$2</u>.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Two prices, one cookie. The gap shows the official deal is too cheap or too limited.",
+   "size": 50,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Countries get this with dollars when rates are fixed. It's often illegal and risky. So...",
+   "size": 48,
+   "hit": false
+  }
+ ],
+ "foot": "Simple made-up example. Parallel currency markets are often illegal and risky (scams, fakes). Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

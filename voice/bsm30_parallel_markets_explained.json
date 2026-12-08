@@ -1,0 +1,17 @@
+{
+ "name": "bsm30_parallel_markets_explained",
+ "voice": "auto",
+ "tone": [
+  "bright",
+  "young"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "A parallel market is a second, unofficial market for the same thing.",
+  "Your cafeteria sells cookies for a dollar, but only one per kid.",
+  "Kids who want more buy extras behind the cafeteria, for two dollars.",
+  "Two prices, one cookie. That gap tells you the official deal is too cheap, or too limited.",
+  "Countries get this with dollars, when the government fixes the exchange rate. It's often illegal, and risky. So,"
+ ]
+}

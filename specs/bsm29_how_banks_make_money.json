@@ -1,0 +1,125 @@
+{
+ "name": "bsm29_how_banks_make_money",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "LIKE I'M 10 #7",
+ "bpm": 92,
+ "chords": [
+  [
+   55,
+   59,
+   62
+  ],
+  [
+   57,
+   60,
+   64
+  ]
+ ],
+ "loop": {
+  "kind": "squares",
+  "steps": 8,
+  "pal": [
+   "#14233f",
+   "#3ddc97",
+   "#0e1424",
+   "#5aa9ff"
+  ]
+ },
+ "states": [
+  {
+   "text": "YOUR $1,000",
+   "color": "#3ddc97",
+   "label": "where it goes after you deposit it",
+   "at": 0
+  },
+  {
+   "num": 900,
+   "fmt": "money",
+   "color": "#5aa9ff",
+   "label": "lent out, e.g. as a car loan (bank keeps some cash)",
+   "at": 3.4
+  },
+  {
+   "num": 67.86,
+   "fmt": "cents",
+   "suffix": "/yr",
+   "color": "#3ddc97",
+   "label": "interest the bank earns at 7.54%",
+   "at": 6.8
+  },
+  {
+   "num": 3.9,
+   "fmt": "cents",
+   "suffix": "/yr",
+   "color": "#ffcf4a",
+   "label": "interest you earn at 0.39%",
+   "max": 70,
+   "bars": [
+    {
+     "name": "Bank earns",
+     "val": 67.86,
+     "color": "#3ddc97"
+    },
+    {
+     "name": "You earn",
+     "val": 3.9,
+     "color": "#ffcf4a"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "text": "THE SPREAD",
+   "color": "#3ddc97",
+   "label": "that gap is the bank's business",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "Your bank doesn't keep your money in a <b>vault</b>.",
+   "size": 58,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "You deposit $1,000. The bank keeps some, and lends <b>$900</b> to someone buying a car.",
+   "size": 48,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "They pay the bank 7.54% interest: about <i>$68</i> a year.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "The bank pays you about 0.39%: around <u>$4</u>.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "That gap is how banks make money. And deposits are insured up to $250,000. So remember...",
+   "size": 46,
+   "hit": false
+  }
+ ],
+ "foot": "Rates: Fed G.19 avg 60-mo new car loan 7.54% (Q3 2026); FDIC national savings avg 0.39% (Nov 2026). Simplified example. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

@@ -1,0 +1,17 @@
+{
+ "name": "bsm29_how_banks_make_money",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "trustworthy"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Your bank doesn't keep your money in a vault.",
+  "You deposit a thousand dollars. The bank keeps some as cash, and lends nine hundred to someone buying a car.",
+  "They pay the bank seven point five four percent interest. That's about sixty-eight dollars a year.",
+  "The bank pays you the national average, about zero point three nine percent. Around four dollars.",
+  "That gap is how banks make money. And your deposit is insured up to two hundred fifty thousand dollars. So remember,"
+ ]
+}

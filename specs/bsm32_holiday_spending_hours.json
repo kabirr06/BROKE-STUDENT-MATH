@@ -1,0 +1,121 @@
+{
+ "name": "bsm32_holiday_spending_hours",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "REAL COST #7",
+ "bpm": 96,
+ "chords": [
+  [
+   60,
+   64,
+   67
+  ],
+  [
+   57,
+   60,
+   64
+  ]
+ ],
+ "loop": {
+  "kind": "pendulum",
+  "bg": "#0e1424",
+  "hue": 140,
+  "k": 8
+ },
+ "states": [
+  {
+   "num": 1654,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "avg household holiday spending, 2026",
+   "at": 0
+  },
+  {
+   "text": "GIFTS + MORE",
+   "color": "#3ddc97",
+   "label": "gifts, food, decor, experiences",
+   "at": 3.4
+  },
+  {
+   "num": 110.26666666666667,
+   "fmt": "hours",
+   "color": "#ffcf4a",
+   "label": "of work at $15/hour (before tax)",
+   "at": 6.8
+  },
+  {
+   "num": 228.13793103448276,
+   "fmt": "hours",
+   "color": "#ff6b6b",
+   "label": "at the $7.25 federal minimum",
+   "max": 230,
+   "bars": [
+    {
+     "name": "At $15/hr",
+     "val": 110.26666666666667,
+     "color": "#ffcf4a",
+     "fmt": "hours"
+    },
+    {
+     "name": "At $7.25/hr",
+     "val": 228.13793103448276,
+     "color": "#ff6b6b",
+     "fmt": "hours"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "text": "SET A NUMBER",
+   "color": "#3ddc97",
+   "label": "before you shop",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "The holidays cost the average household about <b>$1,654</b>.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "That's gifts, food, decorations and experiences.",
+   "size": 58,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "At $15 an hour, that's about <i>110 hours</i> of work.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "At the $7.25 federal minimum, it's <u>228 hours</u>.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Before tax. So set a number before you shop, because...",
+   "size": 56,
+   "hit": false
+  }
+ ],
+ "foot": "Deloitte 2026 holiday survey (avg household $1,654). Hours before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

@@ -1,0 +1,17 @@
+{
+ "name": "bsm32_holiday_spending_hours",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "The holidays cost the average household about sixteen hundred and fifty-four dollars.",
+  "That's gifts, food, decorations, and experiences.",
+  "At fifteen dollars an hour, that's about a hundred and ten hours of work.",
+  "At the seven twenty-five federal minimum, it's two hundred and twenty-eight hours.",
+  "And that's before tax. So set a number before you shop. Because"
+ ]
+}

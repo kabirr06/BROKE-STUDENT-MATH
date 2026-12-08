@@ -1,0 +1,118 @@
+{
+ "name": "bsm28_cost_of_going_out",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "REAL COST #6",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#130f24",
+  "hue": 300,
+  "cycles": 6
+ },
+ "states": [
+  {
+   "text": "NIGHT OUT",
+   "color": "#b48cff",
+   "label": "the college going-out math",
+   "at": 0
+  },
+  {
+   "num": 40,
+   "fmt": "money",
+   "label": "example night: entry, drinks or food, ride home",
+   "at": 3.4
+  },
+  {
+   "num": 600,
+   "fmt": "money",
+   "color": "#ffcf4a",
+   "label": "once a week, 15-week semester",
+   "at": 6.8
+  },
+  {
+   "num": 4800,
+   "fmt": "money",
+   "color": "#ff6b6b",
+   "label": "once a week, 4 years (8 semesters)",
+   "max": 9600,
+   "bars": [
+    {
+     "name": "Once a week",
+     "val": 4800,
+     "color": "#ffcf4a"
+    },
+    {
+     "name": "Twice a week",
+     "val": 9600,
+     "color": "#ff6b6b"
+    }
+   ],
+   "at": 10.2
+  },
+  {
+   "text": "YOUR CALL",
+   "color": "#b48cff",
+   "label": "just know the number",
+   "at": 13.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "Going out once a week in college costs more than you think.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Say <b>$40</b> a night: entry, drinks or food, and a ride home.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Once a week for a 15-week semester: <i>$600</i>.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Four years: <u>$4,800</u>. Twice a week: <u>$9,600</u>.",
+   "size": 58,
+   "hit": true
+  },
+  {
+   "a": 13.6,
+   "b": 17.2,
+   "html": "Not saying stay in. Just know the number, because...",
+   "size": 56,
+   "hit": false
+  }
+ ],
+ "foot": "Example spending; your costs vary. Surveys suggest many students go out less than once a week. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18
+}

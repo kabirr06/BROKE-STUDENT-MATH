@@ -1,0 +1,17 @@
+{
+ "name": "bsm26_cost_of_skipping_lecture",
+ "voice": "auto",
+ "tone": [
+  "relatable",
+  "casual"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "Every lecture you skip has a price tag.",
+  "In-state public tuition averages about twelve thousand, two hundred ninety dollars a year.",
+  "Five classes, twice a week, thirty weeks. That's three hundred lectures, about forty-one dollars each.",
+  "Out of state, it's about a hundred and nine. At a private college, about a hundred and fifty-five.",
+  "Skip one a week, and that's twelve hundred dollars a year. A day off for your sanity, though? You can't put a price on peace. But"
+ ]
+}
