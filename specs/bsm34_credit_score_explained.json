@@ -39,7 +39,7 @@
    "fmt": "pct",
    "color": "#3ddc97",
    "label": "paying on time: the biggest part",
-   "at": 3.4
+   "at": 5.095
   },
   {
    "num": 30,
@@ -67,53 +67,61 @@
      "fmt": "pct"
     }
    ],
-   "at": 6.8
+   "at": 10.415
   },
   {
    "text": "7 YEARS",
    "color": "#ff6b6b",
    "label": "how long a late payment can stay on your report",
-   "at": 10.2
+   "at": 15.835
   },
   {
    "text": "TRUST",
    "color": "#5aa9ff",
    "label": "lenders use it to decide, and to set your rate",
-   "at": 13.6
+   "at": 21.155
+  },
+  {
+   "text": "300\u2013850",
+   "color": "#5aa9ff",
+   "label": "a credit score = your money report card",
+   "at": 26.583,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 5.095,
    "html": "A <b>credit score</b> is a report card for how you handle borrowed money.",
    "size": 50,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 5.095,
+   "b": 10.415,
    "html": "The biggest part, about <b>35%</b>: do you pay on time?",
    "size": 58,
    "hit": true
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 10.415,
+   "b": 15.835,
    "html": "Next, about <i>30%</i>: how much of your credit limit you're using.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 15.835,
+   "b": 21.155,
    "html": "Miss a payment and it can stay on your report for up to <u>7 years</u>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 21.155,
+   "b": 27.3333,
    "html": "Lenders use it to decide if they trust you, and what rate you pay. So...",
    "size": 50,
    "hit": false
@@ -123,5 +131,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 27.3333,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

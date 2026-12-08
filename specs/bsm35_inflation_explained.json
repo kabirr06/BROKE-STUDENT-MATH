@@ -39,14 +39,14 @@
    "suffix": "%",
    "color": "#ff6b6b",
    "label": "US prices, 12 months to Sept 2026 (CPI)",
-   "at": 3.4
+   "at": 5.045
   },
   {
    "num": 103.7,
    "fmt": "cents",
    "color": "#ff6b6b",
    "label": "what $100 of stuff from a year ago costs",
-   "at": 6.8
+   "at": 10.915
   },
   {
    "num": 122,
@@ -66,47 +66,55 @@
      "color": "#ff6b6b"
     }
    ],
-   "at": 10.2
+   "at": 17.11
   },
   {
    "text": "RAISE?",
    "color": "#ffcf4a",
    "label": "if your pay grows slower, you fall behind",
-   "at": 13.6
+   "at": 23.13
+  },
+  {
+   "text": "INFLATION",
+   "color": "#ffcf4a",
+   "label": "when prices go up, your dollar buys less",
+   "at": 27.417,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 5.045,
    "html": "<b>Inflation</b> means prices go up, so each dollar buys a bit less.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 5.045,
+   "b": 10.915,
    "html": "Over the year to September, US prices rose about <u>3.7%</u>.",
    "size": 56,
    "hit": true
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 10.915,
+   "b": 17.11,
    "html": "So $100 of stuff from a year ago now costs about <b>$103.70</b>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 17.11,
+   "b": 23.13,
    "html": "Over five years? That same $100 of stuff costs about <u>$122</u>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 23.13,
+   "b": 28.1667,
    "html": "If your pay grows slower than that, you're falling behind. That's why...",
    "size": 50,
    "hit": false
@@ -116,5 +124,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 28.1667,
+ "duration_unvoiced": 18,
+ "voiced": true
 }

@@ -45,14 +45,14 @@
    "suffix": "/mo",
    "color": "#5aa9ff",
    "label": "spread over 36 months",
-   "at": 3.4
+   "at": 3.67
   },
   {
    "num": 4396,
    "fmt": "money",
    "color": "#ff6b6b",
    "label": "new phone every 2 years, for 8 years",
-   "at": 6.8
+   "at": 8.34
   },
   {
    "num": 2198,
@@ -72,48 +72,57 @@
      "color": "#3ddc97"
     }
    ],
-   "at": 10.2
+   "at": 13.335
   },
   {
    "num": 2198,
    "fmt": "money",
    "color": "#3ddc97",
    "label": "kept by waiting",
-   "at": 13.6
+   "at": 17.33
+  },
+  {
+   "num": 1099,
+   "fmt": "money",
+   "color": "#3ddc97",
+   "label": "example new phone price",
+   "at": 23.05,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 3.67,
    "html": "A new phone costs about <b>$1,099</b>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 3.67,
+   "b": 8.34,
    "html": "Split over 36 months it feels like only <i>$30.53</i> a month.",
    "size": 56,
    "hit": false
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 8.34,
+   "b": 13.335,
    "html": "Upgrade every 2 years for 8 years: <u>$4,396</u>.",
    "size": 58,
    "hit": true
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 13.335,
+   "b": 17.33,
    "html": "Every 4 years instead: <b>$2,198</b>.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 13.6,
-   "b": 17.2,
+   "a": 17.33,
+   "b": 23.8,
    "html": "Same 8 years, $2,198 kept, just by waiting. Next time you want to upgrade...",
    "size": 50,
    "hit": false
@@ -123,5 +132,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 18
+ "duration": 23.8,
+ "duration_unvoiced": 18,
+ "voiced": true
 }
