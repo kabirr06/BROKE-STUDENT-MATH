@@ -142,5 +142,13 @@
  {
   "name": "bsm36_phone_upgrade_math",
   "voice": "af_jessica"
+ },
+ {
+  "name": "bsm37_curry_take_home",
+  "voice": "am_fenrir"
+ },
+ {
+  "name": "bsm38_borrow_not_sell",
+  "voice": "bm_daniel"
  }
 ]
