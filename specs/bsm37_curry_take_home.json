@@ -1,0 +1,121 @@
+{
+ "name": "bsm37_curry_take_home",
+ "theme": {
+  "acc": "#ffcf4a",
+  "bg1": "#14130c",
+  "bg2": "#2a2410",
+  "grid": "#3a3218"
+ },
+ "tag": "REAL MONEY #1",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "gears",
+  "turns": 2,
+  "bg": "#14130c",
+  "cols": [
+   "#ffcf4a",
+   "#5aa9ff",
+   "#3ddc97",
+   "#ff6b6b"
+  ]
+ },
+ "states": [
+  {
+   "text": "$59.6M",
+   "color": "#ffcf4a",
+   "label": "Steph Curry's 2025-26 salary",
+   "at": 0
+  },
+  {
+   "text": "\u2212$22.0M",
+   "color": "#ff6b6b",
+   "label": "federal income tax (37% top bracket)",
+   "at": 3.4
+  },
+  {
+   "text": "\u2212$7.9M",
+   "color": "#ff6b6b",
+   "label": "California income tax (~13.3%)",
+   "at": 6.8
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "the real number is next",
+   "at": 10.2
+  },
+  {
+   "text": "\u2212$3.2M",
+   "color": "#ff6b6b",
+   "label": "Medicare + agent fee (3%)",
+   "at": 13.6
+  },
+  {
+   "text": "$26.5M",
+   "color": "#3ddc97",
+   "label": "estimated take-home: about 44%",
+   "at": 17.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "Steph Curry makes <i>$59.6 million</i> this season. How much does he keep?",
+   "size": 50,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "Federal income tax takes about <u>$22 million</u>.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "California takes about <u>$7.9 million</u> more.",
+   "size": 56,
+   "hit": false
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Before the final number: <b>like and subscribe</b> for more real-money math.",
+   "size": 50,
+   "hit": false
+  },
+  {
+   "a": 13.6,
+   "b": 16.8,
+   "html": "Medicare and a 3% agent fee: about <u>$3.2 million</u>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 17.0,
+   "b": 20.6,
+   "html": "What he keeps: about <b>$26.5 million</b>. Less than half. Because...",
+   "size": 52,
+   "hit": true
+  }
+ ],
+ "foot": "2025-26 salary $59.6M. Estimate: 2026 federal brackets (IRS), FICA (SSA), CA top rate 13.3%, assumed 3% agent fee; ignores jock tax, escrow, deductions. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 21
+}

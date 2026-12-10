@@ -1,0 +1,116 @@
+{
+ "name": "bsm38_borrow_not_sell",
+ "theme": {
+  "acc": "#5aa9ff",
+  "bg1": "#0b1426",
+  "bg2": "#102544",
+  "grid": "#1a3156"
+ },
+ "tag": "REAL MONEY #2",
+ "bpm": 94,
+ "chords": [
+  [
+   55,
+   59,
+   62
+  ],
+  [
+   52,
+   55,
+   59
+  ]
+ ],
+ "loop": {
+  "kind": "pendulum",
+  "bg": "#0b1426",
+  "hue": 215,
+  "k": 7
+ },
+ "states": [
+  {
+   "text": "$12.5B",
+   "color": "#5aa9ff",
+   "label": "margin loan lined up for the Twitter deal, 2022",
+   "at": 0
+  },
+  {
+   "text": "$62.5B",
+   "color": "#ffcf4a",
+   "label": "Tesla stock pledged as collateral",
+   "at": 3.4
+  },
+  {
+   "text": "SELL = TAX",
+   "color": "#ff6b6b",
+   "label": "stock gains are taxed when you sell",
+   "at": 6.8
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "the trick is next",
+   "at": 10.2
+  },
+  {
+   "text": "$2.38M vs $0",
+   "color": "#3ddc97",
+   "label": "tax on $10M: sell it vs borrow against it",
+   "at": 13.6
+  },
+  {
+   "text": "BORROW",
+   "color": "#3ddc97",
+   "label": "a loan isn't income, so no income tax on it",
+   "at": 17.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.1999999999999997,
+   "html": "In 2022, Elon Musk lined up a <b>$12.5 billion</b> loan to help buy Twitter.",
+   "size": 50,
+   "hit": false
+  },
+  {
+   "a": 3.4,
+   "b": 6.6,
+   "html": "The collateral? <i>$62.5 billion</i> of his Tesla stock.",
+   "size": 56,
+   "hit": true
+  },
+  {
+   "a": 6.8,
+   "b": 10.0,
+   "html": "Why borrow instead of sell? Selling stock <u>triggers tax</u>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 10.2,
+   "b": 13.4,
+   "html": "Hit <b>like and subscribe</b>, because next is how the rich pay less.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 13.6,
+   "b": 16.8,
+   "html": "Sell $10M of stock bought for almost nothing: about <u>$2.38M</u> tax. Borrow it: <b>$0</b> tax.",
+   "size": 46,
+   "hit": true
+  },
+  {
+   "a": 17.0,
+   "b": 20.6,
+   "html": "Musk later dropped that loan and sold stock instead. But that's why billionaires borrow. So...",
+   "size": 46,
+   "hit": false
+  }
+ ],
+ "foot": "Margin loan per Twitter SEC filings (Apr\u2013May 2022; later terminated). 23.8% = 20% top long-term rate + 3.8% NIIT. Loans charge interest and can be called. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 21
+}

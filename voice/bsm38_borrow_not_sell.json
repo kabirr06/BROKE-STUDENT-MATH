@@ -1,0 +1,18 @@
+{
+ "name": "bsm38_borrow_not_sell",
+ "voice": "auto",
+ "tone": [
+  "calm",
+  "documentary"
+ ],
+ "speed": 1.06,
+ "gap": 0.42,
+ "lines": [
+  "In twenty twenty-two, Elon Musk lined up a twelve and a half billion dollar loan to help buy Twitter.",
+  "The collateral? Sixty-two and a half billion dollars of his Tesla stock.",
+  "Why borrow instead of selling? Because selling stock triggers tax.",
+  "Hit like and subscribe, because next is how the richest people pay less.",
+  "Sell ten million of stock you bought for almost nothing, and that's about two point four million in federal tax. Borrow against it instead? Zero tax, just interest.",
+  "Musk later dropped that loan and sold stock instead. But that's the reason billionaires borrow. So,"
+ ]
+}
