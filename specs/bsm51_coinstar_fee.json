@@ -1,0 +1,103 @@
+{
+ "name": "bsm51_coinstar_fee",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "RARE MONEY #3",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "seed": 15,
+  "bg": "#0f1b2e"
+ },
+ "states": [
+  {
+   "text": "\u2212$12",
+   "color": "#ff6b6b",
+   "label": "per $100 of coins, cash option",
+   "at": 0
+  },
+  {
+   "text": "~12%",
+   "color": "#ffcf4a",
+   "label": "plus a transaction fee at some kiosks",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$0",
+   "color": "#3ddc97",
+   "label": "or roll coins, deposit at your bank",
+   "at": 9.4
+  },
+  {
+   "text": "+$12",
+   "color": "#3ddc97",
+   "label": "kept",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "That coin machine keeps about <u>$12</u> of every $100.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Coinstar's cash fee is around <i>12%</i>, depending on location.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Pick the eGift card option and the fee is usually <b>$0</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Same coins, $12 more. Before you dump that jar...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Fees vary by kiosk (about 11.9-12.9% reported in 2026); check the screen before you confirm. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "insider"
+}

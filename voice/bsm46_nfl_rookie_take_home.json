@@ -1,0 +1,17 @@
+{
+ "name": "bsm46_nfl_rookie_take_home",
+ "voice": "auto",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "An NFL rookie on the minimum makes eight hundred eighty-five thousand. What actually hits his bank?",
+  "Federal income tax takes about two hundred seventy-seven thousand.",
+  "Quick, like and subscribe. The answer is next.",
+  "Plus about thirty thousand in payroll tax, and a three percent agent fee. He keeps about five fifty-one.",
+  "That is about thirty thousand six hundred per game check, if he stays on the roster. Because"
+ ]
+}

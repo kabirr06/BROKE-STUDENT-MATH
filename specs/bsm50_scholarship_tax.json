@@ -1,0 +1,104 @@
+{
+ "name": "bsm50_scholarship_tax",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "RARE MONEY #2",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#130f24",
+  "hue": 250,
+  "cycles": 5
+ },
+ "states": [
+  {
+   "text": "TAXABLE?",
+   "color": "#ff6b6b",
+   "label": "scholarship money",
+   "at": 0
+  },
+  {
+   "text": "ROOM & BOARD",
+   "color": "#ffcf4a",
+   "label": "IRS Pub 970",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "+$890",
+   "color": "#ff6b6b",
+   "label": "2026, single, not a dependent",
+   "at": 9.4
+  },
+  {
+   "text": "1098-T",
+   "color": "#5aa9ff",
+   "label": "your school sends it",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "Your scholarship can be <u>taxable</u>. Most students don't know.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Tuition and books: tax-free. Housing and food: <i>taxable income</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "$15K job + $10K housing scholarship: about <b>$890</b> more federal tax.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Check your 1098-T before you file. Because...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "IRS Pub 970: qualified scholarships cover tuition, fees, books, supplies only. Example, 2026 brackets. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "insider"
+}

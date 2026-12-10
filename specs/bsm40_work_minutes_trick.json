@@ -1,0 +1,105 @@
+{
+ "name": "bsm40_work_minutes_trick",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "QUICK TRICK #2",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "seed": 4,
+  "bg": "#1a1222",
+  "bg2": "#211629",
+  "hue": 330
+ },
+ "states": [
+  {
+   "text": "$25",
+   "color": "#ffcf4a",
+   "label": "= how much of your time?",
+   "at": 0
+  },
+  {
+   "text": "\u00f7 PAY \u00d7 60",
+   "color": "#5aa9ff",
+   "label": "the formula",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "100 MIN",
+   "color": "#ff6b6b",
+   "label": "$25 \u00f7 $15 \u00d7 60, before tax",
+   "at": 9.4
+  },
+  {
+   "text": "WORTH IT?",
+   "color": "#3ddc97",
+   "label": "your call",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "How many <b>minutes of work</b> is that $25 thing?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Divide the price by your hourly pay, times 60.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "At $15 an hour: <u>100 minutes</u> of work.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Still worth it? Now you know. Next time you see a price...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Before tax; after tax it takes longer. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "instant_trick"
+}

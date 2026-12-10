@@ -1,0 +1,104 @@
+{
+ "name": "bsm44_side_hustle_tax",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "REAL MONEY #3",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#130f24",
+  "hue": 250,
+  "cycles": 5
+ },
+ "states": [
+  {
+   "text": "$261",
+   "color": "#3ddc97",
+   "label": "saved per $1,000 of costs",
+   "at": 0
+  },
+  {
+   "text": "PROFIT \u2212 COSTS",
+   "color": "#5aa9ff",
+   "label": "what gets taxed",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "26.1%",
+   "color": "#ffcf4a",
+   "label": "12% + 15.3% \u00d7 92.35%",
+   "at": 9.4
+  },
+  {
+   "text": "RECEIPTS",
+   "color": "#3ddc97",
+   "label": "ordinary & necessary costs only",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "Got a side hustle? <b>$1,000</b> of costs can save you about <b>$261</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Business costs come off your profit before tax.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "In the 12% bracket: 12% income tax plus about <u>14.1%</u> self-employment tax.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Only real business costs, keep receipts. Comment your hustle and...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Federal only; 12% bracket; SE tax 15.3% on 92.35% of profit (IRS). Simplified. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "comment_starter"
+}

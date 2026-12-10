@@ -1,0 +1,17 @@
+{
+ "name": "bsm43_unit_price_trick",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Twelve ounces for three forty-nine, or twenty for five twenty-nine? Most people guess wrong.",
+  "Divide price by size. The small one is twenty-nine cents an ounce.",
+  "Quick, like and subscribe. The answer is next.",
+  "The big one is twenty-six and a half cents an ounce. Big wins, by nine percent.",
+  "But only if you actually use it all. So next time"
+ ]
+}

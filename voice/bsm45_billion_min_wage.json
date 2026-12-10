@@ -1,0 +1,17 @@
+{
+ "name": "bsm45_billion_min_wage",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "One billion dollars equals sixty-six thousand years of minimum wage work.",
+  "At seven twenty-five an hour, that is a hundred thirty-eight million hours.",
+  "Quick, like and subscribe. The answer is next.",
+  "Full time is two thousand eighty hours a year. So, sixty-six thousand, three hundred years.",
+  "Start before the pyramids were built, and you would still be working. That is how big"
+ ]
+}

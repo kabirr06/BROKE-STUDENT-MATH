@@ -1,0 +1,103 @@
+{
+ "name": "bsm53_gift_card_deal_math",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "MONEY ADVENT #2",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "seed": 17,
+  "bg": "#0f1b2e"
+ },
+ "states": [
+  {
+   "text": "NOT 20%",
+   "color": "#ff6b6b",
+   "label": "the holiday deal",
+   "at": 0
+  },
+  {
+   "text": "$100 \u2192 $120",
+   "color": "#ffcf4a",
+   "label": "if you use the card",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "16.7%",
+   "color": "#3ddc97",
+   "label": "real discount",
+   "at": 9.4
+  },
+  {
+   "text": "0%",
+   "color": "#ff6b6b",
+   "label": "if unused",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "\"Spend $100, get a $20 gift card\" is <u>not</u> 20% off.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "You paid $100 for <i>$120</i> of stuff.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "$20 \u00f7 $120 = <b>16.7% off</b>. And only if you use the card.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Forget it in a drawer and it's 0%. So before you chase that deal...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Example promo math. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "wrong_answer"
+}

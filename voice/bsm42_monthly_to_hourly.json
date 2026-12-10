@@ -1,0 +1,17 @@
+{
+ "name": "bsm42_monthly_to_hourly",
+ "voice": "auto",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "A job offer says three thousand dollars a month. What is that an hour?",
+  "Divide by one seventy-three. That is it.",
+  "Quick, like and subscribe. The answer is next.",
+  "Three thousand divided by one seventy-three is about seventeen thirty-four an hour.",
+  "Now you can compare any two offers. Next time"
+ ]
+}

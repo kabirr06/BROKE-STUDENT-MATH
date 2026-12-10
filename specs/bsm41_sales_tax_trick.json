@@ -1,0 +1,104 @@
+{
+ "name": "bsm41_sales_tax_trick",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "QUICK TRICK #3",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#130f24",
+  "hue": 250,
+  "cycles": 5
+ },
+ "states": [
+  {
+   "text": "8% TAX",
+   "color": "#ffcf4a",
+   "label": "on a $35 item",
+   "at": 0
+  },
+  {
+   "text": "$3.50",
+   "color": "#5aa9ff",
+   "label": "10% of $35",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$2.80",
+   "color": "#3ddc97",
+   "label": "8% = 10% minus a fifth",
+   "at": 9.4
+  },
+  {
+   "text": "$37.80",
+   "color": "#3ddc97",
+   "label": "price + tax",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "Most people can't do <b>8% sales tax</b> in their head.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Take 10%: $35 becomes <i>$3.50</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Subtract a fifth of that, 70\u00a2. Tax = <b>$2.80</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Total: <b>$37.80</b>. Works for any price, so...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Example 8% rate; your local rate may differ. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "wrong_answer"
+}

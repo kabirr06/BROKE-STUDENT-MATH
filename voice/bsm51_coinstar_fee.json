@@ -1,0 +1,17 @@
+{
+ "name": "bsm51_coinstar_fee",
+ "voice": "auto",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "That coin machine keeps about twelve dollars of every hundred.",
+  "The Coinstar cash fee is around twelve percent, depending on location.",
+  "Quick, like and subscribe. The answer is next.",
+  "Pick the eGift card option, and the fee is usually zero.",
+  "Same coins, twelve dollars more. Before you dump that jar,"
+ ]
+}

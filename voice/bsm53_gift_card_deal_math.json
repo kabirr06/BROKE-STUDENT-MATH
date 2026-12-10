@@ -1,0 +1,17 @@
+{
+ "name": "bsm53_gift_card_deal_math",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Spend a hundred, get a twenty dollar gift card. That is not twenty percent off.",
+  "You paid a hundred dollars for a hundred twenty of stuff.",
+  "Quick, like and subscribe. The answer is next.",
+  "Twenty divided by one twenty is sixteen point seven percent off. And only if you use the card.",
+  "Forget it in a drawer, and it is zero percent. So before you chase that deal,"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "name": "bsm42_monthly_to_hourly",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "QUICK TRICK #4",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "seed": 6,
+  "bg": "#0f1b2e"
+ },
+ "states": [
+  {
+   "text": "$3,000/MO",
+   "color": "#ffcf4a",
+   "label": "monthly pay",
+   "at": 0
+  },
+  {
+   "text": "\u00f7 173",
+   "color": "#5aa9ff",
+   "label": "2,080 work hours \u00f7 12 months",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$17.34/HR",
+   "color": "#3ddc97",
+   "label": "before tax, full time",
+   "at": 9.4
+  },
+  {
+   "text": "COMPARE",
+   "color": "#3ddc97",
+   "label": "monthly vs hourly",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "Job offer says <b>$3,000 a month</b>. What's that an hour?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Divide by <i>173</i>. That's it.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "$3,000 \u00f7 173 = about <b>$17.34</b> an hour.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Now you can compare any two offers. Next time...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "40 h \u00d7 52 wk = 2,080 h a year \u00f7 12 \u2248 173 h a month. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "instant_trick"
+}

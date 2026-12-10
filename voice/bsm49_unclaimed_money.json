@@ -1,0 +1,17 @@
+{
+ "name": "bsm49_unclaimed_money",
+ "voice": "auto",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "States are holding about seventy billion dollars that belongs to regular people.",
+  "About one in seven Americans has some.",
+  "Quick, like and subscribe. The answer is next.",
+  "The average claim is about two thousand eighty dollars, and it is free to search at unclaimed dot org.",
+  "Never pay a site to find it. Search your name, your parents names, and"
+ ]
+}

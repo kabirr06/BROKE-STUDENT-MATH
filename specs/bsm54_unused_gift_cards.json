@@ -1,0 +1,104 @@
+{
+ "name": "bsm54_unused_gift_cards",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "MONEY ADVENT #3",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#130f24",
+  "hue": 250,
+  "cycles": 5
+ },
+ "states": [
+  {
+   "text": "$244",
+   "color": "#3ddc97",
+   "label": "average unused gift card value",
+   "at": 0
+  },
+  {
+   "text": "43%",
+   "color": "#ffcf4a",
+   "label": "Bankrate survey",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$27B",
+   "color": "#ff6b6b",
+   "label": "unused gift cards & store credit",
+   "at": 9.4
+  },
+  {
+   "text": "CHECK IT",
+   "color": "#5aa9ff",
+   "label": "before it expires",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "You might have <b>$244</b> sitting in a drawer right now.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "<i>43%</i> of Americans have an unused gift card.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Nationwide that's about <u>$27 billion</u> unspent.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Stores count unused cards as profit. Go check that drawer, because...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Bankrate gift card survey (YouGov, 2,373 adults). Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "you_number"
+}

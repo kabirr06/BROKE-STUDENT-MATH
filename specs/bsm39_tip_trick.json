@@ -1,0 +1,103 @@
+{
+ "name": "bsm39_tip_trick",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "QUICK TRICK #1",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "seed": 3,
+  "bg": "#0f1b2e"
+ },
+ "states": [
+  {
+   "text": "15% TIP",
+   "color": "#3ddc97",
+   "label": "in 2 seconds",
+   "at": 0
+  },
+  {
+   "text": "$4.80",
+   "color": "#ffcf4a",
+   "label": "10% = move the decimal",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$7.20",
+   "color": "#3ddc97",
+   "label": "10% + half of 10% = 15%",
+   "at": 9.4
+  },
+  {
+   "text": "10% + 5%",
+   "color": "#5aa9ff",
+   "label": "works on any bill",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "A 15% tip in <b>2 seconds</b>. Watch.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "$48 bill. Move the decimal: <i>$4.80</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Add half of it: $2.40. Tip = <b>$7.20</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "10% plus half of 10% is 15%. Every time. So...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Example bill. 15% = 10% + 5%. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "instant_trick"
+}

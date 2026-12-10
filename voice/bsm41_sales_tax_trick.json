@@ -1,0 +1,17 @@
+{
+ "name": "bsm41_sales_tax_trick",
+ "voice": "auto",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Most people can not do eight percent sales tax in their head.",
+  "Take ten percent. Thirty-five becomes three fifty.",
+  "Quick, like and subscribe. The answer is next.",
+  "Subtract a fifth of that, seventy cents. The tax is two eighty.",
+  "Total, thirty-seven eighty. It works for any price, so"
+ ]
+}

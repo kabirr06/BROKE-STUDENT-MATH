@@ -1,0 +1,17 @@
+{
+ "name": "bsm48_401k_match",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "You might be skipping twelve hundred forty-eight dollars a year of free money.",
+  "A common match is fifty percent of what you put in, up to six percent of your pay.",
+  "Quick, like and subscribe. The answer is next.",
+  "On forty-one six, you put in twenty-four ninety-six, and they add twelve forty-eight. An instant fifty percent.",
+  "Hypothetically, at seven percent for forty years, the match alone grows to about two forty-nine thousand. So"
+ ]
+}

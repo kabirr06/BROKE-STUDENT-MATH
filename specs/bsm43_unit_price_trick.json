@@ -1,0 +1,105 @@
+{
+ "name": "bsm43_unit_price_trick",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "QUICK TRICK #5",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "seed": 7,
+  "bg": "#1a1222",
+  "bg2": "#211629",
+  "hue": 330
+ },
+ "states": [
+  {
+   "text": "12 vs 20 OZ",
+   "color": "#ffcf4a",
+   "label": "which is cheaper?",
+   "at": 0
+  },
+  {
+   "text": "29.1\u00a2/OZ",
+   "color": "#ff6b6b",
+   "label": "$3.49 \u00f7 12",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "26.5\u00a2/OZ",
+   "color": "#3ddc97",
+   "label": "$5.29 \u00f7 20",
+   "at": 9.4
+  },
+  {
+   "text": "USE IT ALL",
+   "color": "#5aa9ff",
+   "label": "or it's not cheaper",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "12 oz for $3.49 or 20 oz for $5.29? <b>Most people guess wrong.</b>",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Divide price by size. Small: <i>29.1\u00a2</i> an ounce.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Big: <b>26.5\u00a2</b> an ounce. Big wins, by 9%.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "But only if you use it all. So next time...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Example prices. Check the unit price label on the shelf. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "wrong_answer"
+}

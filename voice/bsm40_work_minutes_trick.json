@@ -1,0 +1,17 @@
+{
+ "name": "bsm40_work_minutes_trick",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "How many minutes of your life is that twenty-five dollar thing?",
+  "Divide the price by your hourly pay, then times sixty.",
+  "Quick, like and subscribe. The answer is next.",
+  "At fifteen dollars an hour, that is one hundred minutes of work.",
+  "Still worth it? Now you know. Next time you see a price,"
+ ]
+}

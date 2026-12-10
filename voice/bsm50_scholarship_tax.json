@@ -1,0 +1,17 @@
+{
+ "name": "bsm50_scholarship_tax",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Your scholarship can be taxable. Most students do not know this.",
+  "Tuition and books are tax-free. Money for housing and food counts as taxable income.",
+  "Quick, like and subscribe. The answer is next.",
+  "Fifteen thousand from a job, plus a ten thousand housing scholarship, is about eight ninety more federal tax.",
+  "Check your ten ninety-eight T before you file. Because"
+ ]
+}

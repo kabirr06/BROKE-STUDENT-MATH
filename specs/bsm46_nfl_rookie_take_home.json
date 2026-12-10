@@ -1,0 +1,105 @@
+{
+ "name": "bsm46_nfl_rookie_take_home",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "REAL MONEY #5",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "seed": 10,
+  "bg": "#1a1222",
+  "bg2": "#211629",
+  "hue": 330
+ },
+ "states": [
+  {
+   "text": "$885K",
+   "color": "#ffcf4a",
+   "label": "2026 rookie minimum salary",
+   "at": 0
+  },
+  {
+   "text": "\u2212$277K",
+   "color": "#ff6b6b",
+   "label": "2026 brackets, single",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$551K",
+   "color": "#3ddc97",
+   "label": "in a no-income-tax state",
+   "at": 9.4
+  },
+  {
+   "text": "$30.6K/CHECK",
+   "color": "#5aa9ff",
+   "label": "paid over 18 weekly checks",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "An NFL rookie minimum is <i>$885,000</i>. What actually hits his bank?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Federal tax takes about <u>$277,000</u>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Plus FICA ~$30K and a 3% agent fee ~$27K. He keeps about <b>$551K</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "That's about $30,600 per game check, if he stays on the team. Because...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "2026 rookie min $885,000 (CBA). Estimate: IRS 2026 brackets, FICA (SSA), 3% agent cap; ignores state & jock tax. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "famous"
+}

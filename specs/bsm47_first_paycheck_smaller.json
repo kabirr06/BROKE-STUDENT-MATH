@@ -1,0 +1,104 @@
+{
+ "name": "bsm47_first_paycheck_smaller",
+ "theme": {
+  "acc": "#b48cff",
+  "bg1": "#130f24",
+  "bg2": "#211741",
+  "grid": "#2e2357"
+ },
+ "tag": "REAL MONEY #6",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#130f24",
+  "hue": 250,
+  "cycles": 5
+ },
+ "states": [
+  {
+   "text": "\u2212$230",
+   "color": "#ff6b6b",
+   "label": "per 2-week check",
+   "at": 0
+  },
+  {
+   "text": "$1,600",
+   "color": "#ffcf4a",
+   "label": "gross pay, 2 weeks",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$1,369",
+   "color": "#3ddc97",
+   "label": "before state tax & benefits",
+   "at": 9.4
+  },
+  {
+   "text": "PLAN ON NET",
+   "color": "#5aa9ff",
+   "label": "take-home pay",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "Your first paycheck will be about <u>$230 smaller</u> than you think.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "$20 an hour, 80 hours: <i>$1,600</i>, right?",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "After federal tax and FICA: about <b>$1,369</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Plan your rent on the small number, not the big one. Because...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "2026 single filer, standard deduction, federal + FICA (IRS, SSA), annual \u00f7 26. Excludes state tax. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "you_number"
+}

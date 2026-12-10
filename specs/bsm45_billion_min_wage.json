@@ -1,0 +1,103 @@
+{
+ "name": "bsm45_billion_min_wage",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#0e1424",
+  "bg2": "#14233f",
+  "grid": "#1f2e50"
+ },
+ "tag": "REAL MONEY #4",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "seed": 9,
+  "bg": "#0f1b2e"
+ },
+ "states": [
+  {
+   "text": "66,313 YRS",
+   "color": "#ff6b6b",
+   "label": "full time at $7.25",
+   "at": 0
+  },
+  {
+   "text": "138M HRS",
+   "color": "#ffcf4a",
+   "label": "$1B \u00f7 $7.25",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "66,313",
+   "color": "#ff6b6b",
+   "label": "years, no days off for holidays counted",
+   "at": 9.4
+  },
+  {
+   "text": "STILL WORKING",
+   "color": "#5aa9ff",
+   "label": "since ~64,000 BC",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "$1 billion = <u>66,313 years</u> of minimum wage work.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "At $7.25 an hour that's <i>138 million</i> hours.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Full time is 2,080 hours a year. So: <b>66,313 years</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Start before the pyramids, you'd still be working. That's how big...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Federal minimum wage $7.25 (DOL). Before tax, no raises. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "before_after"
+}

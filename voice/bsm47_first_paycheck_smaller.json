@@ -1,0 +1,17 @@
+{
+ "name": "bsm47_first_paycheck_smaller",
+ "voice": "auto",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Your first paycheck will be about two hundred thirty dollars smaller than you think.",
+  "Twenty an hour, eighty hours. Sixteen hundred, right?",
+  "Quick, like and subscribe. The answer is next.",
+  "After federal tax and payroll tax, about thirteen sixty-nine.",
+  "Plan your rent on the small number, not the big one. Because"
+ ]
+}

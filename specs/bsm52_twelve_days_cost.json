@@ -1,0 +1,105 @@
+{
+ "name": "bsm52_twelve_days_cost",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "MONEY ADVENT #1",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "seed": 16,
+  "bg": "#1a1222",
+  "bg2": "#211629",
+  "hue": 330
+ },
+ "states": [
+  {
+   "text": "$52,983",
+   "color": "#3ddc97",
+   "label": "PNC Christmas Price Index 2026",
+   "at": 0
+  },
+  {
+   "text": "+2.7%",
+   "color": "#ff6b6b",
+   "label": "12 drummers: +8.4%",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$223,603",
+   "color": "#ffcf4a",
+   "label": "all 364 gifts",
+   "at": 9.4
+  },
+  {
+   "text": "3,532 HRS",
+   "color": "#5aa9ff",
+   "label": "before tax",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<i>12 Days of Christmas</i> gifts now cost <b>$52,983</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "That's up <u>2.7%</u> from last year. The drummers got a raise.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Count every repeat in the song: <b>$223,603</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "At $15 an hour that's 3,532 hours for one set. So true love...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "PNC Christmas Price Index 2026. Hours before tax. Just for fun, not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "before_after"
+}

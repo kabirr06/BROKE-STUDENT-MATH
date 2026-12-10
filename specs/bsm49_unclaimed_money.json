@@ -1,0 +1,105 @@
+{
+ "name": "bsm49_unclaimed_money",
+ "theme": {
+  "acc": "#ff6b6b",
+  "bg1": "#160f1c",
+  "bg2": "#2a1426",
+  "grid": "#3a1f33"
+ },
+ "tag": "RARE MONEY #1",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "seed": 13,
+  "bg": "#1a1222",
+  "bg2": "#211629",
+  "hue": 330
+ },
+ "states": [
+  {
+   "text": "$70B",
+   "color": "#3ddc97",
+   "label": "unclaimed property, per NAUPA",
+   "at": 0
+  },
+  {
+   "text": "1 IN 7",
+   "color": "#ffcf4a",
+   "label": "old paychecks, deposits, refunds",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffcf4a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$2,080",
+   "color": "#3ddc97",
+   "label": "average claim, NAUPA",
+   "at": 9.4
+  },
+  {
+   "text": "FREE",
+   "color": "#5aa9ff",
+   "label": "official state search is free",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "States are holding about <b>$70 billion</b> that belongs to people.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "About <i>1 in 7</i> Americans has some.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Average claim: about <b>$2,080</b>. Free to search at unclaimed.org.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Never pay a site to find it. Search your name, your parents', and...",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "NAUPA estimates via CNBC/NBC. Search via unclaimed.org or missingmoney.com. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "insider"
+}

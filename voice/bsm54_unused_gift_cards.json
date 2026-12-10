@@ -1,0 +1,17 @@
+{
+ "name": "bsm54_unused_gift_cards",
+ "voice": "auto",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "You might have two hundred forty-four dollars sitting in a drawer right now.",
+  "Forty-three percent of Americans have an unused gift card.",
+  "Quick, like and subscribe. The answer is next.",
+  "Nationwide, that is about twenty-seven billion dollars unspent.",
+  "Stores can count the unused part as profit. Go check that drawer, because"
+ ]
+}
