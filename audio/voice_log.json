@@ -150,5 +150,69 @@
  {
   "name": "bsm38_borrow_not_sell",
   "voice": "bm_daniel"
+ },
+ {
+  "name": "bsm39_tip_trick",
+  "voice": "af_nicole"
+ },
+ {
+  "name": "bsm40_work_minutes_trick",
+  "voice": "af_alloy"
+ },
+ {
+  "name": "bsm41_sales_tax_trick",
+  "voice": "am_onyx"
+ },
+ {
+  "name": "bsm42_monthly_to_hourly",
+  "voice": "am_liam"
+ },
+ {
+  "name": "bsm43_unit_price_trick",
+  "voice": "af_aoede"
+ },
+ {
+  "name": "bsm44_side_hustle_tax",
+  "voice": "af_bella"
+ },
+ {
+  "name": "bsm45_billion_min_wage",
+  "voice": "am_eric"
+ },
+ {
+  "name": "bsm46_nfl_rookie_take_home",
+  "voice": "bm_george"
+ },
+ {
+  "name": "bsm47_first_paycheck_smaller",
+  "voice": "bf_lily"
+ },
+ {
+  "name": "bsm48_401k_match",
+  "voice": "bf_isabella"
+ },
+ {
+  "name": "bsm49_unclaimed_money",
+  "voice": "af_sky"
+ },
+ {
+  "name": "bsm50_scholarship_tax",
+  "voice": "bf_emma"
+ },
+ {
+  "name": "bsm51_coinstar_fee",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm52_twelve_days_cost",
+  "voice": "af_jessica"
+ },
+ {
+  "name": "bsm53_gift_card_deal_math",
+  "voice": "af_heart"
+ },
+ {
+  "name": "bsm54_unused_gift_cards",
+  "voice": "am_fenrir"
  }
 ]
