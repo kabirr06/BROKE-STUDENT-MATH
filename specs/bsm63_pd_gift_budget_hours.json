@@ -38,59 +38,67 @@
    "text": "\u00f7 $15",
    "color": "#5aa9ff",
    "label": "price \u00f7 hourly pay",
-   "at": 3.2
+   "at": 4.45
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 7.3
   },
   {
    "text": "4 SHIFTS",
    "color": "#3ddc97",
    "label": "8-hour shifts, before tax",
-   "at": 9.4
+   "at": 10.45
   },
   {
    "text": "WORTH IT?",
    "color": "#ffd60a",
    "label": "your call",
-   "at": 12.6
+   "at": 13.4
+  },
+  {
+   "text": "$500",
+   "color": "#ff6b6b",
+   "label": "holiday gifts",
+   "at": 16.417,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.45,
    "html": "Your <b>$500</b> holiday gift budget = how many shifts?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.45,
+   "b": 7.3,
    "html": "At $15 an hour, divide by your wage.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 7.3,
+   "b": 10.45,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 10.45,
+   "b": 13.4,
    "html": "<b>33 hours</b>. That's 4 full shifts.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 13.4,
+   "b": 17.1667,
    "html": "Worth every one? Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 17.1667,
  "hook": "you_number",
- "palette": "red-green"
+ "palette": "red-green",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

@@ -38,59 +38,67 @@
    "text": "\u00d7 2,080",
    "color": "#5aa9ff",
    "label": "40 h \u00d7 52 weeks",
-   "at": 3.2
+   "at": 4.175
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 7.35
   },
   {
    "text": "$15,080",
    "color": "#ff8c1a",
    "label": "before tax",
-   "at": 9.4
+   "at": 11.15
   },
   {
    "text": "YOUR STATE?",
    "color": "#3ddc97",
    "label": "check your state minimum",
-   "at": 12.6
+   "at": 16.125
+  },
+  {
+   "text": "$7.25/HR",
+   "color": "#ff8c1a",
+   "label": "federal minimum wage",
+   "at": 19.817,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.175,
    "html": "<b>$7.25 an hour</b>, full time. How much a year?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.175,
+   "b": 7.35,
    "html": "Times <i>2,080</i> work hours.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 7.35,
+   "b": 11.15,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 11.15,
+   "b": 16.125,
    "html": "<b>$15,080</b> a year. About <u>$1,257</u> a month.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 16.125,
+   "b": 20.5667,
    "html": "Many states pay more. Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 20.5667,
  "hook": "before_after",
- "palette": "blue-orange"
+ "palette": "blue-orange",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

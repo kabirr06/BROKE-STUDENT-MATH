@@ -38,59 +38,67 @@
    "text": "$40M vs $780K",
    "color": "#5aa9ff",
    "label": "\u00f7 162 games each",
-   "at": 3.2
+   "at": 4.125
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 9.675
   },
   {
    "text": "$246,900",
    "color": "#f5c542",
    "label": "vs $4,815 per game",
-   "at": 9.4
+   "at": 13.425
   },
   {
    "text": "51\u00d7",
    "color": "#ff6b6b",
    "label": "per game",
-   "at": 12.6
+   "at": 18.65
+  },
+  {
+   "text": "JUDGE",
+   "color": "#f5c542",
+   "label": "$360M over 9 years",
+   "at": 23.317,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.125,
    "html": "<b>Aaron Judge</b> vs a rookie on the minimum: <i>per game</i>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.125,
+   "b": 9.675,
    "html": "Judge averages <i>$40 million</i> a year. The minimum is $780,000.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 9.675,
+   "b": 13.425,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 13.425,
+   "b": 18.65,
    "html": "Judge: <b>$246,900</b> a game. Minimum: <b>$4,815</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 18.65,
+   "b": 24.0667,
    "html": "Same field, 51 times the pay. Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 24.0667,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

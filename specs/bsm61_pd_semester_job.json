@@ -36,59 +36,67 @@
    "text": "$400/WK",
    "color": "#5aa9ff",
    "label": "15-week semester",
-   "at": 3.2
+   "at": 4.05
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 7.125
   },
   {
    "text": "$6,000",
    "color": "#3ddc97",
    "label": "per semester",
-   "at": 9.4
+   "at": 10.35
   },
   {
    "text": "YOUR PLAN?",
    "color": "#ffd60a",
    "label": "before tax",
-   "at": 12.6
+   "at": 13.9
+  },
+  {
+   "text": "$20 \u00d7 20",
+   "color": "#3ddc97",
+   "label": "part-time student job",
+   "at": 17.25,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.05,
    "html": "<b>$20 an hour</b>, 20 hours a week, one semester.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.05,
+   "b": 7.125,
    "html": "That's <i>$400</i> a week, for 15 weeks.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 7.125,
+   "b": 10.35,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 10.35,
+   "b": 13.9,
    "html": "<b>$6,000</b> a semester, before tax.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 13.9,
+   "b": 18.0,
    "html": "Rent, books or savings? Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -98,7 +106,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 18.0,
  "hook": "you_number",
- "palette": "black-green"
+ "palette": "black-green",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

@@ -36,59 +36,67 @@
    "text": "\u00d72 +000",
    "color": "#5aa9ff",
    "label": "the shortcut",
-   "at": 3.2
+   "at": 3.875
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 7.0
   },
   {
    "text": "$40,000",
    "color": "#ffd60a",
    "label": "exact: $41,600 at 2,080 hrs",
-   "at": 9.4
+   "at": 10.85
   },
   {
    "text": "YOUR WAGE?",
    "color": "#3ddc97",
    "label": "before tax",
-   "at": 12.6
+   "at": 14.175
+  },
+  {
+   "text": "$20/HR",
+   "color": "#ffd60a",
+   "label": "full time",
+   "at": 17.983,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 3.875,
    "html": "<b>$20 an hour</b>. How much is that a year?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 3.875,
+   "b": 7.0,
    "html": "Double it, then add <i>three zeros</i>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 7.0,
+   "b": 10.85,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 10.85,
+   "b": 14.175,
    "html": "$20 \u2192 40 \u2192 <b>$40,000</b> a year.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 14.175,
+   "b": 18.7333,
    "html": "Works for any wage. Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -98,7 +106,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 18.7333,
  "hook": "instant_trick",
- "palette": "navy-yellow"
+ "palette": "navy-yellow",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

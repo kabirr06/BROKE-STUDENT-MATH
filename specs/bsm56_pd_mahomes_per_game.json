@@ -38,59 +38,67 @@
    "text": "$45M \u00f7 17",
    "color": "#5aa9ff",
    "label": "contract average per year",
-   "at": 3.2
+   "at": 3.4
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 8.775
   },
   {
    "text": "$2.65M",
    "color": "#f5c542",
    "label": "per regular-season game",
-   "at": 9.4
+   "at": 12.3
   },
   {
    "text": "64 YEARS",
    "color": "#ff6b6b",
    "label": "at $20/hr full time",
-   "at": 12.6
+   "at": 16.35
+  },
+  {
+   "text": "MAHOMES",
+   "color": "#f5c542",
+   "label": "$450M over 10 years",
+   "at": 21.983,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 3.4,
    "html": "<b>Patrick Mahomes</b> earns how much <i>per game</i>?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 3.4,
+   "b": 8.775,
    "html": "That's <i>$45 million</i> a year, on average. Divide by 17 games.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 8.775,
+   "b": 12.3,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 12.3,
+   "b": 16.35,
    "html": "About <b>$2.65 million</b> every game.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 16.35,
+   "b": 22.7333,
    "html": "At $20 an hour, one game = <u>64 years</u> of work. Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 22.7333,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

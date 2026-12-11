@@ -38,59 +38,67 @@
    "text": "$28.3M \u00f7 34",
    "color": "#5aa9ff",
    "label": "MLSPA, playing pay only",
-   "at": 3.2
+   "at": 4.0
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 11.15
   },
   {
    "text": "$9,260/MIN",
    "color": "#f5c542",
    "label": "per 90-minute game",
-   "at": 9.4
+   "at": 14.95
   },
   {
    "text": "3\u00d7 LESS",
    "color": "#ff6b6b",
    "label": "vs $2.65M a game",
-   "at": 12.6
+   "at": 20.95
+  },
+  {
+   "text": "MESSI",
+   "color": "#f5c542",
+   "label": "2026 guaranteed pay",
+   "at": 26.45,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.0,
    "html": "<b>Lionel Messi</b> earns how much <i>per MLS game</i>?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.0,
+   "b": 11.15,
    "html": "His 2026 MLS pay: <i>$28.3 million</i>. Divide by 34 games.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 11.15,
+   "b": 14.95,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 14.95,
+   "b": 20.95,
    "html": "About <b>$833,000</b> a game. That's <b>$9,260</b> a minute.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 20.95,
+   "b": 27.2,
    "html": "Still 3\u00d7 less than Mahomes per game. Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 27.2,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

@@ -36,59 +36,67 @@
    "text": "\u00d7 2,080",
    "color": "#5aa9ff",
    "label": "40 h \u00d7 52 weeks",
-   "at": 3.2
+   "at": 6.375
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 10.275
   },
   {
    "text": "$20,800",
    "color": "#ffd60a",
    "label": "5 years, before tax",
-   "at": 9.4
+   "at": 14.0
   },
   {
    "text": "ASK",
    "color": "#3ddc97",
    "label": "your call",
-   "at": 12.6
+   "at": 18.975
+  },
+  {
+   "text": "$2 \u2192 $4,160",
+   "color": "#ffd60a",
+   "label": "full time, per year",
+   "at": 23.25,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 6.375,
    "html": "A <b>$2 raise</b> sounds tiny. It's worth <b>$4,160</b> a year.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 6.375,
+   "b": 10.275,
    "html": "$2 times <i>2,080</i> work hours.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 10.275,
+   "b": 14.0,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 14.0,
+   "b": 18.975,
    "html": "That's <b>$4,160</b>. Over 5 years: <u>$20,800</u>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 18.975,
+   "b": 24.0,
    "html": "Still too small to ask for? Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -98,7 +106,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 24.0,
  "hook": "before_after",
- "palette": "navy-yellow"
+ "palette": "navy-yellow",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

@@ -38,59 +38,67 @@
    "text": "\u00f7 2,080",
    "color": "#5aa9ff",
    "label": "40 h \u00d7 52 weeks",
-   "at": 3.2
+   "at": 4.15
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 7.725
   },
   {
    "text": "$28.85/HR",
    "color": "#ff8c1a",
    "label": "before tax",
-   "at": 9.4
+   "at": 11.25
   },
   {
    "text": "\u00f72 \u2212000",
    "color": "#3ddc97",
    "label": "\u2248 $30/hr",
-   "at": 12.6
+   "at": 16.775
+  },
+  {
+   "text": "$60K/YR",
+   "color": "#ff8c1a",
+   "label": "full-time salary",
+   "at": 21.583,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.15,
    "html": "<b>$60K a year</b> sounds big. What is it an hour?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.15,
+   "b": 7.725,
    "html": "Divide by <i>2,080</i> work hours.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 7.725,
+   "b": 11.25,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 11.25,
+   "b": 16.775,
    "html": "$60,000 \u00f7 2,080 = <b>$28.85</b> an hour.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 16.775,
+   "b": 22.3333,
    "html": "Quick version: halve it, drop three zeros. Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 22.3333,
  "hook": "instant_trick",
- "palette": "blue-orange"
+ "palette": "blue-orange",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

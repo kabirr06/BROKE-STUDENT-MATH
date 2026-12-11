@@ -38,59 +38,67 @@
    "text": "\u00f7 $15",
    "color": "#5aa9ff",
    "label": "price \u00f7 hourly pay",
-   "at": 3.2
+   "at": 3.7
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 7.225
   },
   {
    "text": "67 HRS",
    "color": "#3ddc97",
    "label": "before tax, longer after",
-   "at": 9.4
+   "at": 10.55
   },
   {
    "text": "WORTH IT?",
    "color": "#ffd60a",
    "label": "your call",
-   "at": 12.6
+   "at": 14.55
+  },
+  {
+   "text": "$1,000",
+   "color": "#ff6b6b",
+   "label": "new phone",
+   "at": 17.483,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 3.7,
    "html": "A <b>$1,000 phone</b> costs how many hours of work?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 3.7,
+   "b": 7.225,
    "html": "At $15 an hour: divide the price by your wage.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 7.225,
+   "b": 10.55,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 10.55,
+   "b": 14.55,
    "html": "<b>67 hours</b>. That's 1.7 work weeks.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 14.55,
+   "b": 18.2333,
    "html": "Still worth it? Comment your wage and I'll do yours.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 18.2333,
  "hook": "you_number",
- "palette": "red-green"
+ "palette": "red-green",
+ "duration_unvoiced": 16,
+ "voiced": true
 }
