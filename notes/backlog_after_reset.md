@@ -1,3 +1,19 @@
+# TOP OF QUEUE (added Dec 11): build these 10 FIRST, in this order, before anything else
+Format: Paycheck Decoded (number + question first, one maths step, line 3 = "Quick: like and subscribe. The answer is next.", one big payoff number, end = "Comment your wage and I'll do yours." that loops into line 1). 15-20s.
+Check every figure against a primary source when you build it; drop the Short if a figure can't be verified.
+Tag palette in batch json (navy-yellow / black-green / blue-orange / black-gold / red-green) so palette vs stayed-% can be compared.
+1. S pay  | $20 an hour is how much a year? (x2,000 rule = ~$40,000)          | navy-yellow
+2. S fame | The President's salary per hour ($400,000 / 2,080)                | black-gold
+3. S pay  | $60K salary is how much an hour? (/2,080 = ~$28.85)               | blue-orange
+4. A time | A $1,000 phone at $15/hr = how many hours? (~67)                  | red-green
+5. S fame | MLB minimum salary per game (2026 minimum / 162 games)            | black-gold
+6. S pay  | What a $2 raise is worth in a year (x2,080 = $4,160)              | navy-yellow
+7. A $20  | $20/hr, 20 hrs a week = per semester (15 wks = $6,000)            | black-green
+8. S fame | A US senator's salary per hour ($174,000 / 2,080)                 | black-gold
+9. A time | A $500 holiday gift budget in work hours at $15/hr (~33)          | red-green
+10. S pay | $7.25 minimum wage is how much a year? (x2,080 = $15,080)         | blue-orange
+Slots: first open slots from Dec 17 (Dec 17 x4 around Coinstar, Dec 18 x5, Dec 19 x1), best slots 10:30/12:00 to 1-2.
+
 # Backlog: make and schedule after the weekly usage reset (requested Dec 10)
 
 ## PRIORITY (Dec 11 tier list): champion format "Paycheck Decoded" = at least half of this batch
