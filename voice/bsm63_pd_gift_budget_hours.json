@@ -1,0 +1,17 @@
+{
+ "name": "bsm63_pd_gift_budget_hours",
+ "voice": "auto",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Your five hundred dollar holiday gift budget equals how many shifts?",
+  "At fifteen an hour, divide by your wage.",
+  "Quick, like and subscribe. The answer is next.",
+  "Thirty-three hours. That is four full shifts.",
+  "Worth every one? Comment your wage and I'll do yours. So,"
+ ]
+}

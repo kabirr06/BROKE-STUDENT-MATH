@@ -1,0 +1,17 @@
+{
+ "name": "bsm62_pd_messi_per_game",
+ "voice": "auto",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Lionel Messi earns how much per MLS game?",
+  "His twenty twenty-six MLS pay is twenty-eight point three million. Divide by thirty-four games.",
+  "Quick, like and subscribe. The answer is next.",
+  "About eight hundred thirty-three thousand a game. That is nine thousand two sixty a minute.",
+  "Still three times less than Mahomes, per game. Comment your wage and I'll do yours. So,"
+ ]
+}

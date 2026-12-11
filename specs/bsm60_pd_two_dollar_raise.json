@@ -1,0 +1,104 @@
+{
+ "name": "bsm60_pd_two_dollar_raise",
+ "theme": {
+  "acc": "#ffd60a",
+  "bg1": "#0b1f3a",
+  "bg2": "#12305a",
+  "grid": "#1c3d6e"
+ },
+ "tag": "PAYCHECK DECODED #6",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "bg": "#0b1f3a",
+  "seed": 10
+ },
+ "states": [
+  {
+   "text": "$2 \u2192 $4,160",
+   "color": "#ffd60a",
+   "label": "full time, per year",
+   "at": 0
+  },
+  {
+   "text": "\u00d7 2,080",
+   "color": "#5aa9ff",
+   "label": "40 h \u00d7 52 weeks",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$20,800",
+   "color": "#ffd60a",
+   "label": "5 years, before tax",
+   "at": 9.4
+  },
+  {
+   "text": "ASK",
+   "color": "#3ddc97",
+   "label": "your call",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "A <b>$2 raise</b> sounds tiny. It's worth <b>$4,160</b> a year.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "$2 times <i>2,080</i> work hours.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "That's <b>$4,160</b>. Over 5 years: <u>$20,800</u>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Still too small to ask for? Comment your wage and I'll do yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "40 h \u00d7 52 wk = 2,080 h. Before tax, no compounding. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "before_after",
+ "palette": "navy-yellow"
+}

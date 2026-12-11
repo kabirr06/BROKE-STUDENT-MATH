@@ -1,0 +1,17 @@
+{
+ "name": "bsm58_pd_phone_work_hours",
+ "voice": "auto",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "A thousand dollar phone costs how many hours of work?",
+  "At fifteen an hour, divide the price by your wage.",
+  "Quick, like and subscribe. The answer is next.",
+  "Sixty-seven hours. That is one point seven work weeks.",
+  "Still worth it? Comment your wage and I'll do yours. So,"
+ ]
+}

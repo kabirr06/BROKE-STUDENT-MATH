@@ -1,0 +1,17 @@
+{
+ "name": "bsm56_pd_mahomes_per_game",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Patrick Mahomes earns how much per game?",
+  "That is forty-five million a year, on average. Divide by seventeen games.",
+  "Quick, like and subscribe. The answer is next.",
+  "About two point six five million dollars, every game.",
+  "At twenty an hour, one of his games is sixty-four years of work. Comment your wage and I'll do yours. So,"
+ ]
+}

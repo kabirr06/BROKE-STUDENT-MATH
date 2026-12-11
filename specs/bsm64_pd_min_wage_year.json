@@ -1,0 +1,106 @@
+{
+ "name": "bsm64_pd_min_wage_year",
+ "theme": {
+  "acc": "#ff8c1a",
+  "bg1": "#0a1840",
+  "bg2": "#10245e",
+  "grid": "#1a3278"
+ },
+ "tag": "PAYCHECK DECODED #10",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#0a1840",
+  "hue": 25,
+  "cycles": 5,
+  "seed": 14
+ },
+ "states": [
+  {
+   "text": "$7.25/HR",
+   "color": "#ff8c1a",
+   "label": "federal minimum wage",
+   "at": 0
+  },
+  {
+   "text": "\u00d7 2,080",
+   "color": "#5aa9ff",
+   "label": "40 h \u00d7 52 weeks",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$15,080",
+   "color": "#ff8c1a",
+   "label": "before tax",
+   "at": 9.4
+  },
+  {
+   "text": "YOUR STATE?",
+   "color": "#3ddc97",
+   "label": "check your state minimum",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<b>$7.25 an hour</b>, full time. How much a year?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Times <i>2,080</i> work hours.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "<b>$15,080</b> a year. About <u>$1,257</u> a month.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Many states pay more. Comment your wage and I'll do yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Federal minimum wage $7.25 (US DOL); many states set higher minimums. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "before_after",
+ "palette": "blue-orange"
+}

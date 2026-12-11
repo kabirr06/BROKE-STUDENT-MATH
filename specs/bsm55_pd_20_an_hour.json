@@ -1,0 +1,104 @@
+{
+ "name": "bsm55_pd_20_an_hour",
+ "theme": {
+  "acc": "#ffd60a",
+  "bg1": "#0b1f3a",
+  "bg2": "#12305a",
+  "grid": "#1c3d6e"
+ },
+ "tag": "PAYCHECK DECODED #1",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "bg": "#0b1f3a",
+  "seed": 5
+ },
+ "states": [
+  {
+   "text": "$20/HR",
+   "color": "#ffd60a",
+   "label": "full time",
+   "at": 0
+  },
+  {
+   "text": "\u00d72 +000",
+   "color": "#5aa9ff",
+   "label": "the shortcut",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$40,000",
+   "color": "#ffd60a",
+   "label": "exact: $41,600 at 2,080 hrs",
+   "at": 9.4
+  },
+  {
+   "text": "YOUR WAGE?",
+   "color": "#3ddc97",
+   "label": "before tax",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<b>$20 an hour</b>. How much is that a year?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Double it, then add <i>three zeros</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "$20 \u2192 40 \u2192 <b>$40,000</b> a year.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Works for any wage. Comment your wage and I'll do yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "40 h \u00d7 52 wk = 2,080 h; the \u00d72,000 shortcut is a quick estimate. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "instant_trick",
+ "palette": "navy-yellow"
+}

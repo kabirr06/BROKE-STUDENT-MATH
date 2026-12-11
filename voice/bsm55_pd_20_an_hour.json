@@ -1,0 +1,17 @@
+{
+ "name": "bsm55_pd_20_an_hour",
+ "voice": "auto",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Twenty dollars an hour. How much is that a year?",
+  "Double it, then add three zeros.",
+  "Quick, like and subscribe. The answer is next.",
+  "Twenty, forty, forty thousand a year.",
+  "Works for any wage. Comment your wage and I'll do yours. So,"
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "bsm64_pd_min_wage_year",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Seven twenty-five an hour, full time. How much a year?",
+  "Times two thousand eighty work hours.",
+  "Quick, like and subscribe. The answer is next.",
+  "Fifteen thousand and eighty a year. About twelve fifty-seven a month.",
+  "Many states pay more. Comment your wage and I'll do yours. So,"
+ ]
+}

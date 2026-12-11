@@ -1,0 +1,104 @@
+{
+ "name": "bsm61_pd_semester_job",
+ "theme": {
+  "acc": "#2ecc71",
+  "bg1": "#0b0f0c",
+  "bg2": "#132018",
+  "grid": "#1c2e22"
+ },
+ "tag": "PAYCHECK DECODED #7",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "bg": "#0b0f0c",
+  "seed": 11
+ },
+ "states": [
+  {
+   "text": "$20 \u00d7 20",
+   "color": "#3ddc97",
+   "label": "part-time student job",
+   "at": 0
+  },
+  {
+   "text": "$400/WK",
+   "color": "#5aa9ff",
+   "label": "15-week semester",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$6,000",
+   "color": "#3ddc97",
+   "label": "per semester",
+   "at": 9.4
+  },
+  {
+   "text": "YOUR PLAN?",
+   "color": "#ffd60a",
+   "label": "before tax",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<b>$20 an hour</b>, 20 hours a week, one semester.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "That's <i>$400</i> a week, for 15 weeks.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "<b>$6,000</b> a semester, before tax.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Rent, books or savings? Comment your wage and I'll do yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Example: 20 h \u00d7 $20 \u00d7 15 weeks. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "you_number",
+ "palette": "black-green"
+}

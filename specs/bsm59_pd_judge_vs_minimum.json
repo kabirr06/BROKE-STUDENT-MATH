@@ -1,0 +1,106 @@
+{
+ "name": "bsm59_pd_judge_vs_minimum",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #5",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 9
+ },
+ "states": [
+  {
+   "text": "JUDGE",
+   "color": "#f5c542",
+   "label": "$360M over 9 years",
+   "at": 0
+  },
+  {
+   "text": "$40M vs $780K",
+   "color": "#5aa9ff",
+   "label": "\u00f7 162 games each",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$246,900",
+   "color": "#f5c542",
+   "label": "vs $4,815 per game",
+   "at": 9.4
+  },
+  {
+   "text": "51\u00d7",
+   "color": "#ff6b6b",
+   "label": "per game",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<b>Aaron Judge</b> vs a rookie on the minimum: <i>per game</i>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "Judge averages <i>$40 million</i> a year. The minimum is $780,000.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "Judge: <b>$246,900</b> a game. Minimum: <b>$4,815</b>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Same field, 51 times the pay. Comment your wage and I'll do yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Judge 9 yr / $360M, $40M average (ESPN/AP); 2026 MLB minimum $780,000 (CBA). Contract average per year \u00f7 regular-season games, before tax & fees. Not affiliated with any player or league. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "famous",
+ "palette": "black-gold"
+}

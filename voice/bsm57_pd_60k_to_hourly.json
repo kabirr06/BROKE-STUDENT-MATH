@@ -1,0 +1,17 @@
+{
+ "name": "bsm57_pd_60k_to_hourly",
+ "voice": "auto",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Sixty thousand a year sounds big. What is it an hour?",
+  "Divide by two thousand eighty work hours.",
+  "Quick, like and subscribe. The answer is next.",
+  "Sixty thousand divided by two thousand eighty is twenty-eight eighty-five an hour.",
+  "Quick version: halve it, and drop three zeros. Comment your wage and I'll do yours. So,"
+ ]
+}

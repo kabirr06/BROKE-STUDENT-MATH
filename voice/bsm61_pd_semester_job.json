@@ -1,0 +1,17 @@
+{
+ "name": "bsm61_pd_semester_job",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "Twenty dollars an hour, twenty hours a week, for one semester.",
+  "That is four hundred a week, for fifteen weeks.",
+  "Quick, like and subscribe. The answer is next.",
+  "Six thousand dollars a semester, before tax.",
+  "Rent, books, or savings? Comment your wage and I'll do yours. So,"
+ ]
+}

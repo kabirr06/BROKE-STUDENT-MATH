@@ -1,0 +1,106 @@
+{
+ "name": "bsm62_pd_messi_per_game",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #8",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 12
+ },
+ "states": [
+  {
+   "text": "MESSI",
+   "color": "#f5c542",
+   "label": "2026 guaranteed pay",
+   "at": 0
+  },
+  {
+   "text": "$28.3M \u00f7 34",
+   "color": "#5aa9ff",
+   "label": "MLSPA, playing pay only",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$9,260/MIN",
+   "color": "#f5c542",
+   "label": "per 90-minute game",
+   "at": 9.4
+  },
+  {
+   "text": "3\u00d7 LESS",
+   "color": "#ff6b6b",
+   "label": "vs $2.65M a game",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<b>Lionel Messi</b> earns how much <i>per MLS game</i>?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "His 2026 MLS pay: <i>$28.3 million</i>. Divide by 34 games.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "About <b>$833,000</b> a game. That's <b>$9,260</b> a minute.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Still 3\u00d7 less than Mahomes per game. Comment your wage and I'll do yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Messi 2026 guaranteed comp $28,333,333 (MLSPA via ESPN/FOX); excludes endorsements. 34 regular-season games. Not affiliated with any player or league. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "famous",
+ "palette": "black-gold"
+}
