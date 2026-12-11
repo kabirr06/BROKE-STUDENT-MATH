@@ -214,5 +214,45 @@
  {
   "name": "bsm54_unused_gift_cards",
   "voice": "am_fenrir"
+ },
+ {
+  "name": "bsm55_pd_20_an_hour",
+  "voice": "af_sarah"
+ },
+ {
+  "name": "bsm56_pd_mahomes_per_game",
+  "voice": "af_nova"
+ },
+ {
+  "name": "bsm57_pd_60k_to_hourly",
+  "voice": "am_onyx"
+ },
+ {
+  "name": "bsm58_pd_phone_work_hours",
+  "voice": "am_liam"
+ },
+ {
+  "name": "bsm59_pd_judge_vs_minimum",
+  "voice": "bm_fable"
+ },
+ {
+  "name": "bsm60_pd_two_dollar_raise",
+  "voice": "af_bella"
+ },
+ {
+  "name": "bsm61_pd_semester_job",
+  "voice": "am_eric"
+ },
+ {
+  "name": "bsm62_pd_messi_per_game",
+  "voice": "bm_george"
+ },
+ {
+  "name": "bsm63_pd_gift_budget_hours",
+  "voice": "am_puck"
+ },
+ {
+  "name": "bsm64_pd_min_wage_year",
+  "voice": "bf_isabella"
  }
 ]
