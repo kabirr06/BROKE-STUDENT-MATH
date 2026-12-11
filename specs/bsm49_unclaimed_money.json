@@ -38,59 +38,67 @@
    "text": "1 IN 7",
    "color": "#ffcf4a",
    "label": "old paychecks, deposits, refunds",
-   "at": 3.2
+   "at": 5.35
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 8.75
   },
   {
    "text": "$2,080",
    "color": "#3ddc97",
    "label": "average claim, NAUPA",
-   "at": 9.4
+   "at": 12.2
   },
   {
    "text": "FREE",
    "color": "#5aa9ff",
    "label": "official state search is free",
-   "at": 12.6
+   "at": 18.625
+  },
+  {
+   "text": "$70B",
+   "color": "#3ddc97",
+   "label": "unclaimed property, per NAUPA",
+   "at": 22.517,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 5.35,
    "html": "States are holding about <b>$70 billion</b> that belongs to people.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 5.35,
+   "b": 8.75,
    "html": "About <i>1 in 7</i> Americans has some.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 8.75,
+   "b": 12.2,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 12.2,
+   "b": 18.625,
    "html": "Average claim: about <b>$2,080</b>. Free to search at unclaimed.org.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 18.625,
+   "b": 23.2667,
    "html": "Never pay a site to find it. Search your name, your parents', and...",
    "size": 54,
    "hit": false
@@ -100,6 +108,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "insider"
+ "duration": 23.2667,
+ "hook": "insider",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

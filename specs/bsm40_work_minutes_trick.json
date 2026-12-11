@@ -38,59 +38,67 @@
    "text": "\u00f7 PAY \u00d7 60",
    "color": "#5aa9ff",
    "label": "the formula",
-   "at": 3.2
+   "at": 4.35
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 8.65
   },
   {
    "text": "100 MIN",
    "color": "#ff6b6b",
    "label": "$25 \u00f7 $15 \u00d7 60, before tax",
-   "at": 9.4
+   "at": 12.35
   },
   {
    "text": "WORTH IT?",
    "color": "#3ddc97",
    "label": "your call",
-   "at": 12.6
+   "at": 16.95
+  },
+  {
+   "text": "$25",
+   "color": "#ffcf4a",
+   "label": "= how much of your time?",
+   "at": 20.117,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.35,
    "html": "How many <b>minutes of work</b> is that $25 thing?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.35,
+   "b": 8.65,
    "html": "Divide the price by your hourly pay, times 60.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 8.65,
+   "b": 12.35,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 12.35,
+   "b": 16.95,
    "html": "At $15 an hour: <u>100 minutes</u> of work.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 16.95,
+   "b": 20.8667,
    "html": "Still worth it? Now you know. Next time you see a price...",
    "size": 54,
    "hit": false
@@ -100,6 +108,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "instant_trick"
+ "duration": 20.8667,
+ "hook": "instant_trick",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

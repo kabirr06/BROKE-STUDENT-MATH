@@ -38,59 +38,67 @@
    "text": "\u2212$277K",
    "color": "#ff6b6b",
    "label": "2026 brackets, single",
-   "at": 3.2
+   "at": 6.925
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 12.15
   },
   {
    "text": "$551K",
    "color": "#3ddc97",
    "label": "in a no-income-tax state",
-   "at": 9.4
+   "at": 15.95
   },
   {
    "text": "$30.6K/CHECK",
    "color": "#5aa9ff",
    "label": "paid over 18 weekly checks",
-   "at": 12.6
+   "at": 23.55
+  },
+  {
+   "text": "$885K",
+   "color": "#ffcf4a",
+   "label": "2026 rookie minimum salary",
+   "at": 29.317,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 6.925,
    "html": "An NFL rookie minimum is <i>$885,000</i>. What actually hits his bank?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 6.925,
+   "b": 12.15,
    "html": "Federal tax takes about <u>$277,000</u>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 12.15,
+   "b": 15.95,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 15.95,
+   "b": 23.55,
    "html": "Plus FICA ~$30K and a 3% agent fee ~$27K. He keeps about <b>$551K</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 23.55,
+   "b": 30.0667,
    "html": "That's about $30,600 per game check, if he stays on the team. Because...",
    "size": 54,
    "hit": false
@@ -100,6 +108,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "famous"
+ "duration": 30.0667,
+ "hook": "famous",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

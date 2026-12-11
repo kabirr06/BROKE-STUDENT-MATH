@@ -36,59 +36,67 @@
    "text": "\u00f7 173",
    "color": "#5aa9ff",
    "label": "2,080 work hours \u00f7 12 months",
-   "at": 3.2
+   "at": 4.55
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 8.0
   },
   {
    "text": "$17.34/HR",
    "color": "#3ddc97",
    "label": "before tax, full time",
-   "at": 9.4
+   "at": 11.325
   },
   {
    "text": "COMPARE",
    "color": "#3ddc97",
    "label": "monthly vs hourly",
-   "at": 12.6
+   "at": 16.75
+  },
+  {
+   "text": "$3,000/MO",
+   "color": "#ffcf4a",
+   "label": "monthly pay",
+   "at": 19.55,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.55,
    "html": "Job offer says <b>$3,000 a month</b>. What's that an hour?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.55,
+   "b": 8.0,
    "html": "Divide by <i>173</i>. That's it.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 8.0,
+   "b": 11.325,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 11.325,
+   "b": 16.75,
    "html": "$3,000 \u00f7 173 = about <b>$17.34</b> an hour.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 16.75,
+   "b": 20.3,
    "html": "Now you can compare any two offers. Next time...",
    "size": 54,
    "hit": false
@@ -98,6 +106,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "instant_trick"
+ "duration": 20.3,
+ "hook": "instant_trick",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

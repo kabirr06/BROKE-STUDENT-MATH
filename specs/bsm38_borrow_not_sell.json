@@ -37,72 +37,80 @@
    "text": "$62.5B",
    "color": "#ffcf4a",
    "label": "Tesla stock pledged as collateral",
-   "at": 3.4
+   "at": 6.47
   },
   {
    "text": "SELL = TAX",
    "color": "#ff6b6b",
    "label": "stock gains are taxed when you sell",
-   "at": 6.8
+   "at": 11.39
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "the trick is next",
-   "at": 10.2
+   "at": 15.985
   },
   {
    "text": "$2.38M vs $0",
    "color": "#3ddc97",
    "label": "tax on $10M: sell it vs borrow against it",
-   "at": 13.6
+   "at": 20.88
   },
   {
    "text": "BORROW",
    "color": "#3ddc97",
    "label": "a loan isn't income, so no income tax on it",
-   "at": 17.0
+   "at": 30.7
+  },
+  {
+   "text": "$12.5B",
+   "color": "#5aa9ff",
+   "label": "margin loan lined up for the Twitter deal, 2022",
+   "at": 36.15,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 6.47,
    "html": "In 2022, Elon Musk lined up a <b>$12.5 billion</b> loan to help buy Twitter.",
    "size": 50,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 6.47,
+   "b": 11.39,
    "html": "The collateral? <i>$62.5 billion</i> of his Tesla stock.",
    "size": 56,
    "hit": true
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 11.39,
+   "b": 15.985,
    "html": "Why borrow instead of sell? Selling stock <u>triggers tax</u>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 15.985,
+   "b": 20.88,
    "html": "Hit <b>like and subscribe</b>, because next is how the rich pay less.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 13.6,
-   "b": 16.8,
+   "a": 20.88,
+   "b": 30.7,
    "html": "Sell $10M of stock bought for almost nothing: about <u>$2.38M</u> tax. Borrow it: <b>$0</b> tax.",
    "size": 46,
    "hit": true
   },
   {
-   "a": 17.0,
-   "b": 20.6,
+   "a": 30.7,
+   "b": 36.9,
    "html": "Musk later dropped that loan and sold stock instead. But that's why billionaires borrow. So...",
    "size": 46,
    "hit": false
@@ -112,5 +120,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 21
+ "duration": 36.9,
+ "duration_unvoiced": 21,
+ "voiced": true
 }

@@ -42,72 +42,80 @@
    "text": "\u2212$22.0M",
    "color": "#ff6b6b",
    "label": "federal income tax (37% top bracket)",
-   "at": 3.4
+   "at": 6.545
   },
   {
    "text": "\u2212$7.9M",
    "color": "#ff6b6b",
    "label": "California income tax (~13.3%)",
-   "at": 6.8
+   "at": 10.19
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "the real number is next",
-   "at": 10.2
+   "at": 14.11
   },
   {
    "text": "\u2212$3.2M",
    "color": "#ff6b6b",
    "label": "Medicare + agent fee (3%)",
-   "at": 13.6
+   "at": 19.03
   },
   {
    "text": "$26.5M",
    "color": "#3ddc97",
    "label": "estimated take-home: about 44%",
-   "at": 17.0
+   "at": 24.325
+  },
+  {
+   "text": "$59.6M",
+   "color": "#ffcf4a",
+   "label": "Steph Curry's 2025-26 salary",
+   "at": 28.517,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.1999999999999997,
+   "a": 0.0,
+   "b": 6.545,
    "html": "Steph Curry makes <i>$59.6 million</i> this season. How much does he keep?",
    "size": 50,
    "hit": false
   },
   {
-   "a": 3.4,
-   "b": 6.6,
+   "a": 6.545,
+   "b": 10.19,
    "html": "Federal income tax takes about <u>$22 million</u>.",
    "size": 56,
    "hit": true
   },
   {
-   "a": 6.8,
-   "b": 10.0,
+   "a": 10.19,
+   "b": 14.11,
    "html": "California takes about <u>$7.9 million</u> more.",
    "size": 56,
    "hit": false
   },
   {
-   "a": 10.2,
-   "b": 13.4,
+   "a": 14.11,
+   "b": 19.03,
    "html": "Before the final number: <b>like and subscribe</b> for more real-money math.",
    "size": 50,
    "hit": false
   },
   {
-   "a": 13.6,
-   "b": 16.8,
+   "a": 19.03,
+   "b": 24.325,
    "html": "Medicare and a 3% agent fee: about <u>$3.2 million</u>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 17.0,
-   "b": 20.6,
+   "a": 24.325,
+   "b": 29.2667,
    "html": "What he keeps: about <b>$26.5 million</b>. Less than half. Because...",
    "size": 52,
    "hit": true
@@ -117,5 +125,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 21
+ "duration": 29.2667,
+ "duration_unvoiced": 21,
+ "voiced": true
 }

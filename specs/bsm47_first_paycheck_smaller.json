@@ -37,59 +37,67 @@
    "text": "$1,600",
    "color": "#ffcf4a",
    "label": "gross pay, 2 weeks",
-   "at": 3.2
+   "at": 4.95
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 8.9
   },
   {
    "text": "$1,369",
    "color": "#3ddc97",
    "label": "before state tax & benefits",
-   "at": 9.4
+   "at": 12.4
   },
   {
    "text": "PLAN ON NET",
    "color": "#5aa9ff",
    "label": "take-home pay",
-   "at": 12.6
+   "at": 16.925
+  },
+  {
+   "text": "\u2212$230",
+   "color": "#ff6b6b",
+   "label": "per 2-week check",
+   "at": 20.25,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.95,
    "html": "Your first paycheck will be about <u>$230 smaller</u> than you think.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.95,
+   "b": 8.9,
    "html": "$20 an hour, 80 hours: <i>$1,600</i>, right?",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 8.9,
+   "b": 12.4,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 12.4,
+   "b": 16.925,
    "html": "After federal tax and FICA: about <b>$1,369</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 16.925,
+   "b": 21.0,
    "html": "Plan your rent on the small number, not the big one. Because...",
    "size": 54,
    "hit": false
@@ -99,6 +107,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "you_number"
+ "duration": 21.0,
+ "hook": "you_number",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

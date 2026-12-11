@@ -36,59 +36,67 @@
    "text": "50% UP TO 6%",
    "color": "#5aa9ff",
    "label": "example plan",
-   "at": 3.2
+   "at": 4.65
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 10.075
   },
   {
    "text": "+50%",
    "color": "#3ddc97",
    "label": "before any investment growth",
-   "at": 9.4
+   "at": 13.875
   },
   {
    "text": "~$249K",
    "color": "#ffcf4a",
    "label": "hypothetical, not a prediction",
-   "at": 12.6
+   "at": 20.975
+  },
+  {
+   "text": "$1,248/YR",
+   "color": "#3ddc97",
+   "label": "employer 401(k) match",
+   "at": 27.783,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.65,
    "html": "You might be skipping <b>$1,248</b> a year of free money.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.65,
+   "b": 10.075,
    "html": "Common match: 50% of what you put in, up to 6% of pay.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 10.075,
+   "b": 13.875,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 13.875,
+   "b": 20.975,
    "html": "$41,600 pay, you put in $2,496, they add <b>$1,248</b>. Instant 50%.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 20.975,
+   "b": 28.5333,
    "html": "Hypothetically, at 7% for 40 years that match alone grows to about <u>$249K</u>. So...",
    "size": 54,
    "hit": false
@@ -98,6 +106,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "you_number"
+ "duration": 28.5333,
+ "hook": "you_number",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

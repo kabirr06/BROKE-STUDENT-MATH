@@ -36,59 +36,67 @@
    "text": "$4.80",
    "color": "#ffcf4a",
    "label": "10% = move the decimal",
-   "at": 3.2
+   "at": 5.525
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 11.05
   },
   {
    "text": "$7.20",
    "color": "#3ddc97",
    "label": "10% + half of 10% = 15%",
-   "at": 9.4
+   "at": 15.95
   },
   {
    "text": "10% + 5%",
    "color": "#5aa9ff",
    "label": "works on any bill",
-   "at": 12.6
+   "at": 21.625
+  },
+  {
+   "text": "15% TIP",
+   "color": "#3ddc97",
+   "label": "in 2 seconds",
+   "at": 28.517,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 5.525,
    "html": "A 15% tip in <b>2 seconds</b>. Watch.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 5.525,
+   "b": 11.05,
    "html": "$48 bill. Move the decimal: <i>$4.80</i>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 11.05,
+   "b": 15.95,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 15.95,
+   "b": 21.625,
    "html": "Add half of it: $2.40. Tip = <b>$7.20</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 21.625,
+   "b": 29.2667,
    "html": "10% plus half of 10% is 15%. Every time. So...",
    "size": 54,
    "hit": false
@@ -98,6 +106,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "instant_trick"
+ "duration": 29.2667,
+ "hook": "instant_trick",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

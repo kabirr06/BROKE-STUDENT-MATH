@@ -37,59 +37,67 @@
    "text": "PROFIT \u2212 COSTS",
    "color": "#5aa9ff",
    "label": "what gets taxed",
-   "at": 3.2
+   "at": 6.85
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 10.625
   },
   {
    "text": "26.1%",
    "color": "#ffcf4a",
    "label": "12% + 15.3% \u00d7 92.35%",
-   "at": 9.4
+   "at": 14.35
   },
   {
    "text": "RECEIPTS",
    "color": "#3ddc97",
    "label": "ordinary & necessary costs only",
-   "at": 12.6
+   "at": 22.0
+  },
+  {
+   "text": "$261",
+   "color": "#3ddc97",
+   "label": "saved per $1,000 of costs",
+   "at": 26.917,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 6.85,
    "html": "Got a side hustle? <b>$1,000</b> of costs can save you about <b>$261</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 6.85,
+   "b": 10.625,
    "html": "Business costs come off your profit before tax.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 10.625,
+   "b": 14.35,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 14.35,
+   "b": 22.0,
    "html": "In the 12% bracket: 12% income tax plus about <u>14.1%</u> self-employment tax.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 22.0,
+   "b": 27.6667,
    "html": "Only real business costs, keep receipts. Comment your hustle and...",
    "size": 54,
    "hit": false
@@ -99,6 +107,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "comment_starter"
+ "duration": 27.6667,
+ "hook": "comment_starter",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

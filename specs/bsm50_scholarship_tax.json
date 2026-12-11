@@ -37,59 +37,67 @@
    "text": "ROOM & BOARD",
    "color": "#ffcf4a",
    "label": "IRS Pub 970",
-   "at": 3.2
+   "at": 4.45
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 10.175
   },
   {
    "text": "+$890",
    "color": "#ff6b6b",
    "label": "2026, single, not a dependent",
-   "at": 9.4
+   "at": 13.825
   },
   {
    "text": "1098-T",
    "color": "#5aa9ff",
    "label": "your school sends it",
-   "at": 12.6
+   "at": 20.875
+  },
+  {
+   "text": "TAXABLE?",
+   "color": "#ff6b6b",
+   "label": "scholarship money",
+   "at": 24.083,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.45,
    "html": "Your scholarship can be <u>taxable</u>. Most students don't know.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.45,
+   "b": 10.175,
    "html": "Tuition and books: tax-free. Housing and food: <i>taxable income</i>.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 10.175,
+   "b": 13.825,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 13.825,
+   "b": 20.875,
    "html": "$15K job + $10K housing scholarship: about <b>$890</b> more federal tax.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 20.875,
+   "b": 24.8333,
    "html": "Check your 1098-T before you file. Because...",
    "size": 54,
    "hit": false
@@ -99,6 +107,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "insider"
+ "duration": 24.8333,
+ "hook": "insider",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

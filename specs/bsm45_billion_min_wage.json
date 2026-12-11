@@ -36,59 +36,67 @@
    "text": "138M HRS",
    "color": "#ffcf4a",
    "label": "$1B \u00f7 $7.25",
-   "at": 3.2
+   "at": 4.85
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 9.475
   },
   {
    "text": "66,313",
    "color": "#ff6b6b",
    "label": "years, no days off for holidays counted",
-   "at": 9.4
+   "at": 12.7
   },
   {
    "text": "STILL WORKING",
    "color": "#5aa9ff",
    "label": "since ~64,000 BC",
-   "at": 12.6
+   "at": 18.275
+  },
+  {
+   "text": "66,313 YRS",
+   "color": "#ff6b6b",
+   "label": "full time at $7.25",
+   "at": 21.883,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.85,
    "html": "$1 billion = <u>66,313 years</u> of minimum wage work.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.85,
+   "b": 9.475,
    "html": "At $7.25 an hour that's <i>138 million</i> hours.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 9.475,
+   "b": 12.7,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 12.7,
+   "b": 18.275,
    "html": "Full time is 2,080 hours a year. So: <b>66,313 years</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 18.275,
+   "b": 22.6333,
    "html": "Start before the pyramids, you'd still be working. That's how big...",
    "size": 54,
    "hit": false
@@ -98,6 +106,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "before_after"
+ "duration": 22.6333,
+ "hook": "before_after",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

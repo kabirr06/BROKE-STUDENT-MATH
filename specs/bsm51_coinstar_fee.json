@@ -36,59 +36,67 @@
    "text": "~12%",
    "color": "#ffcf4a",
    "label": "plus a transaction fee at some kiosks",
-   "at": 3.2
+   "at": 4.15
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 9.15
   },
   {
    "text": "$0",
    "color": "#3ddc97",
    "label": "or roll coins, deposit at your bank",
-   "at": 9.4
+   "at": 12.675
   },
   {
    "text": "+$12",
    "color": "#3ddc97",
    "label": "kept",
-   "at": 12.6
+   "at": 17.05
+  },
+  {
+   "text": "\u2212$12",
+   "color": "#ff6b6b",
+   "label": "per $100 of coins, cash option",
+   "at": 20.717,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.15,
    "html": "That coin machine keeps about <u>$12</u> of every $100.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.15,
+   "b": 9.15,
    "html": "Coinstar's cash fee is around <i>12%</i>, depending on location.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 9.15,
+   "b": 12.675,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 12.675,
+   "b": 17.05,
    "html": "Pick the eGift card option and the fee is usually <b>$0</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 17.05,
+   "b": 21.4667,
    "html": "Same coins, $12 more. Before you dump that jar...",
    "size": 54,
    "hit": false
@@ -98,6 +106,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "insider"
+ "duration": 21.4667,
+ "hook": "insider",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

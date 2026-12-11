@@ -1,5 +1,11 @@
 # Backlog: make and schedule after the weekly usage reset (requested Dec 10)
 
+## PRIORITY (Dec 11 tier list): champion format "Paycheck Decoded" = at least half of this batch
+Data Dec 11: hourly->salary 149 views, Curry take-home 109, $20/hr paycheck 120 (all other formats 17-65). Retention ~10-20% everywhere, so topic (pay) drives distribution.
+Format: on-screen "PAYCHECK DECODED #N"; line 1 = pay number + question ("$18 an hour. What's that a year?"); one math step; like/subscribe line before the answer; one big payoff number; end "comment your wage and I'll do yours". 15-20 s.
+Ideas: $15 / $18 / $25 an hour -> yearly; $60K salary -> hourly; overtime at $20/hr after tax; minimum wage in [state] per year; $100K salary take-home; Mahomes / LeBron / Ohtani take-home; WNBA star vs NBA bench salary; top streamer per hour. Research current salaries before use.
+Tier list: S pay shortcuts, famous paychecks | A $20/hr breakdowns, price-in-work-time tricks | B myth vs math, real-cost habits | C debt/loan explainers (deprioritize) | wild card billionaire mechanics (Musk 35% stayed, low reach).
+
 Use the batch 10 framework: 5 lines, 15-22 s, payoff number first, like/subscribe line right before the answer, rotate coins/stack/wave visuals and voice tones, tag each Short with its hook type. Cap 5 a day total. Apply whatever the Dec 12 hook check says won.
 
 ## Viral topics (11 more; done: $1B min wage, NFL rookie, first paycheck, 401k match)

@@ -38,59 +38,67 @@
    "text": "29.1\u00a2/OZ",
    "color": "#ff6b6b",
    "label": "$3.49 \u00f7 12",
-   "at": 3.2
+   "at": 5.9
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 10.425
   },
   {
    "text": "26.5\u00a2/OZ",
    "color": "#3ddc97",
    "label": "$5.29 \u00f7 20",
-   "at": 9.4
+   "at": 13.775
   },
   {
    "text": "USE IT ALL",
    "color": "#5aa9ff",
    "label": "or it's not cheaper",
-   "at": 12.6
+   "at": 19.075
+  },
+  {
+   "text": "12 vs 20 OZ",
+   "color": "#ffcf4a",
+   "label": "which is cheaper?",
+   "at": 22.083,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 5.9,
    "html": "12 oz for $3.49 or 20 oz for $5.29? <b>Most people guess wrong.</b>",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 5.9,
+   "b": 10.425,
    "html": "Divide price by size. Small: <i>29.1\u00a2</i> an ounce.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 10.425,
+   "b": 13.775,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 13.775,
+   "b": 19.075,
    "html": "Big: <b>26.5\u00a2</b> an ounce. Big wins, by 9%.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 19.075,
+   "b": 22.8333,
    "html": "But only if you use it all. So next time...",
    "size": 54,
    "hit": false
@@ -100,6 +108,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "wrong_answer"
+ "duration": 22.8333,
+ "hook": "wrong_answer",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

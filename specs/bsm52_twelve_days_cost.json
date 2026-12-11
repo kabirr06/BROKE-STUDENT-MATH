@@ -38,59 +38,67 @@
    "text": "+2.7%",
    "color": "#ff6b6b",
    "label": "12 drummers: +8.4%",
-   "at": 3.2
+   "at": 5.4
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 9.875
   },
   {
    "text": "$223,603",
    "color": "#ffcf4a",
    "label": "all 364 gifts",
-   "at": 9.4
+   "at": 13.025
   },
   {
    "text": "3,532 HRS",
    "color": "#5aa9ff",
    "label": "before tax",
-   "at": 12.6
+   "at": 17.925
+  },
+  {
+   "text": "$52,983",
+   "color": "#3ddc97",
+   "label": "PNC Christmas Price Index 2026",
+   "at": 22.317,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 5.4,
    "html": "<i>12 Days of Christmas</i> gifts now cost <b>$52,983</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 5.4,
+   "b": 9.875,
    "html": "That's up <u>2.7%</u> from last year. The drummers got a raise.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 9.875,
+   "b": 13.025,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 13.025,
+   "b": 17.925,
    "html": "Count every repeat in the song: <b>$223,603</b>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 17.925,
+   "b": 23.0667,
    "html": "At $15 an hour that's 3,532 hours for one set. So true love...",
    "size": 54,
    "hit": false
@@ -100,6 +108,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "before_after"
+ "duration": 23.0667,
+ "hook": "before_after",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

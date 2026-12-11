@@ -37,59 +37,67 @@
    "text": "43%",
    "color": "#ffcf4a",
    "label": "Bankrate survey",
-   "at": 3.2
+   "at": 4.45
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffcf4a",
    "label": "answer next",
-   "at": 6.4
+   "at": 8.425
   },
   {
    "text": "$27B",
    "color": "#ff6b6b",
    "label": "unused gift cards & store credit",
-   "at": 9.4
+   "at": 11.675
   },
   {
    "text": "CHECK IT",
    "color": "#5aa9ff",
    "label": "before it expires",
-   "at": 12.6
+   "at": 16.05
+  },
+  {
+   "text": "$244",
+   "color": "#3ddc97",
+   "label": "average unused gift card value",
+   "at": 20.383,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.45,
    "html": "You might have <b>$244</b> sitting in a drawer right now.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.45,
+   "b": 8.425,
    "html": "<i>43%</i> of Americans have an unused gift card.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 8.425,
+   "b": 11.675,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 11.675,
+   "b": 16.05,
    "html": "Nationwide that's about <u>$27 billion</u> unspent.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 16.05,
+   "b": 21.1333,
    "html": "Stores count unused cards as profit. Go check that drawer, because...",
    "size": 54,
    "hit": false
@@ -99,6 +107,8 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
- "hook": "you_number"
+ "duration": 21.1333,
+ "hook": "you_number",
+ "duration_unvoiced": 16,
+ "voiced": true
 }
