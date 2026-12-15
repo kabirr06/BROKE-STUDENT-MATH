@@ -36,72 +36,80 @@
    "text": "$225\u2013235K",
    "color": "#5aa9ff",
    "label": "+ $20K\u2013$26K bonus",
-   "at": 3.5
+   "at": 4.68
   },
   {
    "text": "$253K/YR",
    "color": "#3ddc97",
    "label": "$21,080 a month",
-   "at": 7.0
+   "at": 10.735
   },
   {
    "text": "$15,430/MO",
    "color": "#ffd60a",
    "label": "before state & city tax",
-   "at": 10.5
+   "at": 15.815
   },
   {
    "text": "$126/HR",
    "color": "#ff6b6b",
    "label": "billed hours only, real hours are more",
-   "at": 14.0
+   "at": 22.92
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 17.5
+   "at": 29.925
+  },
+  {
+   "text": "BIGLAW",
+   "color": "#3ddc97",
+   "label": "first-year associate",
+   "at": 34.183,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 4.68,
    "html": "First-year <b>corporate litigator</b> at a big law firm. The pay?",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 4.68,
+   "b": 10.735,
    "html": "Base: <i>$225K\u2013$235K</i>. Bonus: about <i>$20K\u2013$26K</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 10.735,
+   "b": 15.815,
    "html": "Average: <b>$253K</b> a year. $21,080 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 15.815,
+   "b": 22.92,
    "html": "After federal tax + FICA: about <b>$185,150</b>. $15,430 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 22.92,
+   "b": 29.925,
    "html": "Target: about <u>2,000 billable hours</u>. That's <b>$126 per billed hour</b>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 17.5,
-   "b": 20.8,
+   "a": 29.925,
+   "b": 34.9333,
    "html": "Worth it? <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -111,7 +119,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 21.0,
+ "duration": 34.9333,
  "hook": "career",
- "palette": "black-green"
+ "palette": "black-green",
+ "duration_unvoiced": 21.0,
+ "voiced": true
 }

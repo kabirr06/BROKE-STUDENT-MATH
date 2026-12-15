@@ -38,59 +38,67 @@
    "text": "$70M + $70M",
    "color": "#5aa9ff",
    "label": "on-field + off-field",
-   "at": 3.5
+   "at": 4.93
   },
   {
    "text": "$15,980/HR",
    "color": "#f5c542",
    "label": "\u00f7 8,760 hours a year",
-   "at": 7.0
+   "at": 9.51
   },
   {
    "text": "2 MINUTES",
    "color": "#ff6b6b",
    "label": "PS5 disc, US price",
-   "at": 10.5
+   "at": 13.865
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 17.87
+  },
+  {
+   "text": "MESSI",
+   "color": "#f5c542",
+   "label": "Forbes 2026",
+   "at": 21.383,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 4.93,
    "html": "<b>Lionel Messi</b> made <i>$140 million</i> last year. Here's the split.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 4.93,
+   "b": 9.51,
    "html": "<i>$70M</i> from soccer. <i>$70M</i> from sponsors and business.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 9.51,
+   "b": 13.865,
    "html": "That's <b>$15,980 every hour</b>. Even while he sleeps.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 13.865,
+   "b": 17.87,
    "html": "A <b>$550 PS5</b>? He earns that in about <u>2 minutes</u>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 17.87,
+   "b": 22.1333,
    "html": "Your turn. <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 22.1333,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

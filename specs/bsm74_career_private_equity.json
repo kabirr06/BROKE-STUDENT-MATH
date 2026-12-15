@@ -38,72 +38,80 @@
    "text": "$175\u2013400K",
    "color": "#5aa9ff",
    "label": "smaller funds \u2192 megafunds",
-   "at": 3.5
+   "at": 3.655
   },
   {
    "text": "$288K/YR",
    "color": "#ff8c1a",
    "label": "$23,960 a month",
-   "at": 7.0
+   "at": 9.46
   },
   {
    "text": "$17,280/MO",
    "color": "#3ddc97",
    "label": "before state & city tax",
-   "at": 10.5
+   "at": 14.915
   },
   {
    "text": "$85/HR",
    "color": "#ff6b6b",
    "label": "assumes 65 h/week",
-   "at": 14.0
+   "at": 21.47
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 17.5
+   "at": 25.9
+  },
+  {
+   "text": "PRIVATE EQUITY",
+   "color": "#ff8c1a",
+   "label": "usually after 2 years of banking",
+   "at": 29.817,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 3.655,
    "html": "<b>Private equity associate</b>, year one. The pay?",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 3.655,
+   "b": 9.46,
    "html": "Base: <i>$150K\u2013$200K</i>. With bonus: <i>$175K\u2013$400K</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 9.46,
+   "b": 14.915,
    "html": "Average: about <b>$288K</b> a year. $23,960 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 14.915,
+   "b": 21.47,
    "html": "After federal tax + FICA: about <b>$207,300</b>. $17,280 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 21.47,
+   "b": 25.9,
    "html": "At 65 hours a week: about <b>$85 an hour</b>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 17.5,
-   "b": 20.8,
+   "a": 25.9,
+   "b": 30.5667,
    "html": "Worth it? <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -113,7 +121,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 21.0,
+ "duration": 30.5667,
  "hook": "career",
- "palette": "blue-orange"
+ "palette": "blue-orange",
+ "duration_unvoiced": 21.0,
+ "voiced": true
 }

@@ -38,72 +38,80 @@
    "text": "$78\u2013100K",
    "color": "#5aa9ff",
    "label": "+ up to $12.5K bonus",
-   "at": 3.5
+   "at": 4.005
   },
   {
    "text": "$95K/YR",
    "color": "#ff8c1a",
    "label": "$7,940 a month",
-   "at": 7.0
+   "at": 9.085
   },
   {
    "text": "$6,320/MO",
    "color": "#3ddc97",
    "label": "before state tax",
-   "at": 10.5
+   "at": 14.315
   },
   {
    "text": "$37/HR",
    "color": "#ff6b6b",
    "label": "assumes 50 h/week",
-   "at": 14.0
+   "at": 20.62
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 17.5
+   "at": 25.075
+  },
+  {
+   "text": "BIG 4",
+   "color": "#ff8c1a",
+   "label": "Deloitte, PwC, EY, KPMG",
+   "at": 28.85,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 4.005,
    "html": "First-year <b>Big 4 consultant</b>. What's the real pay?",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 4.005,
+   "b": 9.085,
    "html": "Base: <i>$78K\u2013$100K</i>. Bonus: up to about <i>$12.5K</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 9.085,
+   "b": 14.315,
    "html": "Average: about <b>$95K</b> a year. $7,940 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 14.315,
+   "b": 20.62,
    "html": "After federal tax + FICA: about <b>$75,800</b>. $6,320 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 20.62,
+   "b": 25.075,
    "html": "At a 50-hour week, that's about <b>$37 an hour</b>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 17.5,
-   "b": 20.8,
+   "a": 25.075,
+   "b": 29.6,
    "html": "Worth it? <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -113,7 +121,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 21.0,
+ "duration": 29.6,
  "hook": "career",
- "palette": "blue-orange"
+ "palette": "blue-orange",
+ "duration_unvoiced": 21.0,
+ "voiced": true
 }

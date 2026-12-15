@@ -36,72 +36,80 @@
    "text": "$100\u2013150K",
    "color": "#5aa9ff",
    "label": "+ 50\u2013100% bonus",
-   "at": 3.5
+   "at": 3.305
   },
   {
    "text": "$200K/YR",
    "color": "#ffd60a",
    "label": "$16,670 a month",
-   "at": 7.0
+   "at": 8.185
   },
   {
    "text": "$12,410/MO",
    "color": "#3ddc97",
    "label": "before state & city tax",
-   "at": 10.5
+   "at": 14.065
   },
   {
    "text": "$64/HR",
    "color": "#ff6b6b",
    "label": "assumes 60 h/week",
-   "at": 14.0
+   "at": 19.87
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 17.5
+   "at": 25.175
+  },
+  {
+   "text": "HEDGE FUND",
+   "color": "#ffd60a",
+   "label": "entry-level analyst",
+   "at": 28.517,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 3.305,
    "html": "<b>Hedge fund analyst</b>, year one. What's the pay?",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 3.305,
+   "b": 8.185,
    "html": "Base: <i>$100K\u2013$150K</i>. Bonus: <i>50%\u2013100%</i> of base.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 8.185,
+   "b": 14.065,
    "html": "All-in: $150K\u2013$250K. Average <b>$200K</b> = $16,670 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 14.065,
+   "b": 19.87,
    "html": "After federal tax + FICA: about <b>$148,900</b>. $12,410 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 19.87,
+   "b": 25.175,
    "html": "At 60 hours a week: about <b>$64 an hour</b>. Bonuses swing hard.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 17.5,
-   "b": 20.8,
+   "a": 25.175,
+   "b": 29.2667,
    "html": "Worth it? <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -111,7 +119,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 21.0,
+ "duration": 29.2667,
  "hook": "career",
- "palette": "navy-yellow"
+ "palette": "navy-yellow",
+ "duration_unvoiced": 21.0,
+ "voiced": true
 }

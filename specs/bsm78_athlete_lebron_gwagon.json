@@ -38,59 +38,67 @@
    "text": "$52.6M + $85M",
    "color": "#5aa9ff",
    "label": "salary + endorsements",
-   "at": 3.5
+   "at": 6.53
   },
   {
    "text": "$3.88M",
    "color": "#ff6b6b",
    "label": "2026-27 salary",
-   "at": 7.0
+   "at": 11.835
   },
   {
    "text": "9.8 HRS",
    "color": "#f5c542",
    "label": "vs 348 h on new salary",
-   "at": 10.5
+   "at": 16.49
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 24.97
+  },
+  {
+   "text": "LEBRON",
+   "color": "#f5c542",
+   "label": "Forbes 2026",
+   "at": 28.783,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.53,
    "html": "<b>LeBron James</b> made <i>$137.8 million</i> last year. Then took a <b>92% pay cut</b>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.53,
+   "b": 11.835,
    "html": "Last season: <i>$52.6M</i> salary, about <i>$85M</i> off the court.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 11.835,
+   "b": 16.49,
    "html": "With the 76ers now: <b>$3.88M</b>. The veteran minimum.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 16.49,
+   "b": 24.97,
    "html": "A <b>$153,900 G-Wagon</b>: <u>9.8 hours</u> of last year's LeBron. On today's salary alone: 348 hours.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 24.97,
+   "b": 29.5333,
    "html": "Still a G-Wagon. <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 29.5333,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

@@ -36,72 +36,80 @@
    "text": "$110\u2013125K",
    "color": "#5aa9ff",
    "label": "+ $55K\u2013$100K bonus",
-   "at": 3.5
+   "at": 3.98
   },
   {
    "text": "$195K/YR",
    "color": "#ffd60a",
    "label": "$16,250 a month",
-   "at": 7.0
+   "at": 10.335
   },
   {
    "text": "$12,100/MO",
    "color": "#3ddc97",
    "label": "before state & city tax",
-   "at": 10.5
+   "at": 18.24
   },
   {
    "text": "$48/HR",
    "color": "#ff6b6b",
    "label": "$195K \u00f7 (78 h \u00d7 52)",
-   "at": 14.0
+   "at": 24.845
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 17.5
+   "at": 30.425
+  },
+  {
+   "text": "IB ANALYST",
+   "color": "#ffd60a",
+   "label": "year 1, big US banks",
+   "at": 34.55,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 3.98,
    "html": "First-year <b>investment banker</b>. What do you actually make?",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 3.98,
+   "b": 10.335,
    "html": "Base: <i>$110K\u2013$125K</i>. Bonus: about <i>$55K\u2013$100K</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 10.335,
+   "b": 18.24,
    "html": "All-in: $165K\u2013$225K. Average <b>$195K</b> = $16,250 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 18.24,
+   "b": 24.845,
    "html": "After federal tax + FICA: about <b>$145,200</b>. $12,100 a month.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 24.845,
+   "b": 30.425,
    "html": "But analysts average <u>78 hours a week</u>. That's <b>$48 an hour</b>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 17.5,
-   "b": 20.8,
+   "a": 30.425,
+   "b": 35.3,
    "html": "Worth it? <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -111,7 +119,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 21.0,
+ "duration": 35.3,
  "hook": "career",
- "palette": "navy-yellow"
+ "palette": "navy-yellow",
+ "duration_unvoiced": 21.0,
+ "voiced": true
 }

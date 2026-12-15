@@ -38,59 +38,67 @@
    "text": "\u221298%",
    "color": "#ff6b6b",
    "label": "fixed salary, before image rights",
-   "at": 3.5
+   "at": 5.98
   },
   {
    "text": "$206/HR",
    "color": "#5aa9ff",
    "label": "\u00f7 8,760 hours a year",
-   "at": 7.0
+   "at": 10.235
   },
   {
    "text": "18 HRS vs 18 MIN",
    "color": "#f5c542",
    "label": "Santos vs Al Hilal",
-   "at": 10.5
+   "at": 17.215
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 23.92
+  },
+  {
+   "text": "NEYMAR",
+   "color": "#f5c542",
+   "label": "reported salaries",
+   "at": 28.55,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 5.98,
    "html": "<b>Neymar</b> went from about <i>\u20ac98 million</i> a year to <i>\u20ac1.66 million</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 5.98,
+   "b": 10.235,
    "html": "Al Hilal to Santos. A <b>98% pay cut</b>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 10.235,
+   "b": 17.215,
    "html": "At Santos: about <b>$206 an hour</b>. At Al Hilal: about $12,200.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 17.215,
+   "b": 23.92,
    "html": "A <b>$3,699 Vision Pro</b>: <u>18 hours</u> now. It used to take 18 minutes.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 23.92,
+   "b": 29.3,
    "html": "Still rich. <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 29.3,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

@@ -38,59 +38,67 @@
    "text": "$235M + $65M",
    "color": "#5aa9ff",
    "label": "on-field + off-field",
-   "at": 3.5
+   "at": 5.73
   },
   {
    "text": "$34,250/HR",
    "color": "#f5c542",
    "label": "\u00f7 8,760 hours a year",
-   "at": 7.0
+   "at": 11.31
   },
   {
    "text": "10.5 MIN",
    "color": "#ff6b6b",
    "label": "5 \u00d7 $1,199",
-   "at": 10.5
+   "at": 16.64
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 23.895
+  },
+  {
+   "text": "RONALDO",
+   "color": "#f5c542",
+   "label": "Forbes 2026",
+   "at": 28.483,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 5.73,
    "html": "<b>Cristiano Ronaldo</b> made <i>$300 million</i> last year. No. 1 in the world.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 5.73,
+   "b": 11.31,
    "html": "<i>$235M</i> playing for Al Nassr. <i>$65M</i> off the pitch.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 11.31,
+   "b": 16.64,
    "html": "That's <b>$34,250 an hour</b>. About $9.50 a second.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 16.64,
+   "b": 23.895,
    "html": "An iPhone 18 Pro for each of his <b>5 kids</b>: $5,995. That's <u>10.5 minutes</u>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 23.895,
+   "b": 29.2333,
    "html": "Christmas sorted. <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 29.2333,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

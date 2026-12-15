@@ -38,59 +38,67 @@
    "text": "$528,846",
    "color": "#5aa9ff",
    "label": "2026 WNBA salary",
-   "at": 3.5
+   "at": 5.88
   },
   {
    "text": "2.7%",
    "color": "#f5c542",
    "label": "salary \u00f7 total",
-   "at": 7.0
+   "at": 10.735
   },
   {
    "text": "97% OFF-COURT",
    "color": "#ff6b6b",
    "label": "sponsors > salary",
-   "at": 10.5
+   "at": 13.89
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 17.62
+  },
+  {
+   "text": "CLARK",
+   "color": "#f5c542",
+   "label": "$19.6M total in 2026",
+   "at": 20.817,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 5.88,
    "html": "<b>Caitlin Clark</b> made $19.6M in 2026. Her WNBA salary?",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 5.88,
+   "b": 10.735,
    "html": "<i>$528,846</i>, up from $78,066 thanks to the new CBA.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 10.735,
+   "b": 13.89,
    "html": "That's <b>2.7%</b> of what she made.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 13.89,
+   "b": 17.62,
    "html": "The other <b>97%</b>? Endorsements and deals.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 17.62,
+   "b": 21.5667,
    "html": "Fair? <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 21.5667,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }
