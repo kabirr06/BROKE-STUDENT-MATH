@@ -254,5 +254,45 @@
  {
   "name": "bsm64_pd_min_wage_year",
   "voice": "bf_isabella"
+ },
+ {
+  "name": "bsm65_pd_ronaldo_per_second",
+  "voice": "bm_lewis"
+ },
+ {
+  "name": "bsm65_px_lebron_vs_bronny",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm66_pd_ohtani_2m",
+  "voice": "af_jessica"
+ },
+ {
+  "name": "bsm66_px_ohtani_deferral",
+  "voice": "bf_lily"
+ },
+ {
+  "name": "bsm67_pd_lebron_per_game",
+  "voice": "af_heart"
+ },
+ {
+  "name": "bsm67_px_15_an_hour",
+  "voice": "af_aoede"
+ },
+ {
+  "name": "bsm68_pd_clark_salary_share",
+  "voice": "am_fenrir"
+ },
+ {
+  "name": "bsm68_px_double_salary",
+  "voice": "am_onyx"
+ },
+ {
+  "name": "bsm69_pd_soto_per_game",
+  "voice": "af_sarah"
+ },
+ {
+  "name": "bsm69_px_overtime",
+  "voice": "bf_emma"
  }
 ]
