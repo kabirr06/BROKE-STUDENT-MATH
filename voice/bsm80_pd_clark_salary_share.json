@@ -1,0 +1,17 @@
+{
+ "name": "bsm80_pd_clark_salary_share",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.12,
+ "gap": 0.28,
+ "lines": [
+  "Caitlin Clark made nineteen point six million in twenty twenty-six. Her WNBA salary?",
+  "Five hundred twenty-eight thousand, up from seventy-eight thousand, thanks to the new deal.",
+  "That is two point seven percent of what she made.",
+  "The other ninety-seven percent? Endorsements and deals.",
+  "Fair? Subscribe, and comment whose pay I should break down next."
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "name": "bsm81_pd_soto_per_game",
+ "voice": "auto",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.12,
+ "gap": 0.28,
+ "lines": [
+  "Juan Soto gets paid how much per game?",
+  "Fifty-one million a year, no deferrals. Divide by one sixty-two.",
+  "About three hundred fourteen thousand eight hundred, every game.",
+  "One game is seven point six years of a twenty dollar an hour job.",
+  "Worth it? Subscribe, and comment whose pay I should break down next."
+ ]
+}
