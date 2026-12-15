@@ -1,0 +1,104 @@
+{
+ "name": "bsm69_px_overtime",
+ "theme": {
+  "acc": "#2ecc71",
+  "bg1": "#0b0f0c",
+  "bg2": "#132018",
+  "grid": "#1c2e22"
+ },
+ "tag": "PAYCHECK DECODED #15",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "bg": "#0b0f0c",
+  "seed": 25
+ },
+ "states": [
+  {
+   "text": "40 \u2192 50 HRS",
+   "color": "#3ddc97",
+   "label": "one week",
+   "at": 0
+  },
+  {
+   "text": "$800",
+   "color": "#5aa9ff",
+   "label": "40 \u00d7 $20",
+   "at": 3.6
+  },
+  {
+   "text": "+$300",
+   "color": "#3ddc97",
+   "label": "10 hrs \u00d7 $30",
+   "at": 7.2
+  },
+  {
+   "text": "+37.5%",
+   "color": "#ffd60a",
+   "label": "before tax",
+   "at": 10.8
+  },
+  {
+   "text": "OT?",
+   "color": "#3ddc97",
+   "label": "non-exempt hourly jobs",
+   "at": 14.4
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.4,
+   "html": "<b>$20 an hour</b>. You work 50 hours instead of 40.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.6,
+   "b": 7.0,
+   "html": "First 40 hours: <i>$800</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.2,
+   "b": 10.600000000000001,
+   "html": "Overtime is time and a half: 10 \u00d7 $30 = <i>$300</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 10.8,
+   "b": 14.200000000000001,
+   "html": "<b>$1,100</b>. 25% more hours, <b>37.5%</b> more pay.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 14.4,
+   "b": 17.8,
+   "html": "If your job qualifies. Follow for the next paycheck. Comment yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "FLSA: covered non-exempt employees get 1.5\u00d7 pay over 40 hours a week (US DOL). Some states add daily overtime. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18,
+ "hook": "before_after",
+ "palette": "black-green"
+}

@@ -1,0 +1,17 @@
+{
+ "name": "bsm68_px_double_salary",
+ "voice": "auto",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  "Double your salary, double your paycheck? Not quite.",
+  "Fifty thousand a year, you keep about forty-two three fifty-five.",
+  "A hundred thousand a year, you keep about seventy-nine one eighty.",
+  "Double the salary is one point eight seven times the take-home.",
+  "Still worth it. Just not two times. Follow for the next paycheck. Comment yours. So,"
+ ]
+}

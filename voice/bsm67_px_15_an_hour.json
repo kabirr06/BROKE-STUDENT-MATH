@@ -1,0 +1,17 @@
+{
+ "name": "bsm67_px_15_an_hour",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.1,
+ "gap": 0.3,
+ "lines": [
+  "Fifteen dollars an hour, full time. What do you actually keep?",
+  "Federal income tax takes about fifteen sixty-four.",
+  "Social Security and Medicare take twenty-three eighty-seven.",
+  "You keep twenty-seven thousand two forty-nine. That is thirteen ten an hour.",
+  "Before state tax. Follow for the next paycheck. Comment yours. So,"
+ ]
+}

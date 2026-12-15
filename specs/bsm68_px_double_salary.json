@@ -1,0 +1,104 @@
+{
+ "name": "bsm68_px_double_salary",
+ "theme": {
+  "acc": "#ffd60a",
+  "bg1": "#0b1f3a",
+  "bg2": "#12305a",
+  "grid": "#1c3d6e"
+ },
+ "tag": "PAYCHECK DECODED #14",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "bg": "#0b1f3a",
+  "seed": 24
+ },
+ "states": [
+  {
+   "text": "$50K \u2192 $100K",
+   "color": "#ffd60a",
+   "label": "full-time salary",
+   "at": 0
+  },
+  {
+   "text": "$42,355",
+   "color": "#3ddc97",
+   "label": "$3,530 a month",
+   "at": 3.6
+  },
+  {
+   "text": "$79,180",
+   "color": "#3ddc97",
+   "label": "$6,598 a month",
+   "at": 7.2
+  },
+  {
+   "text": "1.87\u00d7",
+   "color": "#ff6b6b",
+   "label": "higher bracket on the extra",
+   "at": 10.8
+  },
+  {
+   "text": "NOT 2\u00d7",
+   "color": "#ffd60a",
+   "label": "federal + FICA",
+   "at": 14.4
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.4,
+   "html": "Double your salary, double your paycheck? <b>Not quite.</b>",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.6,
+   "b": 7.0,
+   "html": "<i>$50,000</i> a year: you keep about <b>$42,355</b>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.2,
+   "b": 10.600000000000001,
+   "html": "<i>$100,000</i> a year: you keep about <b>$79,180</b>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 10.8,
+   "b": 14.200000000000001,
+   "html": "Double the salary = <b>1.87\u00d7</b> the take-home.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 14.4,
+   "b": 17.8,
+   "html": "Still worth it. Just not 2\u00d7. Follow for the next paycheck. Comment yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "2026 single filer, $16,100 standard deduction, federal tax + FICA (IRS, SSA). State tax not included. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18,
+ "hook": "wrong_answer",
+ "palette": "navy-yellow"
+}

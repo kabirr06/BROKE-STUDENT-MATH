@@ -1,0 +1,106 @@
+{
+ "name": "bsm66_px_ohtani_deferral",
+ "theme": {
+  "acc": "#ff8c1a",
+  "bg1": "#0a1840",
+  "bg2": "#10245e",
+  "grid": "#1a3278"
+ },
+ "tag": "PAYCHECK DECODED #12",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#0a1840",
+  "hue": 25,
+  "cycles": 5,
+  "seed": 22
+ },
+ "states": [
+  {
+   "text": "$700M \u2192 $2M",
+   "color": "#ff8c1a",
+   "label": "10-year Dodgers deal",
+   "at": 0
+  },
+  {
+   "text": "97% LATER",
+   "color": "#5aa9ff",
+   "label": "his own idea, per reports",
+   "at": 3.6
+  },
+  {
+   "text": "2034-2043",
+   "color": "#ff8c1a",
+   "label": "no interest on deferrals",
+   "at": 7.2
+  },
+  {
+   "text": "$68M/YR",
+   "color": "#ffd60a",
+   "label": "for 10 years",
+   "at": 10.8
+  },
+  {
+   "text": "DEFERRED",
+   "color": "#3ddc97",
+   "label": "would you wait?",
+   "at": 14.4
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.4,
+   "html": "<b>Shohei Ohtani</b> signed for <i>$700 million</i>. He gets paid $2 million a year.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.6,
+   "b": 7.0,
+   "html": "He deferred <i>$68 million</i> of every $70 million.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.2,
+   "b": 10.600000000000001,
+   "html": "The $680 million comes from 2034 to 2043.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 10.8,
+   "b": 14.200000000000001,
+   "html": "That's <b>$68 million a year</b> after the contract ends.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 14.4,
+   "b": 17.8,
+   "html": "Paid the most after he stops playing for them. Follow for the next paycheck. Comment yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Deal reported by MLB.com, CBS Sports, NBC Sports: $2M a year 2024-2033, $68M a year 2034-2043. Not affiliated with any player, team or league. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18,
+ "hook": "famous",
+ "palette": "blue-orange"
+}

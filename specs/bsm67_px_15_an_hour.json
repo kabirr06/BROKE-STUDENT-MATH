@@ -1,0 +1,106 @@
+{
+ "name": "bsm67_px_15_an_hour",
+ "theme": {
+  "acc": "#3ddc97",
+  "bg1": "#1c0d10",
+  "bg2": "#2a1418",
+  "grid": "#3a1d22"
+ },
+ "tag": "PAYCHECK DECODED #13",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#1c0d10",
+  "bg2": "#2a1418",
+  "hue": 145,
+  "seed": 23
+ },
+ "states": [
+  {
+   "text": "$15/HR",
+   "color": "#ff6b6b",
+   "label": "$31,200 a year",
+   "at": 0
+  },
+  {
+   "text": "\u2212$1,564",
+   "color": "#ff6b6b",
+   "label": "after standard deduction",
+   "at": 3.6
+  },
+  {
+   "text": "\u2212$2,387",
+   "color": "#ff6b6b",
+   "label": "7.65% FICA",
+   "at": 7.2
+  },
+  {
+   "text": "$13.10/HR",
+   "color": "#3ddc97",
+   "label": "$2,271 a month",
+   "at": 10.8
+  },
+  {
+   "text": "YOUR WAGE?",
+   "color": "#ffd60a",
+   "label": "comment it",
+   "at": 14.4
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.4,
+   "html": "<b>$15 an hour</b>, full time. What do you actually keep?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.6,
+   "b": 7.0,
+   "html": "Federal income tax: about <i>$1,564</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.2,
+   "b": 10.600000000000001,
+   "html": "Social Security and Medicare: <i>$2,387</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 10.8,
+   "b": 14.200000000000001,
+   "html": "You keep <b>$27,249</b>. That's <b>$13.10</b> an hour.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 14.4,
+   "b": 17.8,
+   "html": "Before state tax. Follow for the next paycheck. Comment yours.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Example: $15 \u00d7 2,080 h. 2026 single filer, $16,100 standard deduction, federal tax + FICA (IRS, SSA). State tax not included. Not tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 18,
+ "hook": "you_number",
+ "palette": "red-green"
+}
