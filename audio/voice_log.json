@@ -294,5 +294,53 @@
  {
   "name": "bsm69_px_overtime",
   "voice": "bf_emma"
+ },
+ {
+  "name": "bsm70_career_investment_banking",
+  "voice": "af_bella"
+ },
+ {
+  "name": "bsm71_career_big4_consulting",
+  "voice": "af_nova"
+ },
+ {
+  "name": "bsm72_career_biglaw_litigation",
+  "voice": "bm_george"
+ },
+ {
+  "name": "bsm73_career_hedge_fund",
+  "voice": "am_liam"
+ },
+ {
+  "name": "bsm74_career_private_equity",
+  "voice": "bf_isabella"
+ },
+ {
+  "name": "bsm75_athlete_messi_ps5",
+  "voice": "af_river"
+ },
+ {
+  "name": "bsm76_athlete_ronaldo_iphones",
+  "voice": "af_alloy"
+ },
+ {
+  "name": "bsm77_athlete_neymar_visionpro",
+  "voice": "bm_lewis"
+ },
+ {
+  "name": "bsm78_athlete_lebron_gwagon",
+  "voice": "af_jessica"
+ },
+ {
+  "name": "bsm79_pd_ohtani_2m",
+  "voice": "am_fenrir"
+ },
+ {
+  "name": "bsm80_pd_clark_salary_share",
+  "voice": "am_eric"
+ },
+ {
+  "name": "bsm81_pd_soto_per_game",
+  "voice": "am_onyx"
  }
 ]
