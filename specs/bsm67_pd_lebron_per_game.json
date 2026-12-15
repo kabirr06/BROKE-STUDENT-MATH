@@ -38,59 +38,67 @@
    "text": "$52.6M \u00f7 82",
    "color": "#5aa9ff",
    "label": "regular season",
-   "at": 3.2
+   "at": 3.525
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 7.775
   },
   {
    "text": "$641,800",
    "color": "#f5c542",
    "label": "per 48-minute game",
-   "at": 9.4
+   "at": 11.275
   },
   {
    "text": "15 YEARS",
    "color": "#ff6b6b",
    "label": "$641,800 \u00f7 $41,600",
-   "at": 12.6
+   "at": 17.475
+  },
+  {
+   "text": "LEBRON",
+   "color": "#f5c542",
+   "label": "2025\u201326: $52.6M",
+   "at": 22.983,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 3.525,
    "html": "<b>LeBron James</b> made how much <i>per game</i> last season?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 3.525,
+   "b": 7.775,
    "html": "$52.6 million \u00f7 82 games.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 7.775,
+   "b": 11.275,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 11.275,
+   "b": 17.475,
    "html": "<b>$641,800</b> a game. That's <u>$13,400</u> a minute.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 17.475,
+   "b": 23.7333,
    "html": "One game = <b>15 years</b> of a $20/hr job. Comment who I should do next.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 23.7333,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

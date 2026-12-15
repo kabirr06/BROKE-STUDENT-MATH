@@ -38,59 +38,67 @@
    "text": "$68M LATER",
    "color": "#5aa9ff",
    "label": "97% deferred",
-   "at": 3.2
+   "at": 4.925
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 10.7
   },
   {
    "text": "$2M/YR",
    "color": "#f5c542",
    "label": "2024\u20132033 salary",
-   "at": 9.4
+   "at": 13.85
   },
   {
    "text": "48 YEARS",
    "color": "#ff6b6b",
    "label": "$2M \u00f7 $41,600",
-   "at": 12.6
+   "at": 17.425
+  },
+  {
+   "text": "OHTANI",
+   "color": "#f5c542",
+   "label": "10 years, $700M",
+   "at": 22.317,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 4.925,
    "html": "<b>Shohei Ohtani</b> signed for $700 million\u2026 and gets <i>$2M a year</i>.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 4.925,
+   "b": 10.7,
    "html": "He deferred <i>$68M a year</i>, paid 2034 to 2043, no interest.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 10.7,
+   "b": 13.85,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 13.85,
+   "b": 17.425,
    "html": "So today he takes home <b>$2M</b> a year from the Dodgers.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 17.425,
+   "b": 23.0667,
    "html": "Still = <b>48 years</b> of a $20/hr job. Every year. Comment who I should do next.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 23.0667,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 16,
+ "voiced": true
 }

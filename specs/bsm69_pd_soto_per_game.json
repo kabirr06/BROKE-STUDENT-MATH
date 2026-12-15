@@ -38,59 +38,67 @@
    "text": "$51M \u00f7 162",
    "color": "#5aa9ff",
    "label": "contract average per year",
-   "at": 3.2
+   "at": 3.35
   },
   {
    "text": "SUBSCRIBE",
    "color": "#ffd60a",
    "label": "answer next",
-   "at": 6.4
+   "at": 8.85
   },
   {
    "text": "$314,800",
    "color": "#f5c542",
    "label": "per regular-season game",
-   "at": 9.4
+   "at": 12.7
   },
   {
    "text": "7.6 YEARS",
    "color": "#ff6b6b",
    "label": "$314,800 \u00f7 $41,600",
-   "at": 12.6
+   "at": 17.275
+  },
+  {
+   "text": "SOTO",
+   "color": "#f5c542",
+   "label": "15 years, $765M",
+   "at": 23.717,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
-   "a": 0,
-   "b": 3.0,
+   "a": 0.0,
+   "b": 3.35,
    "html": "<b>Juan Soto</b> gets paid how much <i>per game</i>?",
    "size": 54,
    "hit": true
   },
   {
-   "a": 3.2,
-   "b": 6.2,
+   "a": 3.35,
+   "b": 8.85,
    "html": "That's <i>$51 million</i> a year, no deferrals. Divide by 162.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 6.4,
-   "b": 9.200000000000001,
+   "a": 8.85,
+   "b": 12.7,
    "html": "Quick: <b>like and subscribe</b>. The answer is next.",
    "size": 54,
    "hit": false
   },
   {
-   "a": 9.4,
-   "b": 12.4,
+   "a": 12.7,
+   "b": 17.275,
    "html": "About <b>$314,800</b> every game.",
    "size": 54,
    "hit": true
   },
   {
-   "a": 12.6,
-   "b": 15.600000000000001,
+   "a": 17.275,
+   "b": 24.4667,
    "html": "One game = <b>7.6 years</b> of a $20/hr job. Comment who I should do next.",
    "size": 54,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 16,
+ "duration": 24.4667,
  "hook": "famous",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 16,
+ "voiced": true
 }
