@@ -1,40 +1,66 @@
-"""Batch 12 (Dec 15): HERO format = Famous Paycheck Decoded (name first -> per-unit number -> years of YOUR job)."""
-import sys; sys.path.insert(0,'tools')
-from make_specs11 import mk, GOLD, BL, R, Y, G
-END = "Comment who I should do next."
-AVG = 'Not affiliated with any player, club or league. Before tax and fees. Not financial advice.'
+"""Batch 12 (Dec 15): hero format "Paycheck X-ray".
+Data (Windsor, Dec 7-12): the most-viewed Shorts were take-home breakdowns (Curry 150 views, $20/hr paycheck
+126 views at 102% viewed, hourly-to-salary 150). Shorts with the mid-video "like and subscribe" line averaged
+~38% viewed vs ~60%+ before, so the promo moves to the last line (follow + comment), and the loop stays."""
+import json
+from make_specs11 import PAL, TONES, G, R, Y, BL, GOLD, OR
+
+T = [0, 3.6, 7.2, 10.8, 14.4, 18.0]
+END = 'Follow for the next paycheck. Comment yours.'
+
+
+def mk(name, n, pal, hook, items, foot, i):
+    beats = [dict(a=T[k], b=T[k + 1] - .2, html=h, size=54, hit=k in (0, 3)) for k, (h, _, _) in enumerate(items)]
+    states = [dict(st, at=T[k]) for k, (_, _, st) in enumerate(items)]
+    theme, loop = PAL[pal]
+    sp = dict(name=name, theme=theme, tag=f'PAYCHECK DECODED #{n}', bpm=96 + (i % 3) * 4,
+              chords=[[57, 60, 64], [55, 59, 62]], loop=dict(loop, seed=i + 21), states=states, beats=beats,
+              foot=foot, scene='splitnum', layout='split', seamless=True, duration=18, hook=hook, palette=pal)
+    json.dump(sp, open(f'specs/{name}.json', 'w'), indent=1)
+    json.dump(dict(name=name, voice='auto', tone=TONES[(i + 2) % 5], speed=1.1, gap=.3, lines=[s for _, s, _ in items]),
+              open(f'voice/{name}.json', 'w'), indent=1)
+    print(name)
+
+
+NA = 'Not affiliated with any player, team or league. Not financial advice.'
+TAX = '2026 single filer, $16,100 standard deduction, federal tax + FICA (IRS, SSA). State tax not included. Not tax advice.'
 S = [
- ('bsm65_pd_ronaldo_per_second','famous',[
-  ('<b>Cristiano Ronaldo</b> earns how much <i>per second</i>?','Cristiano Ronaldo earns how much per second?',dict(text='RONALDO',color=GOLD,label='$300M in a year (Forbes)')),
-  ('$300 million ÷ 31.5 million seconds in a year.','Three hundred million, divided by thirty-one point five million seconds in a year.',dict(text='$300M ÷ 31.5M s',color=BL,label='every second, even asleep')),
-  ('About <b>$9.50 a second</b>. This Short = <u>$190</u>.','About nine fifty a second. While you watch this Short, about a hundred ninety dollars.',dict(text='$9.50/SEC',color=GOLD,label='≈ $190 per 20 seconds')),
-  (f'One hour of his = <b>10 months</b> of a $20/hr job. {END}',f'One hour of his pay is ten months of a twenty dollar an hour job. {END} So,',dict(text='10 MONTHS',color=R,label='1,712 work hours'))],
-  'Forbes 2026 Highest-Paid Athletes: Ronaldo ~$300M total ($235M on-field, $65M off-field), May 2025-May 2026. '+AVG),
- ('bsm66_pd_ohtani_2m','famous',[
-  ('<b>Shohei Ohtani</b> signed for $700 million… and gets <i>$2M a year</i>.','Shohei Ohtani signed for seven hundred million dollars. And gets two million a year.',dict(text='OHTANI',color=GOLD,label='10 years, $700M')),
-  ('He deferred <i>$68M a year</i>, paid 2034 to 2043, no interest.','He deferred sixty-eight million a year, paid from twenty thirty-four to twenty forty-three, with no interest.',dict(text='$68M LATER',color=BL,label='97% deferred')),
-  ('So today he takes home <b>$2M</b> a year from the Dodgers.','So today, he gets two million a year from the Dodgers.',dict(text='$2M/YR',color=GOLD,label='2024–2033 salary')),
-  (f'Still = <b>48 years</b> of a $20/hr job. Every year. {END}',f'Still forty-eight years of a twenty dollar an hour job. Every year. {END} So,',dict(text='48 YEARS',color=R,label='$2M ÷ $41,600'))],
-  'Ohtani 10 yr / $700M; $68M of $70M per year deferred, paid 2034-2043 without interest (MLB.com, NBC Sports). '+AVG),
- ('bsm67_pd_lebron_per_game','famous',[
-  ('<b>LeBron James</b> made how much <i>per game</i> last season?','LeBron James made how much per game last season?',dict(text='LEBRON',color=GOLD,label='2025–26: $52.6M')),
-  ('$52.6 million ÷ 82 games.','Fifty-two point six million, divided by eighty-two games.',dict(text='$52.6M ÷ 82',color=BL,label='regular season')),
-  ('<b>$641,800</b> a game. That\'s <u>$13,400</u> a minute.','Six hundred forty-one thousand eight hundred a game. That is thirteen thousand four hundred a minute.',dict(text='$641,800',color=GOLD,label='per 48-minute game')),
-  (f'One game = <b>15 years</b> of a $20/hr job. {END}',f'One game is fifteen years of a twenty dollar an hour job. {END} So,',dict(text='15 YEARS',color=R,label='$641,800 ÷ $41,600'))],
-  'LeBron 2025-26 salary $52,627,153 (player option, AP/Spotrac). Salary ÷ 82 games. '+AVG),
- ('bsm68_pd_clark_salary_share','famous',[
-  ('<b>Caitlin Clark</b> made $19.6M in 2026. Her WNBA salary?','Caitlin Clark made nineteen point six million in twenty twenty-six. Her WNBA salary?',dict(text='CLARK',color=GOLD,label='$19.6M total in 2026')),
-  ('<i>$528,846</i>, up from $78,066 thanks to the new CBA.','Five hundred twenty-eight thousand, up from seventy-eight thousand, thanks to the new deal.',dict(text='$528,846',color=BL,label='2026 WNBA salary')),
-  ('That\'s <b>2.7%</b> of what she made.','That is two point seven percent of what she made.',dict(text='2.7%',color=GOLD,label='salary ÷ total')),
-  (f'The other <b>97%</b>? Endorsements and deals. {END}',f'The other ninety-seven percent? Endorsements and deals. {END} So,',dict(text='97% OFF-COURT',color=R,label='sponsors > salary'))],
-  'Clark 2026 salary $528,846 (Spotrac, new WNBA CBA); 2025 salary $78,066 (ESPN); ~$19.6M total 2026 (Sports Illustrated). '+AVG),
- ('bsm69_pd_soto_per_game','famous',[
-  ('<b>Juan Soto</b> gets paid how much <i>per game</i>?','Juan Soto gets paid how much per game?',dict(text='SOTO',color=GOLD,label='15 years, $765M')),
-  ('That\'s <i>$51 million</i> a year, no deferrals. Divide by 162.','That is fifty-one million a year, no deferrals. Divide by one sixty-two.',dict(text='$51M ÷ 162',color=BL,label='contract average per year')),
-  ('About <b>$314,800</b> every game.','About three hundred fourteen thousand eight hundred, every game.',dict(text='$314,800',color=GOLD,label='per regular-season game')),
-  (f'One game = <b>7.6 years</b> of a $20/hr job. {END}',f'One game is seven point six years of a twenty dollar an hour job. {END} So,',dict(text='7.6 YEARS',color=R,label='$314,800 ÷ $41,600'))],
-  'Soto 15 yr / $765M with the Mets, $51M average, no deferred money (MLB.com, ESPN). Contract average ÷ 162 games. '+AVG),
+ ('bsm65_px_lebron_vs_bronny', 'black-gold', 'famous', [
+   ('<b>LeBron</b> and <b>Bronny James</b>. Same team. Guess the pay gap.', 'LeBron and Bronny James. Same team. Guess the pay gap.', dict(text='LEBRON vs BRONNY', color=GOLD, label='Lakers, 2025-26')),
+   ('LeBron: <i>$52.6 million</i> this season.', 'LeBron makes fifty-two point six million this season.', dict(text='$52.6M', color=GOLD, label='2025-26 salary')),
+   ('Bronny: about <i>$1.96 million</i>.', 'Bronny makes about one point nine six million.', dict(text='$1.96M', color=BL, label='2025-26 salary')),
+   ('Dad earns <b>27×</b> more. Per game: $641,800 vs $23,800.', 'Dad earns twenty-seven times more. Per game, six forty-one thousand versus twenty-three thousand.', dict(text='27×', color=R, label='per game, 82 games')),
+   (f'Bronny still makes 47× a $20-an-hour job. {END}', f'Bronny still makes forty-seven times a twenty-dollar-an-hour job. {END} So,', dict(text='YOUR PAY?', color=G, label='vs $41,600 at $20/hr'))],
+  'Salaries: LeBron $52,627,153, Bronny $1,955,377 (Spotrac, AP). Before tax. ' + NA),
+ ('bsm66_px_ohtani_deferral', 'blue-orange', 'famous', [
+   ('<b>Shohei Ohtani</b> signed for <i>$700 million</i>. He gets paid $2 million a year.', 'Shohei Ohtani signed for seven hundred million. He gets paid two million a year.', dict(text='$700M → $2M', color=OR, label='10-year Dodgers deal')),
+   ('He deferred <i>$68 million</i> of every $70 million.', 'He deferred sixty-eight million of every seventy million.', dict(text='97% LATER', color=BL, label='his own idea, per reports')),
+   ('The $680 million comes from 2034 to 2043.', 'The six hundred eighty million gets paid from 2034 to 2043.', dict(text='2034-2043', color=OR, label='no interest on deferrals')),
+   ('That\'s <b>$68 million a year</b> after the contract ends.', 'That is sixty-eight million a year after the contract ends.', dict(text='$68M/YR', color=Y, label='for 10 years')),
+   (f'Paid the most after he stops playing for them. {END}', f'Paid the most after he stops playing for them. {END} So,', dict(text='DEFERRED', color=G, label='would you wait?'))],
+  'Deal reported by MLB.com, CBS Sports, NBC Sports: $2M a year 2024-2033, $68M a year 2034-2043. ' + NA),
+ ('bsm67_px_15_an_hour', 'red-green', 'you_number', [
+   ('<b>$15 an hour</b>, full time. What do you actually keep?', 'Fifteen dollars an hour, full time. What do you actually keep?', dict(text='$15/HR', color=R, label='$31,200 a year')),
+   ('Federal income tax: about <i>$1,564</i>.', 'Federal income tax takes about fifteen sixty-four.', dict(text='−$1,564', color=R, label='after standard deduction')),
+   ('Social Security and Medicare: <i>$2,387</i>.', 'Social Security and Medicare take twenty-three eighty-seven.', dict(text='−$2,387', color=R, label='7.65% FICA')),
+   ('You keep <b>$27,249</b>. That\'s <b>$13.10</b> an hour.', 'You keep twenty-seven thousand two forty-nine. That is thirteen ten an hour.', dict(text='$13.10/HR', color=G, label='$2,271 a month')),
+   (f'Before state tax. {END}', f'Before state tax. {END} So,', dict(text='YOUR WAGE?', color=Y, label='comment it'))],
+  'Example: $15 × 2,080 h. ' + TAX),
+ ('bsm68_px_double_salary', 'navy-yellow', 'wrong_answer', [
+   ('Double your salary, double your paycheck? <b>Not quite.</b>', 'Double your salary, double your paycheck? Not quite.', dict(text='$50K → $100K', color=Y, label='full-time salary')),
+   ('<i>$50,000</i> a year: you keep about <b>$42,355</b>.', 'Fifty thousand a year, you keep about forty-two three fifty-five.', dict(text='$42,355', color=G, label='$3,530 a month')),
+   ('<i>$100,000</i> a year: you keep about <b>$79,180</b>.', 'A hundred thousand a year, you keep about seventy-nine one eighty.', dict(text='$79,180', color=G, label='$6,598 a month')),
+   ('Double the salary = <b>1.87×</b> the take-home.', 'Double the salary is one point eight seven times the take-home.', dict(text='1.87×', color=R, label='higher bracket on the extra')),
+   (f'Still worth it. Just not 2×. {END}', f'Still worth it. Just not two times. {END} So,', dict(text='NOT 2×', color=Y, label='federal + FICA'))],
+  TAX),
+ ('bsm69_px_overtime', 'black-green', 'before_after', [
+   ('<b>$20 an hour</b>. You work 50 hours instead of 40.', 'Twenty dollars an hour. You work fifty hours instead of forty.', dict(text='40 → 50 HRS', color=G, label='one week')),
+   ('First 40 hours: <i>$800</i>.', 'The first forty hours pay eight hundred.', dict(text='$800', color=BL, label='40 × $20')),
+   ('Overtime is time and a half: 10 × $30 = <i>$300</i>.', 'Overtime is time and a half. Ten times thirty is three hundred.', dict(text='+$300', color=G, label='10 hrs × $30')),
+   ('<b>$1,100</b>. 25% more hours, <b>37.5%</b> more pay.', 'Eleven hundred. Twenty-five percent more hours, thirty-seven and a half percent more pay.', dict(text='+37.5%', color=Y, label='before tax')),
+   (f'If your job qualifies. {END}', f'If your job qualifies. {END} So,', dict(text='OT?', color=G, label='non-exempt hourly jobs'))],
+  'FLSA: covered non-exempt employees get 1.5× pay over 40 hours a week (US DOL). Some states add daily overtime. Before tax. Not financial advice.'),
 ]
-if __name__=='__main__':
-    for i,(n,hook,items,foot) in enumerate(S):
-        mk(n, 11+i, 'black-gold', hook, items, foot, i+2)
+if __name__ == '__main__':
+    for i, (n, pal, hook, items, foot) in enumerate(S):
+        mk(n, 11 + i, pal, hook, items, foot, i)
