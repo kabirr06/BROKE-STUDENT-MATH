@@ -1,0 +1,18 @@
+{
+ "name": "bsm73_career_hedge_fund",
+ "voice": "auto",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.12,
+ "gap": 0.28,
+ "lines": [
+  "Hedge fund analyst, year one. What is the pay?",
+  "Base, one hundred to one fifty K. Bonus, fifty to a hundred percent of base.",
+  "All in, one fifty to two fifty K. Average two hundred K. Sixteen thousand six seventy a month.",
+  "After federal tax and FICA, about one forty-nine thousand. Twelve thousand four ten a month.",
+  "At sixty hours a week, about sixty-four dollars an hour. And bonuses swing hard.",
+  "Worth it? Subscribe, and comment whose pay I should break down next."
+ ]
+}

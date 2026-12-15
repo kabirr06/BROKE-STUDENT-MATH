@@ -1,0 +1,18 @@
+{
+ "name": "bsm71_career_big4_consulting",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.12,
+ "gap": 0.28,
+ "lines": [
+  "First-year Big Four consultant. What is the real pay?",
+  "Base, seventy-eight to a hundred K. Bonus, up to about twelve and a half K.",
+  "Average, about ninety-five K a year. Seven thousand nine forty a month.",
+  "After federal tax and FICA, about seventy-five thousand eight hundred. Sixty-three twenty a month.",
+  "At a fifty-hour week, that is about thirty-seven dollars an hour.",
+  "Worth it? Subscribe, and comment whose pay I should break down next."
+ ]
+}

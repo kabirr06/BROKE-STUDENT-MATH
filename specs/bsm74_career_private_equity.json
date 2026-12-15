@@ -1,0 +1,119 @@
+{
+ "name": "bsm74_career_private_equity",
+ "theme": {
+  "acc": "#ff8c1a",
+  "bg1": "#0a1840",
+  "bg2": "#10245e",
+  "grid": "#1a3278"
+ },
+ "tag": "PAYCHECK DECODED #20",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#0a1840",
+  "hue": 25,
+  "cycles": 5,
+  "seed": 35
+ },
+ "states": [
+  {
+   "text": "PRIVATE EQUITY",
+   "color": "#ff8c1a",
+   "label": "usually after 2 years of banking",
+   "at": 0.0
+  },
+  {
+   "text": "$175\u2013400K",
+   "color": "#5aa9ff",
+   "label": "smaller funds \u2192 megafunds",
+   "at": 3.5
+  },
+  {
+   "text": "$288K/YR",
+   "color": "#ff8c1a",
+   "label": "$23,960 a month",
+   "at": 7.0
+  },
+  {
+   "text": "$17,280/MO",
+   "color": "#3ddc97",
+   "label": "before state & city tax",
+   "at": 10.5
+  },
+  {
+   "text": "$85/HR",
+   "color": "#ff6b6b",
+   "label": "assumes 65 h/week",
+   "at": 14.0
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 17.5
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>Private equity associate</b>, year one. The pay?",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Base: <i>$150K\u2013$200K</i>. With bonus: <i>$175K\u2013$400K</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "Average: about <b>$288K</b> a year. $23,960 a month.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "After federal tax + FICA: about <b>$207,300</b>. $17,280 a month.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "At 65 hours a week: about <b>$85 an hour</b>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 17.5,
+   "b": 20.8,
+   "html": "Worth it? <b>Subscribe</b> and comment whose pay I break down next.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Comp: Wall Street Playbook PE Compensation 2026 (associate base $150K-$200K; year-1 total $175K-$250K lower mid-market to $350K-$400K megafund). 65-hour week is an assumption. Excludes carry. Take-home = federal income tax (2026 single, $16,100 standard deduction, IRS) + FICA (SSA). State/city tax not included. Not financial or tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 21.0,
+ "hook": "career",
+ "palette": "blue-orange"
+}

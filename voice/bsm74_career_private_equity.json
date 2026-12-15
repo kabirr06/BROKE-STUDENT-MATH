@@ -1,0 +1,18 @@
+{
+ "name": "bsm74_career_private_equity",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.12,
+ "gap": 0.28,
+ "lines": [
+  "Private equity associate, year one. The pay?",
+  "Base, one fifty to two hundred K. With bonus, one seventy-five to four hundred K.",
+  "Average, about two eighty-eight K a year. Twenty-three thousand nine sixty a month.",
+  "After federal tax and FICA, about two hundred seven thousand. Seventeen thousand two eighty a month.",
+  "At sixty-five hours a week, about eighty-five dollars an hour.",
+  "Worth it? Subscribe, and comment whose pay I should break down next."
+ ]
+}

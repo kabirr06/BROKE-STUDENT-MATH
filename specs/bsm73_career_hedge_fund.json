@@ -1,0 +1,117 @@
+{
+ "name": "bsm73_career_hedge_fund",
+ "theme": {
+  "acc": "#ffd60a",
+  "bg1": "#0b1f3a",
+  "bg2": "#12305a",
+  "grid": "#1c3d6e"
+ },
+ "tag": "PAYCHECK DECODED #19",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "bg": "#0b1f3a",
+  "seed": 34
+ },
+ "states": [
+  {
+   "text": "HEDGE FUND",
+   "color": "#ffd60a",
+   "label": "entry-level analyst",
+   "at": 0.0
+  },
+  {
+   "text": "$100\u2013150K",
+   "color": "#5aa9ff",
+   "label": "+ 50\u2013100% bonus",
+   "at": 3.5
+  },
+  {
+   "text": "$200K/YR",
+   "color": "#ffd60a",
+   "label": "$16,670 a month",
+   "at": 7.0
+  },
+  {
+   "text": "$12,410/MO",
+   "color": "#3ddc97",
+   "label": "before state & city tax",
+   "at": 10.5
+  },
+  {
+   "text": "$64/HR",
+   "color": "#ff6b6b",
+   "label": "assumes 60 h/week",
+   "at": 14.0
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 17.5
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>Hedge fund analyst</b>, year one. What's the pay?",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Base: <i>$100K\u2013$150K</i>. Bonus: <i>50%\u2013100%</i> of base.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "All-in: $150K\u2013$250K. Average <b>$200K</b> = $16,670 a month.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "After federal tax + FICA: about <b>$148,900</b>. $12,410 a month.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "At 60 hours a week: about <b>$64 an hour</b>. Bonuses swing hard.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 17.5,
+   "b": 20.8,
+   "html": "Worth it? <b>Subscribe</b> and comment whose pay I break down next.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Comp: Wall Street Careers 2026 hedge fund salary guide (analyst base $100K-$150K, bonus 50-100%, total $150K-$250K). 60-hour week is an assumption. Take-home = federal income tax (2026 single, $16,100 standard deduction, IRS) + FICA (SSA). State/city tax not included. Not financial or tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 21.0,
+ "hook": "career",
+ "palette": "navy-yellow"
+}

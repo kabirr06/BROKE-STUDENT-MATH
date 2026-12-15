@@ -1,0 +1,106 @@
+{
+ "name": "bsm77_athlete_neymar_visionpro",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #23",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 38
+ },
+ "states": [
+  {
+   "text": "NEYMAR",
+   "color": "#f5c542",
+   "label": "reported salaries",
+   "at": 0.0
+  },
+  {
+   "text": "\u221298%",
+   "color": "#ff6b6b",
+   "label": "fixed salary, before image rights",
+   "at": 3.5
+  },
+  {
+   "text": "$206/HR",
+   "color": "#5aa9ff",
+   "label": "\u00f7 8,760 hours a year",
+   "at": 7.0
+  },
+  {
+   "text": "18 HRS vs 18 MIN",
+   "color": "#f5c542",
+   "label": "Santos vs Al Hilal",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>Neymar</b> went from about <i>\u20ac98 million</i> a year to <i>\u20ac1.66 million</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Al Hilal to Santos. A <b>98% pay cut</b>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "At Santos: about <b>$206 an hour</b>. At Al Hilal: about $12,200.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "A <b>$3,699 Vision Pro</b>: <u>18 hours</u> now. It used to take 18 minutes.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Still rich. <b>Subscribe</b> and comment whose pay I break down next.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Reported salaries (estimates): Santos \u20ac1.66M/yr, Al Hilal \u20ac98.4M/yr (Foot Mercato). Excludes image rights and sponsors. \u20ac1 = $1.0866 (ECB, Dec 2026). Vision Pro $3,699 US (Apple, June 2026). Not affiliated with any player, club, league or brand. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "famous",
+ "palette": "black-gold"
+}

@@ -1,0 +1,119 @@
+{
+ "name": "bsm71_career_big4_consulting",
+ "theme": {
+  "acc": "#ff8c1a",
+  "bg1": "#0a1840",
+  "bg2": "#10245e",
+  "grid": "#1a3278"
+ },
+ "tag": "PAYCHECK DECODED #17",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "wavebars",
+  "bg": "#0a1840",
+  "hue": 25,
+  "cycles": 5,
+  "seed": 32
+ },
+ "states": [
+  {
+   "text": "BIG 4",
+   "color": "#ff8c1a",
+   "label": "Deloitte, PwC, EY, KPMG",
+   "at": 0.0
+  },
+  {
+   "text": "$78\u2013100K",
+   "color": "#5aa9ff",
+   "label": "+ up to $12.5K bonus",
+   "at": 3.5
+  },
+  {
+   "text": "$95K/YR",
+   "color": "#ff8c1a",
+   "label": "$7,940 a month",
+   "at": 7.0
+  },
+  {
+   "text": "$6,320/MO",
+   "color": "#3ddc97",
+   "label": "before state tax",
+   "at": 10.5
+  },
+  {
+   "text": "$37/HR",
+   "color": "#ff6b6b",
+   "label": "assumes 50 h/week",
+   "at": 14.0
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 17.5
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "First-year <b>Big 4 consultant</b>. What's the real pay?",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Base: <i>$78K\u2013$100K</i>. Bonus: up to about <i>$12.5K</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "Average: about <b>$95K</b> a year. $7,940 a month.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "After federal tax + FICA: about <b>$75,800</b>. $6,320 a month.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "At a 50-hour week, that's about <b>$37 an hour</b>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 17.5,
+   "b": 20.8,
+   "html": "Worth it? <b>Subscribe</b> and comment whose pay I break down next.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Undergrad core-consulting offers: Management Consulted 2026 salary report (Deloitte $84K-$95K, EY/PwC up to $90K, KPMG $78K-$94K, Deloitte CS $100K; bonuses up to $12.5K). 50-hour week is an assumption. Take-home = federal income tax (2026 single, $16,100 standard deduction, IRS) + FICA (SSA). State/city tax not included. Not financial or tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 21.0,
+ "hook": "career",
+ "palette": "blue-orange"
+}

@@ -1,0 +1,18 @@
+{
+ "name": "bsm70_career_investment_banking",
+ "voice": "auto",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.12,
+ "gap": 0.28,
+ "lines": [
+  "First-year investment banker. What do you actually make?",
+  "Base salary, one ten to one twenty-five K. Bonus, about fifty-five to a hundred K.",
+  "All in, one sixty-five to two twenty-five K. Average, one ninety-five K. Sixteen thousand two fifty a month.",
+  "After federal tax and FICA, about one forty-five thousand. Twelve thousand one hundred a month.",
+  "But analysts average seventy-eight hours a week. That is forty-eight dollars an hour.",
+  "Worth it? Subscribe, and comment whose pay I should break down next."
+ ]
+}

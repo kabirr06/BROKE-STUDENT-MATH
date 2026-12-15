@@ -1,0 +1,117 @@
+{
+ "name": "bsm72_career_biglaw_litigation",
+ "theme": {
+  "acc": "#2ecc71",
+  "bg1": "#0b0f0c",
+  "bg2": "#132018",
+  "grid": "#1c2e22"
+ },
+ "tag": "PAYCHECK DECODED #18",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "coins",
+  "bg": "#0b0f0c",
+  "seed": 33
+ },
+ "states": [
+  {
+   "text": "BIGLAW",
+   "color": "#3ddc97",
+   "label": "first-year associate",
+   "at": 0.0
+  },
+  {
+   "text": "$225\u2013235K",
+   "color": "#5aa9ff",
+   "label": "+ $20K\u2013$26K bonus",
+   "at": 3.5
+  },
+  {
+   "text": "$253K/YR",
+   "color": "#3ddc97",
+   "label": "$21,080 a month",
+   "at": 7.0
+  },
+  {
+   "text": "$15,430/MO",
+   "color": "#ffd60a",
+   "label": "before state & city tax",
+   "at": 10.5
+  },
+  {
+   "text": "$126/HR",
+   "color": "#ff6b6b",
+   "label": "billed hours only, real hours are more",
+   "at": 14.0
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 17.5
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "First-year <b>corporate litigator</b> at a big law firm. The pay?",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Base: <i>$225K\u2013$235K</i>. Bonus: about <i>$20K\u2013$26K</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "Average: <b>$253K</b> a year. $21,080 a month.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "After federal tax + FICA: about <b>$185,150</b>. $15,430 a month.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Target: about <u>2,000 billable hours</u>. That's <b>$126 per billed hour</b>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 17.5,
+   "b": 20.8,
+   "html": "Worth it? <b>Subscribe</b> and comment whose pay I break down next.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Base: Milbank scale $235K from July 2026 (LawFuel), $225K at firms not yet matched (Cravath site). Bonus: Cravath memos, first-year year-end + special ~$20K-$26K. Billable target ~2,000 h (Bloomberg Law). Take-home = federal income tax (2026 single, $16,100 standard deduction, IRS) + FICA (SSA). State/city tax not included. Not financial or tax advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 21.0,
+ "hook": "career",
+ "palette": "black-green"
+}
