@@ -1,0 +1,106 @@
+{
+ "name": "bsm68_pd_clark_salary_share",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #14",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 10
+ },
+ "states": [
+  {
+   "text": "CLARK",
+   "color": "#f5c542",
+   "label": "$19.6M total in 2026",
+   "at": 0
+  },
+  {
+   "text": "$528,846",
+   "color": "#5aa9ff",
+   "label": "2026 WNBA salary",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "2.7%",
+   "color": "#f5c542",
+   "label": "salary \u00f7 total",
+   "at": 9.4
+  },
+  {
+   "text": "97% OFF-COURT",
+   "color": "#ff6b6b",
+   "label": "sponsors > salary",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<b>Caitlin Clark</b> made $19.6M in 2026. Her WNBA salary?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "<i>$528,846</i>, up from $78,066 thanks to the new CBA.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "That's <b>2.7%</b> of what she made.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "The other <b>97%</b>? Endorsements and deals. Comment who I should do next.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Clark 2026 salary $528,846 (Spotrac, new WNBA CBA); 2025 salary $78,066 (ESPN); ~$19.6M total 2026 (Sports Illustrated). Not affiliated with any player, club or league. Before tax and fees. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "famous",
+ "palette": "black-gold"
+}

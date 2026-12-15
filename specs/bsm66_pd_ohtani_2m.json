@@ -1,0 +1,106 @@
+{
+ "name": "bsm66_pd_ohtani_2m",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #12",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 8
+ },
+ "states": [
+  {
+   "text": "OHTANI",
+   "color": "#f5c542",
+   "label": "10 years, $700M",
+   "at": 0
+  },
+  {
+   "text": "$68M LATER",
+   "color": "#5aa9ff",
+   "label": "97% deferred",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$2M/YR",
+   "color": "#f5c542",
+   "label": "2024\u20132033 salary",
+   "at": 9.4
+  },
+  {
+   "text": "48 YEARS",
+   "color": "#ff6b6b",
+   "label": "$2M \u00f7 $41,600",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<b>Shohei Ohtani</b> signed for $700 million\u2026 and gets <i>$2M a year</i>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "He deferred <i>$68M a year</i>, paid 2034 to 2043, no interest.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "So today he takes home <b>$2M</b> a year from the Dodgers.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "Still = <b>48 years</b> of a $20/hr job. Every year. Comment who I should do next.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Ohtani 10 yr / $700M; $68M of $70M per year deferred, paid 2034-2043 without interest (MLB.com, NBC Sports). Not affiliated with any player, club or league. Before tax and fees. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "famous",
+ "palette": "black-gold"
+}

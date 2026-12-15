@@ -1,0 +1,17 @@
+{
+ "name": "bsm67_pd_lebron_per_game",
+ "voice": "auto",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.1,
+ "gap": 0.35,
+ "lines": [
+  "LeBron James made how much per game last season?",
+  "Fifty-two point six million, divided by eighty-two games.",
+  "Quick, like and subscribe. The answer is next.",
+  "Six hundred forty-one thousand eight hundred a game. That is thirteen thousand four hundred a minute.",
+  "One game is fifteen years of a twenty dollar an hour job. Comment who I should do next. So,"
+ ]
+}

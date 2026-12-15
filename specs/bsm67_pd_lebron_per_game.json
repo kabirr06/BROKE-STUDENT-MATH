@@ -1,0 +1,106 @@
+{
+ "name": "bsm67_pd_lebron_per_game",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #13",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 9
+ },
+ "states": [
+  {
+   "text": "LEBRON",
+   "color": "#f5c542",
+   "label": "2025\u201326: $52.6M",
+   "at": 0
+  },
+  {
+   "text": "$52.6M \u00f7 82",
+   "color": "#5aa9ff",
+   "label": "regular season",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$641,800",
+   "color": "#f5c542",
+   "label": "per 48-minute game",
+   "at": 9.4
+  },
+  {
+   "text": "15 YEARS",
+   "color": "#ff6b6b",
+   "label": "$641,800 \u00f7 $41,600",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<b>LeBron James</b> made how much <i>per game</i> last season?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "$52.6 million \u00f7 82 games.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "<b>$641,800</b> a game. That's <u>$13,400</u> a minute.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "One game = <b>15 years</b> of a $20/hr job. Comment who I should do next.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "LeBron 2025-26 salary $52,627,153 (player option, AP/Spotrac). Salary \u00f7 82 games. Not affiliated with any player, club or league. Before tax and fees. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "famous",
+ "palette": "black-gold"
+}

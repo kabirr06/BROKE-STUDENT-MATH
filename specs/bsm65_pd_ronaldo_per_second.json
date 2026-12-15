@@ -1,0 +1,106 @@
+{
+ "name": "bsm65_pd_ronaldo_per_second",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #11",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 7
+ },
+ "states": [
+  {
+   "text": "RONALDO",
+   "color": "#f5c542",
+   "label": "$300M in a year (Forbes)",
+   "at": 0
+  },
+  {
+   "text": "$300M \u00f7 31.5M s",
+   "color": "#5aa9ff",
+   "label": "every second, even asleep",
+   "at": 3.2
+  },
+  {
+   "text": "SUBSCRIBE",
+   "color": "#ffd60a",
+   "label": "answer next",
+   "at": 6.4
+  },
+  {
+   "text": "$9.50/SEC",
+   "color": "#f5c542",
+   "label": "\u2248 $190 per 20 seconds",
+   "at": 9.4
+  },
+  {
+   "text": "10 MONTHS",
+   "color": "#ff6b6b",
+   "label": "1,712 work hours",
+   "at": 12.6
+  }
+ ],
+ "beats": [
+  {
+   "a": 0,
+   "b": 3.0,
+   "html": "<b>Cristiano Ronaldo</b> earns how much <i>per second</i>?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.2,
+   "b": 6.2,
+   "html": "$300 million \u00f7 31.5 million seconds in a year.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 6.4,
+   "b": 9.200000000000001,
+   "html": "Quick: <b>like and subscribe</b>. The answer is next.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 9.4,
+   "b": 12.4,
+   "html": "About <b>$9.50 a second</b>. This Short = <u>$190</u>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 12.6,
+   "b": 15.600000000000001,
+   "html": "One hour of his = <b>10 months</b> of a $20/hr job. Comment who I should do next.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Forbes 2026 Highest-Paid Athletes: Ronaldo ~$300M total ($235M on-field, $65M off-field), May 2025-May 2026. Not affiliated with any player, club or league. Before tax and fees. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 16,
+ "hook": "famous",
+ "palette": "black-gold"
+}
