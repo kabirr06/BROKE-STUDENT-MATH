@@ -1,0 +1,109 @@
+[
+ {
+  "text": "You played your top artist a thousand times. What did they actually get?",
+  "start": 0.0,
+  "end": 5.545,
+  "segs": [
+   [
+    0.0,
+    2.95,
+    "first"
+   ],
+   [
+    3.57,
+    5.545,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Spotify has no flat rate. Most estimates? Under half a cent per stream.",
+  "start": 6.045,
+  "end": 13.69,
+  "segs": [
+   [
+    6.045,
+    8.57,
+    "first"
+   ],
+   [
+    9.19,
+    10.94,
+    "reveal"
+   ],
+   [
+    11.39,
+    13.69,
+    "stop"
+   ]
+  ]
+ },
+ {
+  "text": "So your thousand plays paid them... three to five dollars.",
+  "start": 14.19,
+  "end": 19.385,
+  "segs": [
+   [
+    14.19,
+    16.715,
+    "first"
+   ],
+   [
+    17.335,
+    19.385,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Bad Bunny? Over nineteen and a half billion streams this year.",
+  "start": 19.885,
+  "end": 25.255,
+  "segs": [
+   [
+    19.885,
+    21.31,
+    "first"
+   ],
+   [
+    21.93,
+    25.255,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "That's roughly fifty-eight to ninety-eight million... split between his label, the writers, and him.",
+  "start": 25.755,
+  "end": 32.525,
+  "segs": [
+   [
+    25.755,
+    28.855,
+    "first"
+   ],
+   [
+    29.475,
+    32.525,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Comment your top artist and play count. I'll do the math.",
+  "start": 33.025,
+  "end": 37.97,
+  "segs": [
+   [
+    33.025,
+    35.75,
+    "first"
+   ],
+   [
+    36.37,
+    37.97,
+    "reveal"
+   ]
+  ]
+ }
+]

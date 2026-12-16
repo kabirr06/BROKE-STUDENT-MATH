@@ -1,0 +1,109 @@
+[
+ {
+  "text": "Starbucks' CEO earns a barista's whole year of pay... before ten-ten on Monday.",
+  "start": 0.0,
+  "end": 6.67,
+  "segs": [
+   [
+    0.0,
+    3.65,
+    "first"
+   ],
+   [
+    4.27,
+    6.67,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Brian Niccol's 2025 pay: almost thirty-one million. Straight from Starbucks' own filing.",
+  "start": 7.17,
+  "end": 14.74,
+  "segs": [
+   [
+    7.17,
+    11.62,
+    "first"
+   ],
+   [
+    12.24,
+    14.74,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Their median worker, a part-time barista, made... seventeen thousand, two hundred seventy-nine.",
+  "start": 15.24,
+  "end": 22.31,
+  "segs": [
+   [
+    15.24,
+    18.59,
+    "first"
+   ],
+   [
+    19.21,
+    22.31,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "At forty hours a week, that's fourteen thousand, nine hundred dollars... an hour.",
+  "start": 22.81,
+  "end": 29.18,
+  "segs": [
+   [
+    22.81,
+    27.185,
+    "first"
+   ],
+   [
+    27.805,
+    29.18,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "So a barista's whole year takes him seventy minutes. In at nine. Done by ten-ten.",
+  "start": 29.68,
+  "end": 37.47,
+  "segs": [
+   [
+    29.68,
+    32.855,
+    "first"
+   ],
+   [
+    33.475,
+    35.0,
+    "reveal"
+   ],
+   [
+    35.62,
+    37.47,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "That's almost eighteen hundred times more. Comment which company I check next.",
+  "start": 37.97,
+  "end": 44.065,
+  "segs": [
+   [
+    37.97,
+    40.895,
+    "first"
+   ],
+   [
+    41.515,
+    44.065,
+    "reveal"
+   ]
+  ]
+ }
+]

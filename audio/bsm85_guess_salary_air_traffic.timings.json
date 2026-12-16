@@ -1,0 +1,109 @@
+[
+ {
+  "text": "Pause the video, and guess. What does an air traffic controller make?",
+  "start": 0.0,
+  "end": 6.84,
+  "segs": [
+   [
+    0.0,
+    1.675,
+    "first"
+   ],
+   [
+    2.295,
+    3.62,
+    "reveal"
+   ],
+   [
+    4.24,
+    6.84,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Here's a hint. The typical entry-level education is an associate's degree.",
+  "start": 7.34,
+  "end": 13.81,
+  "segs": [
+   [
+    7.34,
+    8.89,
+    "first"
+   ],
+   [
+    9.51,
+    13.81,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "The median pay? One hundred forty-eight thousand, eighty dollars a year.",
+  "start": 14.31,
+  "end": 20.23,
+  "segs": [
+   [
+    14.31,
+    16.035,
+    "first"
+   ],
+   [
+    16.655,
+    20.23,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "That's seventy-one dollars an hour. Nearly three times the typical US worker.",
+  "start": 20.73,
+  "end": 27.175,
+  "segs": [
+   [
+    20.73,
+    23.33,
+    "first"
+   ],
+   [
+    23.95,
+    27.175,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "And the top ten percent? Over two hundred fifteen thousand.",
+  "start": 27.675,
+  "end": 32.97,
+  "segs": [
+   [
+    27.675,
+    29.725,
+    "first"
+   ],
+   [
+    30.345,
+    32.97,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "How close was your guess? Comment it, and subscribe for round two.",
+  "start": 33.47,
+  "end": 38.89,
+  "segs": [
+   [
+    33.47,
+    35.52,
+    "first"
+   ],
+   [
+    36.14,
+    38.89,
+    "reveal"
+   ]
+  ]
+ }
+]

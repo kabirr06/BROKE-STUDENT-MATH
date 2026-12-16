@@ -374,5 +374,25 @@
  {
   "name": "bsm84_mrbeast_vs_ronaldo",
   "voice": "af_bella"
+ },
+ {
+  "name": "bsm82_spotify_wrapped_pay",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm83_starbucks_ceo_vs_barista",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm84_mrbeast_vs_ronaldo",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm85_guess_salary_air_traffic",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm86_jan1_minimum_wage_raise",
+  "voice": "am_adam"
  }
 ]
