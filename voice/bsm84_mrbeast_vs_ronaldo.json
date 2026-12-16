@@ -1,13 +1,13 @@
 {
  "name": "bsm84_mrbeast_vs_ronaldo",
- "voice": "af_bella",
+ "voice": "am_adam",
  "tone": [
   "energetic",
   "punchy"
  ],
  "speed": 1.08,
- "gap": 0.34,
- "pause": 0.36,
+ "gap": 0.5,
+ "pause": 0.62,
  "lines": [
   "A YouTuber now earns... | exactly as much as Cristiano Ronaldo.",
   "Mister Beast: three hundred million dollars. | Number one on Forbes' creator list.",
@@ -15,5 +15,6 @@
   "That's nine dollars and fifty-one cents... | every second. For both of them.",
   "A full hour at the federal minimum wage? | They make that in under one second.",
   "So who earns more next year... | the YouTuber, or the footballer? Comment your pick."
- ]
+ ],
+ "stop": 0.45
 }

@@ -44,17 +44,24 @@ if voice == "auto":
 pipe = KPipeline(lang_code=voice[0])  # 'a' American, 'b' British
 clips, timings, t = [], [], 0.0
 for line in spec["lines"]:
-    # "|" inside a line = a deliberate pause (spec "pause", default .32 s) for dramatic reveals
-    parts = []
-    for k, seg in enumerate(s.strip() for s in line.split("|")):
-        if not seg: continue
-        a = np.concatenate([np.asarray(x) for _, _, x in pipe(seg, voice=voice, speed=spec.get("speed", 1.0))])
-        if parts: parts.append(np.zeros(int(spec.get("pause", .32) * SR), dtype=a.dtype))
-        parts.append(a)
+    # every sentence is its own clip; "|" marks a reveal. Pauses: reveal > full stop > comma (natural)
+    import re
+    parts, segs, pos = [], [], 0
+    chunks = []
+    for j, piece in enumerate(line.split("|")):
+        for k, sent in enumerate(x for x in re.split(r"(?<=[.?!])\s+", piece.strip()) if x):
+            chunks.append(("reveal" if j and not k else "stop", sent))
+    for n, (kind, sent) in enumerate(chunks):
+        a = np.concatenate([np.asarray(x) for _, _, x in pipe(sent, voice=voice, speed=spec.get("speed", 1.0))])
+        if parts:
+            z = int(spec.get("pause" if kind == "reveal" else "stop", .6 if kind == "reveal" else .42) * SR)
+            parts.append(np.zeros(z, dtype=a.dtype)); pos += z
+        segs.append([round(pos / SR, 3), round((pos + len(a)) / SR, 3), kind if n else "first"])
+        parts.append(a); pos += len(a)
     audio = np.concatenate(parts)
     line = " ".join(s.strip() for s in line.split("|"))
     dur = len(audio) / SR
-    timings.append({"text": line, "start": round(t, 3), "end": round(t + dur, 3)})
+    timings.append({"text": line, "start": round(t, 3), "end": round(t + dur, 3), "segs": [[round(t + a, 3), round(t + b, 3), k] for a, b, k in segs]})
     GAP = spec.get("gap", .15); clips += [audio, np.zeros(int(GAP * SR), dtype=audio.dtype)]
     t += dur + spec.get("gap", .15)
 

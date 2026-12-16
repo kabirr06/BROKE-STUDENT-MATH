@@ -1,13 +1,13 @@
 {
  "name": "bsm86_jan1_minimum_wage_raise",
- "voice": "bm_fable",
+ "voice": "am_adam",
  "tone": [
   "warm",
   "story"
  ],
  "speed": 1.08,
- "gap": 0.34,
- "pause": 0.36,
+ "gap": 0.5,
+ "pause": 0.62,
  "lines": [
   "On January first, | sixteen states raise their minimum wage.",
   "That's about six point six million workers... | getting paid more.",
@@ -15,5 +15,6 @@
   "For a full-time worker, that's about two thousand, six hundred forty dollars more... | a year.",
   "California goes to seventeen forty. Connecticut, seventeen forty-eight. | The federal minimum? | Still seven twenty-five.",
   "Is your state on the list? | Comment it, and I'll do your math."
- ]
+ ],
+ "stop": 0.45
 }

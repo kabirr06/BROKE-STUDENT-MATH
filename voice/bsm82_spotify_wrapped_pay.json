@@ -1,13 +1,13 @@
 {
  "name": "bsm82_spotify_wrapped_pay",
- "voice": "bf_lily",
+ "voice": "am_adam",
  "tone": [
   "casual",
   "relatable"
  ],
  "speed": 1.08,
- "gap": 0.34,
- "pause": 0.36,
+ "gap": 0.5,
+ "pause": 0.62,
  "lines": [
   "You played your top artist a thousand times. | What did they actually get?",
   "Spotify has no flat rate. | Most estimates? Under half a cent per stream.",
@@ -15,5 +15,6 @@
   "Bad Bunny? | Over nineteen and a half billion streams this year.",
   "That's roughly fifty-eight to ninety-eight million... | split between his label, the writers, and him.",
   "Comment your top artist and play count. | I'll do the math."
- ]
+ ],
+ "stop": 0.45
 }

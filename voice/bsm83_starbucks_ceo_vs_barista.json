@@ -6,8 +6,8 @@
   "dramatic"
  ],
  "speed": 1.08,
- "gap": 0.34,
- "pause": 0.36,
+ "gap": 0.5,
+ "pause": 0.62,
  "lines": [
   "Starbucks' CEO earns a barista's whole year of pay... | before ten-ten on Monday.",
   "Brian Niccol's 2025 pay: almost thirty-one million. | Straight from Starbucks' own filing.",
@@ -15,5 +15,6 @@
   "At forty hours a week, that's fourteen thousand, nine hundred dollars... | an hour.",
   "So a barista's whole year takes him seventy minutes. | In at nine. | Done by ten-ten.",
   "That's almost eighteen hundred times more. | Comment which company I check next."
- ]
+ ],
+ "stop": 0.45
 }
