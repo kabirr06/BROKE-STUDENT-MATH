@@ -14,13 +14,13 @@ TONES = {'mint': ['casual', 'relatable'], 'coffee': ['deep', 'dramatic'], 'red':
 
 def mk(name, tag, th, music, bpm, hook, items, receipt, stamp, foot):
     T = [round(k * 3.8, 2) for k in range(len(items) + 1)]
-    beats = [dict(a=T[k], b=T[k + 1] - .2, html=h, size=54, hit=k in (0, len(items) - 2)) for k, (h, _, _) in enumerate(items)]
+    beats = [dict(a=T[k], b=T[k + 1] - .2, html=h, size=60, hit=k in (0, len(items) - 2)) for k, (h, _, _) in enumerate(items)]
     states = [dict(st, at=T[k]) for k, (_, _, st) in enumerate(items)]
     t = THEMES[th]
     loop = dict(kind='receipt', bg=t['bg1'], acc=t['acc'], title=receipt[0], items=receipt[1], stamp=stamp)
     sp = dict(name=name, theme=t, tag=tag, bpm=bpm, music=music, chords=[[57, 60, 64], [55, 59, 62]], loop=loop,
               states=states, beats=beats, foot=foot, scene='splitnum', layout='split', seamless=True,
-              duration=T[-1], hook=hook, palette=th)
+              duration=T[-1], hook=hook, palette=th, beatsTop=560, beatsH=320)
     json.dump(sp, open(f'specs/{name}.json', 'w'), indent=1)
     json.dump(dict(name=name, voice='auto', tone=TONES[th], speed=1.08, gap=.34, pause=.36,
                    lines=[s for _, s, _ in items]), open(f'voice/{name}.json', 'w'), indent=1)

@@ -107,42 +107,42 @@
    "a": 0.0,
    "b": 3.5999999999999996,
    "html": "On <b>January 1</b>, 16 states raise their minimum wage.",
-   "size": 54,
+   "size": 60,
    "hit": true
   },
   {
    "a": 3.8,
    "b": 7.3999999999999995,
    "html": "That's about <b>6.6 million</b> workers getting paid more.",
-   "size": 54,
+   "size": 60,
    "hit": false
   },
   {
    "a": 7.6,
    "b": 11.200000000000001,
    "html": "Biggest jump: <i>Michigan</i>, up $1.27 to <b>$15 an hour</b>.",
-   "size": 54,
+   "size": 60,
    "hit": false
   },
   {
    "a": 11.4,
    "b": 15.0,
    "html": "Full time, that's about <b>$2,640 more</b> a year.",
-   "size": 54,
+   "size": 60,
    "hit": false
   },
   {
    "a": 15.2,
    "b": 18.8,
    "html": "California: $17.40. Connecticut: $17.48. Federal: <u>still $7.25</u>.",
-   "size": 54,
+   "size": 60,
    "hit": true
   },
   {
    "a": 19.0,
    "b": 22.6,
    "html": "Is your state on the list? <b>Comment it.</b>",
-   "size": 54,
+   "size": 60,
    "hit": false
   }
  ],
@@ -152,5 +152,7 @@
  "seamless": true,
  "duration": 22.8,
  "hook": "16 states give you a raise on January 1",
- "palette": "gold"
+ "palette": "gold",
+ "beatsTop": 560,
+ "beatsH": 320
 }

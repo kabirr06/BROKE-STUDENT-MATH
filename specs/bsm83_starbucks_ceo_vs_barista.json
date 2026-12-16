@@ -108,42 +108,42 @@
    "a": 0.0,
    "b": 3.5999999999999996,
    "html": "Starbucks' CEO earns a barista's <b>whole year</b> of pay... before <u>10:10 a.m.</u> Monday.",
-   "size": 54,
+   "size": 60,
    "hit": true
   },
   {
    "a": 3.8,
    "b": 7.3999999999999995,
    "html": "CEO Brian Niccol, 2025: <b>$30,992,773</b>. From Starbucks' own filing.",
-   "size": 54,
+   "size": 60,
    "hit": false
   },
   {
    "a": 7.6,
    "b": 11.200000000000001,
    "html": "Their median worker, a part-time barista: <i>$17,279</i>.",
-   "size": 54,
+   "size": 60,
    "hit": false
   },
   {
    "a": 11.4,
    "b": 15.0,
    "html": "At 40 hours a week, he makes <b>$14,900 an hour</b>.",
-   "size": 54,
+   "size": 60,
    "hit": false
   },
   {
    "a": 15.2,
    "b": 18.8,
    "html": "So a barista's year takes him <b>70 minutes</b>. In at 9, done by <u>10:10</u>.",
-   "size": 54,
+   "size": 60,
    "hit": true
   },
   {
    "a": 19.0,
    "b": 22.6,
    "html": "That's <b>1,794\u00d7</b> more. Comment which company I check next.",
-   "size": 54,
+   "size": 60,
    "hit": false
   }
  ],
@@ -153,5 +153,7 @@
  "seamless": true,
  "duration": 22.8,
  "hook": "Starbucks' CEO earns a barista's year before 10:10am Monday",
- "palette": "coffee"
+ "palette": "coffee",
+ "beatsTop": 560,
+ "beatsH": 320
 }

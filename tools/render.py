@@ -43,6 +43,12 @@ def synth(spec, path, voice=None):
             add(t0 + k * beat + beat / 2, noise(.04, .01), .07)  # hat
         add(t0, osc(mid(ch[0] - 24), bar * .9, 'tri', d=bar * .5), .18)  # bass
     music = out.copy(); out[:] = 0
+    if spec.get('music'):  # newer original styles (tools/music.py), matched to the old track's loudness
+        import importlib.util; mspec = importlib.util.spec_from_file_location('music', os.path.join(ROOT, 'tools/music.py'))
+        M = importlib.util.module_from_spec(mspec); mspec.loader.exec_module(M)
+        alt = M.STYLES[spec['music']](n / SR, spec['bpm'], rng)[:n]
+        alt = np.pad(alt, (0, n - len(alt)))
+        music = alt * (np.sqrt(np.mean(music ** 2)) / (np.sqrt(np.mean(alt ** 2)) + 1e-9))
     for B in spec['beats']:  # whoosh into each line, ding on payoff lines
         if B['a'] > 0:
             x = np.arange(int(.3 * SR)) / SR

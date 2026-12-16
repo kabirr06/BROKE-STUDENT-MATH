@@ -101,42 +101,42 @@
    "a": 0.0,
    "b": 3.5999999999999996,
    "html": "You played your top artist <b>1,000 times</b>. What did they get paid?",
-   "size": 54,
+   "size": 60,
    "hit": true
   },
   {
    "a": 3.8,
    "b": 7.3999999999999995,
    "html": "Spotify has no flat rate. Estimates: <i>$0.003\u2013$0.005</i> per stream.",
-   "size": 54,
+   "size": 60,
    "hit": false
   },
   {
    "a": 7.6,
    "b": 11.200000000000001,
    "html": "So your 1,000 plays paid about <b>$3 to $5</b>. Total.",
-   "size": 54,
+   "size": 60,
    "hit": false
   },
   {
    "a": 11.4,
    "b": 15.0,
    "html": "<b>Bad Bunny</b>: 19.5 billion streams in 2026. No. 1 in the world.",
-   "size": 54,
+   "size": 60,
    "hit": false
   },
   {
    "a": 15.2,
    "b": 18.8,
    "html": "That's roughly <b>$58M\u2013$98M</b>, split between label, writers and him.",
-   "size": 54,
+   "size": 60,
    "hit": true
   },
   {
    "a": 19.0,
    "b": 22.6,
    "html": "Comment your top artist + play count. <b>I'll do the math.</b>",
-   "size": 54,
+   "size": 60,
    "hit": false
   }
  ],
@@ -146,5 +146,7 @@
  "seamless": true,
  "duration": 22.8,
  "hook": "What your Spotify Wrapped actually paid your top artist",
- "palette": "mint"
+ "palette": "mint",
+ "beatsTop": 560,
+ "beatsH": 320
 }
