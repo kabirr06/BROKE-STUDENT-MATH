@@ -69,7 +69,7 @@
    "text": "6.6M",
    "color": "#3ddc97",
    "label": "workers affected (EPI)",
-   "at": 3.8
+   "at": 3.87
   },
   {
    "num": 15,
@@ -77,8 +77,8 @@
    "suffix": "/hr",
    "color": "#ffd60a",
    "label": "Michigan, +$1.27",
-   "dur": 1.0,
-   "at": 7.6
+   "dur": 1.266,
+   "at": 7.69
   },
   {
    "num": 2640,
@@ -86,61 +86,69 @@
    "prefix": "+",
    "color": "#3ddc97",
    "label": "$1.27 \u00d7 2,080 hours",
-   "dur": 1.0,
-   "at": 11.4
+   "dur": 1.418,
+   "at": 12.5
   },
   {
    "text": "$7.25",
    "color": "#ff6b6b",
    "label": "federal minimum, unchanged",
-   "at": 15.2
+   "at": 17.89
   },
   {
    "text": "YOUR STATE?",
    "color": "#ffd60a",
    "label": "comment it",
-   "at": 19.0
+   "at": 25.36
+  },
+  {
+   "text": "16 STATES",
+   "color": "#ffd60a",
+   "label": "Jan 1, 2027",
+   "at": 28.183,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.5999999999999996,
+   "b": 3.87,
    "html": "On <b>January 1</b>, 16 states raise their minimum wage.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 3.8,
-   "b": 7.3999999999999995,
+   "a": 3.87,
+   "b": 7.69,
    "html": "That's about <b>6.6 million</b> workers getting paid more.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 7.6,
-   "b": 11.200000000000001,
+   "a": 7.69,
+   "b": 12.5,
    "html": "Biggest jump: <i>Michigan</i>, up $1.27 to <b>$15 an hour</b>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 11.4,
-   "b": 15.0,
+   "a": 12.5,
+   "b": 17.89,
    "html": "Full time, that's about <b>$2,640 more</b> a year.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 15.2,
-   "b": 18.8,
+   "a": 17.89,
+   "b": 25.36,
    "html": "California: $17.40. Connecticut: $17.48. Federal: <u>still $7.25</u>.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 19.0,
-   "b": 22.6,
+   "a": 25.36,
+   "b": 28.9333,
    "html": "Is your state on the list? <b>Comment it.</b>",
    "size": 60,
    "hit": false
@@ -150,9 +158,11 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 22.8,
+ "duration": 28.9333,
  "hook": "16 states give you a raise on January 1",
  "palette": "gold",
  "beatsTop": 560,
- "beatsH": 320
+ "beatsH": 320,
+ "duration_unvoiced": 22.8,
+ "voiced": true
 }

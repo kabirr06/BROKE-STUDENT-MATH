@@ -64,15 +64,15 @@
    "text": "2-YEAR DEGREE",
    "color": "#ffd60a",
    "label": "typical entry-level education",
-   "at": 3.8
+   "at": 4.57
   },
   {
    "num": 148080,
    "fmt": "money",
    "color": "#5aa9ff",
    "label": "median, May 2025",
-   "dur": 1.2,
-   "at": 7.6
+   "dur": 1.364,
+   "at": 9.29
   },
   {
    "num": 71.19,
@@ -80,61 +80,69 @@
    "suffix": "/hr",
    "color": "#3ddc97",
    "label": "all workers: $50,980/yr",
-   "dur": 1.0,
-   "at": 11.4
+   "dur": 1.332,
+   "at": 13.61
   },
   {
    "text": "$215K+",
    "color": "#ffd60a",
    "label": "top 10%",
-   "at": 15.2
+   "at": 18.67
   },
   {
    "text": "YOUR GUESS?",
    "color": "#5aa9ff",
    "label": "comment it",
-   "at": 19.0
+   "at": 22.83
+  },
+  {
+   "text": "$ ? ? ?",
+   "color": "#5aa9ff",
+   "label": "pause & guess",
+   "at": 26.217,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.5999999999999996,
+   "b": 4.57,
    "html": "<b>Pause and guess.</b> What does an air traffic controller make?",
    "size": 60,
    "hit": true
   },
   {
-   "a": 3.8,
-   "b": 7.3999999999999995,
+   "a": 4.57,
+   "b": 9.29,
    "html": "Hint: the usual entry-level education is an <i>associate's degree</i>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 7.6,
-   "b": 11.200000000000001,
+   "a": 9.29,
+   "b": 13.61,
    "html": "Median pay: <b>$148,080</b> a year.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 11.4,
-   "b": 15.0,
+   "a": 13.61,
+   "b": 18.67,
    "html": "That's <b>$71.19 an hour</b>. Nearly 3\u00d7 the typical US worker.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 15.2,
-   "b": 18.8,
+   "a": 18.67,
+   "b": 22.83,
    "html": "The top 10% make <u>over $215,610</u>.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 19.0,
-   "b": 22.6,
+   "a": 22.83,
+   "b": 26.9667,
    "html": "How close was your guess? <b>Comment it.</b>",
    "size": 60,
    "hit": false
@@ -144,9 +152,11 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 22.8,
+ "duration": 26.9667,
  "hook": "Guess the salary: air traffic controller",
  "palette": "sky",
  "beatsTop": 560,
- "beatsH": 320
+ "beatsH": 320,
+ "duration_unvoiced": 22.8,
+ "voiced": true
 }
