@@ -362,5 +362,17 @@
  {
   "name": "bsm86_jan1_minimum_wage_raise",
   "voice": "bm_fable"
+ },
+ {
+  "name": "bsm82_spotify_wrapped_pay",
+  "voice": "bf_lily"
+ },
+ {
+  "name": "bsm83_starbucks_ceo_vs_barista",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm84_mrbeast_vs_ronaldo",
+  "voice": "af_bella"
  }
 ]
