@@ -70,16 +70,16 @@
    "fmt": "money",
    "color": "#ff8c1a",
    "label": "total pay, fiscal 2025",
-   "dur": 1.762,
-   "at": 4.8
+   "dur": 1.948,
+   "at": 5.4
   },
   {
    "num": 17279,
    "fmt": "money",
    "color": "#5aa9ff",
    "label": "median employee, fiscal 2025",
-   "dur": 1.376,
-   "at": 10.38
+   "dur": 1.524,
+   "at": 11.57
   },
   {
    "num": 14900,
@@ -87,26 +87,26 @@
    "suffix": "/hr",
    "color": "#ff8c1a",
    "label": "\u00f7 2,080 hours",
-   "dur": 1.187,
-   "at": 15.61
+   "dur": 1.35,
+   "at": 17.36
   },
   {
    "text": "70 MIN",
    "color": "#ff6b6b",
    "label": "$17,279 \u00f7 $14,900/hr",
-   "at": 20.12
+   "at": 22.49
   },
   {
    "text": "1,794\u00d7",
    "color": "#ff8c1a",
    "label": "CEO pay \u00f7 median worker",
-   "at": 25.16
+   "at": 28.405
   },
   {
    "text": "10:10 AM",
    "color": "#ff8c1a",
    "label": "Monday",
-   "at": 28.95,
+   "at": 32.483,
    "dur": 0.6,
    "back": true
   }
@@ -114,42 +114,42 @@
  "beats": [
   {
    "a": 0.0,
-   "b": 4.8,
+   "b": 5.4,
    "html": "Starbucks' CEO earns a barista's <b>whole year</b> of pay... before <u>10:10 a.m.</u> Monday.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 4.8,
-   "b": 10.38,
+   "a": 5.4,
+   "b": 11.57,
    "html": "CEO Brian Niccol, 2025: <b>$30,992,773</b>. From Starbucks' own filing.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 10.38,
-   "b": 15.61,
+   "a": 11.57,
+   "b": 17.36,
    "html": "Their median worker, a part-time barista: <i>$17,279</i>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 15.61,
-   "b": 20.12,
+   "a": 17.36,
+   "b": 22.49,
    "html": "At 40 hours a week, he makes <b>$14,900 an hour</b>.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 20.12,
-   "b": 25.16,
+   "a": 22.49,
+   "b": 28.405,
    "html": "So a barista's year takes him <b>70 minutes</b>. In at 9, done by <u>10:10</u>.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 25.16,
-   "b": 29.7,
+   "a": 28.405,
+   "b": 33.2333,
    "html": "That's <b>1,794\u00d7</b> more. Comment which company I check next.",
    "size": 60,
    "hit": false
@@ -159,7 +159,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 29.7,
+ "duration": 33.2333,
  "hook": "Starbucks' CEO earns a barista's year before 10:10am Monday",
  "palette": "coffee",
  "beatsTop": 560,

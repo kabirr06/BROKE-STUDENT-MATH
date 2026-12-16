@@ -64,13 +64,13 @@
    "text": "$300M",
    "color": "#ff6b6b",
    "label": "MrBeast, Forbes 2026",
-   "at": 3.52
+   "at": 4.65
   },
   {
    "text": "$300M",
    "color": "#f5c542",
    "label": "Ronaldo, Forbes 2026",
-   "at": 8.25
+   "at": 9.82
   },
   {
    "num": 9.51,
@@ -78,26 +78,26 @@
    "suffix": "/sec",
    "color": "#ffd60a",
    "label": "$300M \u00f7 31.5M seconds",
-   "dur": 1.087,
-   "at": 12.5
+   "dur": 1.417,
+   "at": 15.105
   },
   {
    "text": "0.76 SEC",
    "color": "#ff6b6b",
    "label": "$7.25 \u00f7 $9.51/sec",
-   "at": 16.63
+   "at": 20.49
   },
   {
    "text": "WHO WINS?",
    "color": "#ffd60a",
    "label": "comment your pick",
-   "at": 20.95
+   "at": 25.45
   },
   {
    "text": "= RONALDO",
    "color": "#ff6b6b",
    "label": "not a typo",
-   "at": 24.517,
+   "at": 30.017,
    "dur": 0.6,
    "back": true
   }
@@ -105,42 +105,42 @@
  "beats": [
   {
    "a": 0.0,
-   "b": 3.52,
+   "b": 4.65,
    "html": "A YouTuber now earns <b>exactly</b> as much as <i>Cristiano Ronaldo</i>.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 3.52,
-   "b": 8.25,
+   "a": 4.65,
+   "b": 9.82,
    "html": "<b>MrBeast</b>: $300 million. No. 1 on Forbes' 2026 creator list.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 8.25,
-   "b": 12.5,
+   "a": 9.82,
+   "b": 15.105,
    "html": "<i>Ronaldo</i>: $300 million. The world's highest-paid athlete.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 12.5,
-   "b": 16.63,
+   "a": 15.105,
+   "b": 20.49,
    "html": "That's <b>$9.51 every second</b>. For both of them.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 16.63,
-   "b": 20.95,
+   "a": 20.49,
+   "b": 25.45,
    "html": "An hour of US minimum wage ($7.25)? They earn it in <u>under 1 second</u>.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 20.95,
-   "b": 25.2667,
+   "a": 25.45,
+   "b": 30.7667,
    "html": "Who earns more next year? <b>Comment your pick.</b>",
    "size": 60,
    "hit": false
@@ -150,7 +150,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 25.2667,
+ "duration": 30.7667,
  "hook": "MrBeast now earns exactly as much as Cristiano Ronaldo",
  "palette": "red",
  "beatsTop": 560,

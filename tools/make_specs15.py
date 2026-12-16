@@ -22,7 +22,8 @@ def mk(name, tag, th, music, bpm, hook, items, receipt, stamp, foot):
               states=states, beats=beats, foot=foot, scene='splitnum', layout='split', seamless=True,
               duration=T[-1], hook=hook, palette=th, beatsTop=560, beatsH=320)
     json.dump(sp, open(f'specs/{name}.json', 'w'), indent=1)
-    json.dump(dict(name=name, voice='auto', tone=TONES[th], speed=1.08, gap=.34, pause=.36,
+    import os
+    if not os.path.exists(f'voice/{name}.json'): json.dump(dict(name=name, voice='am_adam', tone=TONES[th], speed=1.08, gap=.34, pause=.36,
                    lines=[s for _, s, _ in items]), open(f'voice/{name}.json', 'w'), indent=1)
     print(name)
 

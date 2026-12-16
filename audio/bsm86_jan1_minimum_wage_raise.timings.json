@@ -2,118 +2,31 @@
  {
   "text": "On January first, sixteen states raise their minimum wage.",
   "start": 0.0,
-  "end": 5.545,
-  "segs": [
-   [
-    0.0,
-    1.925,
-    "first"
-   ],
-   [
-    2.545,
-    5.545,
-    "reveal"
-   ]
-  ]
+  "end": 3.94
  },
  {
   "text": "That's about six point six million workers... getting paid more.",
-  "start": 6.045,
-  "end": 11.54,
-  "segs": [
-   [
-    6.045,
-    9.045,
-    "first"
-   ],
-   [
-    9.665,
-    11.54,
-    "reveal"
-   ]
-  ]
+  "start": 4.44,
+  "end": 8.28
  },
  {
   "text": "The biggest jump? Michigan. Up a dollar twenty-seven, to fifteen dollars an hour.",
-  "start": 12.04,
-  "end": 19.885,
-  "segs": [
-   [
-    12.04,
-    13.74,
-    "first"
-   ],
-   [
-    14.36,
-    15.81,
-    "reveal"
-   ],
-   [
-    16.26,
-    19.885,
-    "stop"
-   ]
-  ]
+  "start": 8.78,
+  "end": 14.235
  },
  {
   "text": "For a full-time worker, that's about two thousand, six hundred forty dollars more... a year.",
-  "start": 20.385,
-  "end": 27.305,
-  "segs": [
-   [
-    20.385,
-    25.41,
-    "first"
-   ],
-   [
-    26.03,
-    27.305,
-    "reveal"
-   ]
-  ]
+  "start": 14.735,
+  "end": 19.955
  },
  {
   "text": "California goes to seventeen forty. Connecticut, seventeen forty-eight. The federal minimum? Still seven twenty-five.",
-  "start": 27.805,
-  "end": 38.77,
-  "segs": [
-   [
-    27.805,
-    30.68,
-    "first"
-   ],
-   [
-    31.13,
-    33.605,
-    "stop"
-   ],
-   [
-    34.225,
-    36.025,
-    "reveal"
-   ],
-   [
-    36.645,
-    38.77,
-    "reveal"
-   ]
-  ]
+  "start": 20.455,
+  "end": 28.085
  },
  {
   "text": "Is your state on the list? Comment it, and I'll do your math.",
-  "start": 39.27,
-  "end": 43.94,
-  "segs": [
-   [
-    39.27,
-    41.22,
-    "first"
-   ],
-   [
-    41.84,
-    43.94,
-    "reveal"
-   ]
-  ]
+  "start": 28.585,
+  "end": 31.585
  }
 ]

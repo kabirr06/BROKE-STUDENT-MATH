@@ -2,118 +2,31 @@
  {
   "text": "A YouTuber now earns... exactly as much as Cristiano Ronaldo.",
   "start": 0.0,
-  "end": 5.82,
-  "segs": [
-   [
-    0.0,
-    2.125,
-    "first"
-   ],
-   [
-    2.745,
-    5.82,
-    "reveal"
-   ]
-  ]
+  "end": 4.15
  },
  {
   "text": "Mister Beast: three hundred million dollars. Number one on Forbes' creator list.",
-  "start": 6.32,
-  "end": 12.665,
-  "segs": [
-   [
-    6.32,
-    9.395,
-    "first"
-   ],
-   [
-    10.015,
-    12.665,
-    "reveal"
-   ]
-  ]
+  "start": 4.65,
+  "end": 9.32
  },
  {
   "text": "Ronaldo? Also three hundred million. The world's highest-paid athlete.",
-  "start": 13.165,
-  "end": 20.41,
-  "segs": [
-   [
-    13.165,
-    14.69,
-    "first"
-   ],
-   [
-    15.31,
-    17.61,
-    "reveal"
-   ],
-   [
-    18.06,
-    20.41,
-    "stop"
-   ]
-  ]
+  "start": 9.82,
+  "end": 14.605
  },
  {
   "text": "That's nine dollars and fifty-one cents... every second. For both of them.",
-  "start": 20.91,
-  "end": 28.155,
-  "segs": [
-   [
-    20.91,
-    23.81,
-    "first"
-   ],
-   [
-    24.43,
-    26.03,
-    "reveal"
-   ],
-   [
-    26.48,
-    28.155,
-    "stop"
-   ]
-  ]
+  "start": 15.105,
+  "end": 19.99
  },
  {
   "text": "A full hour at the federal minimum wage? They make that in under one second.",
-  "start": 28.655,
-  "end": 34.8,
-  "segs": [
-   [
-    28.655,
-    31.58,
-    "first"
-   ],
-   [
-    32.2,
-    34.8,
-    "reveal"
-   ]
-  ]
+  "start": 20.49,
+  "end": 24.95
  },
  {
   "text": "So who earns more next year... the YouTuber, or the footballer? Comment your pick.",
-  "start": 35.3,
-  "end": 42.595,
-  "segs": [
-   [
-    35.3,
-    37.575,
-    "first"
-   ],
-   [
-    38.195,
-    40.57,
-    "reveal"
-   ],
-   [
-    41.02,
-    42.595,
-    "stop"
-   ]
-  ]
+  "start": 25.45,
+  "end": 30.345
  }
 ]

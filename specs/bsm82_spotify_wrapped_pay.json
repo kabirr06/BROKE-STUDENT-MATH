@@ -69,37 +69,37 @@
    "text": "$0.003\u2013$0.005",
    "color": "#5aa9ff",
    "label": "per stream (estimate)",
-   "at": 4.73
+   "at": 4.48
   },
   {
    "text": "$3\u2013$5",
    "color": "#ffd60a",
    "label": "for 1,000 plays",
-   "at": 9.9
+   "at": 10.185
   },
   {
    "text": "19.5B",
    "color": "#3ddc97",
    "label": "streams in 2026",
-   "at": 14.06
+   "at": 14.275
   },
   {
    "text": "$58M\u2013$98M",
    "color": "#ffd60a",
    "label": "paid to rights holders",
-   "at": 18.51
+   "at": 18.545
   },
   {
    "text": "YOUR #1?",
    "color": "#3ddc97",
    "label": "comment it",
-   "at": 24.08
+   "at": 24.075
   },
   {
    "text": "1,000 PLAYS",
    "color": "#3ddc97",
    "label": "your Wrapped, decoded",
-   "at": 27.517,
+   "at": 27.15,
    "dur": 0.6,
    "back": true
   }
@@ -107,42 +107,42 @@
  "beats": [
   {
    "a": 0.0,
-   "b": 4.73,
+   "b": 4.48,
    "html": "You played your top artist <b>1,000 times</b>. What did they get paid?",
    "size": 60,
    "hit": true
   },
   {
-   "a": 4.73,
-   "b": 9.9,
+   "a": 4.48,
+   "b": 10.185,
    "html": "Spotify has no flat rate. Estimates: <i>$0.003\u2013$0.005</i> per stream.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 9.9,
-   "b": 14.06,
+   "a": 10.185,
+   "b": 14.275,
    "html": "So your 1,000 plays paid about <b>$3 to $5</b>. Total.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 14.06,
-   "b": 18.51,
+   "a": 14.275,
+   "b": 18.545,
    "html": "<b>Bad Bunny</b>: 19.5 billion streams in 2026. No. 1 in the world.",
    "size": 60,
    "hit": false
   },
   {
-   "a": 18.51,
-   "b": 24.08,
+   "a": 18.545,
+   "b": 24.075,
    "html": "That's roughly <b>$58M\u2013$98M</b>, split between label, writers and him.",
    "size": 60,
    "hit": true
   },
   {
-   "a": 24.08,
-   "b": 28.2667,
+   "a": 24.075,
+   "b": 27.9,
    "html": "Comment your top artist + play count. <b>I'll do the math.</b>",
    "size": 60,
    "hit": false
@@ -152,7 +152,7 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 28.2667,
+ "duration": 27.9,
  "hook": "What your Spotify Wrapped actually paid your top artist",
  "palette": "mint",
  "beatsTop": 560,
