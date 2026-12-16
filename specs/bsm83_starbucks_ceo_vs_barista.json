@@ -1,0 +1,157 @@
+{
+ "name": "bsm83_starbucks_ceo_vs_barista",
+ "theme": {
+  "acc": "#f2b46b",
+  "bg1": "#160f0a",
+  "bg2": "#2a1c12",
+  "grid": "#3a281a"
+ },
+ "tag": "CEO vs WORKER",
+ "bpm": 92,
+ "music": "cafe",
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "receipt",
+  "bg": "#160f0a",
+  "acc": "#f2b46b",
+  "title": "PAY STUB, FY2025",
+  "items": [
+   [
+    1,
+    "CEO TOTAL PAY",
+    "$30,992,773"
+   ],
+   [
+    2,
+    "MEDIAN BARISTA",
+    "$17,279"
+   ],
+   [
+    3,
+    "CEO PER HOUR",
+    "$14,900"
+   ],
+   [
+    4,
+    "BARISTA YEAR =",
+    "70 MIN"
+   ],
+   [
+    5,
+    "RATIO",
+    "1,794 : 1"
+   ]
+  ],
+  "stamp": {
+   "k": 4,
+   "text": "70 MIN"
+  }
+ },
+ "states": [
+  {
+   "text": "10:10 AM",
+   "color": "#ff8c1a",
+   "label": "Monday",
+   "at": 0.0
+  },
+  {
+   "num": 30992773,
+   "fmt": "money",
+   "color": "#ff8c1a",
+   "label": "total pay, fiscal 2025",
+   "dur": 1.2,
+   "at": 3.8
+  },
+  {
+   "num": 17279,
+   "fmt": "money",
+   "color": "#5aa9ff",
+   "label": "median employee, fiscal 2025",
+   "dur": 1.0,
+   "at": 7.6
+  },
+  {
+   "num": 14900,
+   "fmt": "money",
+   "suffix": "/hr",
+   "color": "#ff8c1a",
+   "label": "\u00f7 2,080 hours",
+   "dur": 1.0,
+   "at": 11.4
+  },
+  {
+   "text": "70 MIN",
+   "color": "#ff6b6b",
+   "label": "$17,279 \u00f7 $14,900/hr",
+   "at": 15.2
+  },
+  {
+   "text": "1,794\u00d7",
+   "color": "#ff8c1a",
+   "label": "CEO pay \u00f7 median worker",
+   "at": 19.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.5999999999999996,
+   "html": "Starbucks' CEO earns a barista's <b>whole year</b> of pay... before <u>10:10 a.m.</u> Monday.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.8,
+   "b": 7.3999999999999995,
+   "html": "CEO Brian Niccol, 2025: <b>$30,992,773</b>. From Starbucks' own filing.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.6,
+   "b": 11.200000000000001,
+   "html": "Their median worker, a part-time barista: <i>$17,279</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 11.4,
+   "b": 15.0,
+   "html": "At 40 hours a week, he makes <b>$14,900 an hour</b>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 15.2,
+   "b": 18.8,
+   "html": "So a barista's year takes him <b>70 minutes</b>. In at 9, done by <u>10:10</u>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 19.0,
+   "b": 22.6,
+   "html": "That's <b>1,794\u00d7</b> more. Comment which company I check next.",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Starbucks FY2026 proxy statement (SEC DEF 14A): CEO total compensation $30,992,773 (incl. stock awards); median employee, a US part-time barista, $17,279. Hourly assumes 2,080 h/yr. Not affiliated with Starbucks.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 22.8,
+ "hook": "Starbucks' CEO earns a barista's year before 10:10am Monday",
+ "palette": "coffee"
+}

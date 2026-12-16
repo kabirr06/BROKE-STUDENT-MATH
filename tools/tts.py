@@ -44,8 +44,15 @@ if voice == "auto":
 pipe = KPipeline(lang_code=voice[0])  # 'a' American, 'b' British
 clips, timings, t = [], [], 0.0
 for line in spec["lines"]:
-    audio = np.concatenate([np.asarray(a) for _, _, a in
-                            pipe(line, voice=voice, speed=spec.get("speed", 1.0))])
+    # "|" inside a line = a deliberate pause (spec "pause", default .32 s) for dramatic reveals
+    parts = []
+    for k, seg in enumerate(s.strip() for s in line.split("|")):
+        if not seg: continue
+        a = np.concatenate([np.asarray(x) for _, _, x in pipe(seg, voice=voice, speed=spec.get("speed", 1.0))])
+        if parts: parts.append(np.zeros(int(spec.get("pause", .32) * SR), dtype=a.dtype))
+        parts.append(a)
+    audio = np.concatenate(parts)
+    line = " ".join(s.strip() for s in line.split("|"))
     dur = len(audio) / SR
     timings.append({"text": line, "start": round(t, 3), "end": round(t + dur, 3)})
     GAP = spec.get("gap", .15); clips += [audio, np.zeros(int(GAP * SR), dtype=audio.dtype)]

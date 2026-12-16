@@ -1,0 +1,148 @@
+{
+ "name": "bsm84_mrbeast_vs_ronaldo",
+ "theme": {
+  "acc": "#ff5a5f",
+  "bg1": "#14080a",
+  "bg2": "#2a1016",
+  "grid": "#3a1820"
+ },
+ "tag": "PAYCHECK DECODED",
+ "bpm": 140,
+ "music": "trap",
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "receipt",
+  "bg": "#14080a",
+  "acc": "#ff5a5f",
+  "title": "FORBES 2026",
+  "items": [
+   [
+    1,
+    "MRBEAST",
+    "$300,000,000"
+   ],
+   [
+    2,
+    "RONALDO",
+    "$300,000,000"
+   ],
+   [
+    3,
+    "PER SECOND",
+    "$9.51 EACH"
+   ],
+   [
+    4,
+    "1 HR MIN WAGE",
+    "0.76 SEC"
+   ]
+  ],
+  "stamp": {
+   "k": 2,
+   "text": "TIE"
+  }
+ },
+ "states": [
+  {
+   "text": "= RONALDO",
+   "color": "#ff6b6b",
+   "label": "not a typo",
+   "at": 0.0
+  },
+  {
+   "text": "$300M",
+   "color": "#ff6b6b",
+   "label": "MrBeast, Forbes 2026",
+   "at": 3.8
+  },
+  {
+   "text": "$300M",
+   "color": "#f5c542",
+   "label": "Ronaldo, Forbes 2026",
+   "at": 7.6
+  },
+  {
+   "num": 9.51,
+   "fmt": "cents",
+   "suffix": "/sec",
+   "color": "#ffd60a",
+   "label": "$300M \u00f7 31.5M seconds",
+   "dur": 1.0,
+   "at": 11.4
+  },
+  {
+   "text": "0.76 SEC",
+   "color": "#ff6b6b",
+   "label": "$7.25 \u00f7 $9.51/sec",
+   "at": 15.2
+  },
+  {
+   "text": "WHO WINS?",
+   "color": "#ffd60a",
+   "label": "comment your pick",
+   "at": 19.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.5999999999999996,
+   "html": "A YouTuber now earns <b>exactly</b> as much as <i>Cristiano Ronaldo</i>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.8,
+   "b": 7.3999999999999995,
+   "html": "<b>MrBeast</b>: $300 million. No. 1 on Forbes' 2026 creator list.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.6,
+   "b": 11.200000000000001,
+   "html": "<i>Ronaldo</i>: $300 million. The world's highest-paid athlete.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 11.4,
+   "b": 15.0,
+   "html": "That's <b>$9.51 every second</b>. For both of them.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 15.2,
+   "b": 18.8,
+   "html": "An hour of US minimum wage ($7.25)? They earn it in <u>under 1 second</u>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 19.0,
+   "b": 22.6,
+   "html": "Who earns more next year? <b>Comment your pick.</b>",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Forbes Top Creators 2026 (MrBeast $300M, Mar 2025\u2013Mar 2026) and Forbes Highest-Paid Athletes 2026 (Ronaldo $300M, May 2025\u2013May 2026). Pre-tax estimates. Federal minimum wage $7.25. Not affiliated with either.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 22.8,
+ "hook": "MrBeast now earns exactly as much as Cristiano Ronaldo",
+ "palette": "red"
+}

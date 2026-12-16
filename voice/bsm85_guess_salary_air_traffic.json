@@ -1,0 +1,19 @@
+{
+ "name": "bsm85_guess_salary_air_traffic",
+ "voice": "auto",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.08,
+ "gap": 0.34,
+ "pause": 0.36,
+ "lines": [
+  "Pause the video, | and guess. | What does an air traffic controller make?",
+  "Here's a hint. | The typical entry-level education is an associate's degree.",
+  "The median pay? | One hundred forty-eight thousand, eighty dollars a year.",
+  "That's seventy-one dollars an hour. | Nearly three times the typical US worker.",
+  "And the top ten percent? | Over two hundred fifteen thousand.",
+  "How close was your guess? | Comment it, and subscribe for round two."
+ ]
+}

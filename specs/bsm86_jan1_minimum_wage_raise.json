@@ -1,0 +1,156 @@
+{
+ "name": "bsm86_jan1_minimum_wage_raise",
+ "theme": {
+  "acc": "#ffd60a",
+  "bg1": "#0f0d05",
+  "bg2": "#221d0b",
+  "grid": "#332b10"
+ },
+ "tag": "JAN 1 PAY RAISE",
+ "bpm": 120,
+ "music": "marimba",
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "receipt",
+  "bg": "#0f0d05",
+  "acc": "#ffd60a",
+  "title": "NEW YEAR RAISE",
+  "items": [
+   [
+    2,
+    "MICHIGAN",
+    "$15.00/HR"
+   ],
+   [
+    3,
+    "PER YEAR",
+    "+$2,640"
+   ],
+   [
+    4,
+    "CALIFORNIA",
+    "$17.40/HR"
+   ],
+   [
+    4,
+    "CONNECTICUT",
+    "$17.48/HR"
+   ],
+   [
+    4,
+    "FEDERAL",
+    "$7.25/HR"
+   ]
+  ],
+  "stamp": {
+   "k": 4,
+   "text": "+$1.27"
+  }
+ },
+ "states": [
+  {
+   "text": "16 STATES",
+   "color": "#ffd60a",
+   "label": "Jan 1, 2027",
+   "at": 0.0
+  },
+  {
+   "text": "6.6M",
+   "color": "#3ddc97",
+   "label": "workers affected (EPI)",
+   "at": 3.8
+  },
+  {
+   "num": 15,
+   "fmt": "cents",
+   "suffix": "/hr",
+   "color": "#ffd60a",
+   "label": "Michigan, +$1.27",
+   "dur": 1.0,
+   "at": 7.6
+  },
+  {
+   "num": 2640,
+   "fmt": "money",
+   "prefix": "+",
+   "color": "#3ddc97",
+   "label": "$1.27 \u00d7 2,080 hours",
+   "dur": 1.0,
+   "at": 11.4
+  },
+  {
+   "text": "$7.25",
+   "color": "#ff6b6b",
+   "label": "federal minimum, unchanged",
+   "at": 15.2
+  },
+  {
+   "text": "YOUR STATE?",
+   "color": "#ffd60a",
+   "label": "comment it",
+   "at": 19.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.5999999999999996,
+   "html": "On <b>January 1</b>, 16 states raise their minimum wage.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.8,
+   "b": 7.3999999999999995,
+   "html": "That's about <b>6.6 million</b> workers getting paid more.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.6,
+   "b": 11.200000000000001,
+   "html": "Biggest jump: <i>Michigan</i>, up $1.27 to <b>$15 an hour</b>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 11.4,
+   "b": 15.0,
+   "html": "Full time, that's about <b>$2,640 more</b> a year.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 15.2,
+   "b": 18.8,
+   "html": "California: $17.40. Connecticut: $17.48. Federal: <u>still $7.25</u>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 19.0,
+   "b": 22.6,
+   "html": "Is your state on the list? <b>Comment it.</b>",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "Economic Policy Institute (16 states, 6.6M workers, Jan 1 2027); HR Morning (Michigan +$1.27 to $15); Newsweek (California $17.40, Connecticut $17.48). Full time = 2,080 h. Not legal or financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 22.8,
+ "hook": "16 states give you a raise on January 1",
+ "palette": "gold"
+}

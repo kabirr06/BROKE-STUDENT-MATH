@@ -1,0 +1,150 @@
+{
+ "name": "bsm85_guess_salary_air_traffic",
+ "theme": {
+  "acc": "#5ac8ff",
+  "bg1": "#07111f",
+  "bg2": "#0e2140",
+  "grid": "#16305a"
+ },
+ "tag": "GUESS THE SALARY #1",
+ "bpm": 112,
+ "music": "marimba",
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "receipt",
+  "bg": "#07111f",
+  "acc": "#5ac8ff",
+  "title": "JOB #1: ATC",
+  "items": [
+   [
+    1,
+    "EDUCATION",
+    "ASSOCIATE'S"
+   ],
+   [
+    2,
+    "MEDIAN PAY",
+    "$148,080"
+   ],
+   [
+    3,
+    "PER HOUR",
+    "$71.19"
+   ],
+   [
+    4,
+    "TOP 10%",
+    "$215,610+"
+   ]
+  ],
+  "stamp": {
+   "k": 2,
+   "text": "$148K"
+  }
+ },
+ "states": [
+  {
+   "text": "$ ? ? ?",
+   "color": "#5aa9ff",
+   "label": "pause & guess",
+   "at": 0.0
+  },
+  {
+   "text": "2-YEAR DEGREE",
+   "color": "#ffd60a",
+   "label": "typical entry-level education",
+   "at": 3.8
+  },
+  {
+   "num": 148080,
+   "fmt": "money",
+   "color": "#5aa9ff",
+   "label": "median, May 2025",
+   "dur": 1.2,
+   "at": 7.6
+  },
+  {
+   "num": 71.19,
+   "fmt": "cents",
+   "suffix": "/hr",
+   "color": "#3ddc97",
+   "label": "all workers: $50,980/yr",
+   "dur": 1.0,
+   "at": 11.4
+  },
+  {
+   "text": "$215K+",
+   "color": "#ffd60a",
+   "label": "top 10%",
+   "at": 15.2
+  },
+  {
+   "text": "YOUR GUESS?",
+   "color": "#5aa9ff",
+   "label": "comment it",
+   "at": 19.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.5999999999999996,
+   "html": "<b>Pause and guess.</b> What does an air traffic controller make?",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 3.8,
+   "b": 7.3999999999999995,
+   "html": "Hint: the usual entry-level education is an <i>associate's degree</i>.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 7.6,
+   "b": 11.200000000000001,
+   "html": "Median pay: <b>$148,080</b> a year.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 11.4,
+   "b": 15.0,
+   "html": "That's <b>$71.19 an hour</b>. Nearly 3\u00d7 the typical US worker.",
+   "size": 54,
+   "hit": false
+  },
+  {
+   "a": 15.2,
+   "b": 18.8,
+   "html": "The top 10% make <u>over $215,610</u>.",
+   "size": 54,
+   "hit": true
+  },
+  {
+   "a": 19.0,
+   "b": 22.6,
+   "html": "How close was your guess? <b>Comment it.</b>",
+   "size": 54,
+   "hit": false
+  }
+ ],
+ "foot": "US Bureau of Labor Statistics, Occupational Outlook Handbook: air traffic controllers, May 2025 median $148,080 ($71.19/hr), top 10% above $215,610; median for all workers $50,980 (BLS Career Outlook 2026). Requires FAA academy training.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 22.8,
+ "hook": "Guess the salary: air traffic controller",
+ "palette": "sky"
+}
