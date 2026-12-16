@@ -342,5 +342,25 @@
  {
   "name": "bsm81_pd_soto_per_game",
   "voice": "am_onyx"
+ },
+ {
+  "name": "bsm82_spotify_wrapped_pay",
+  "voice": "bf_lily"
+ },
+ {
+  "name": "bsm83_starbucks_ceo_vs_barista",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm84_mrbeast_vs_ronaldo",
+  "voice": "af_bella"
+ },
+ {
+  "name": "bsm85_guess_salary_air_traffic",
+  "voice": "af_nova"
+ },
+ {
+  "name": "bsm86_jan1_minimum_wage_raise",
+  "voice": "bm_fable"
  }
 ]
