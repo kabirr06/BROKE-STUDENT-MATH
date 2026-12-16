@@ -2,3 +2,5 @@ out/
 __pycache__/
 *.part.mp4
 .DS_Store
+*.raw.wav
+*.json.raw
