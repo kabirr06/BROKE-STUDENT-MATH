@@ -406,5 +406,13 @@
  {
   "name": "bsm89_pd_bueckers_unrivaled",
   "voice": "am_adam"
+ },
+ {
+  "name": "bsm90_pd_napier_paid_not_to_coach",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm91_pd_skubal_per_pitch",
+  "voice": "am_adam"
  }
 ]
