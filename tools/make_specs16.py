@@ -17,7 +17,7 @@ S = [
    dict(text='3%', color=GOLD, label='WNBA pay ÷ total')),
   ('The other <b>97%</b>? Endorsements, including her own Reebok shoe.',
    'The other ninety-seven percent? | Endorsements. | Including her own Reebok shoe.',
-   dict(text='97% OFF-COURT', color=R, label='brand deals > salary')),
+   dict(text='97% DEALS', color=R, label='brand deals > salary')),
   end('Clark or Reese?')],
   'Sportico highest-paid female athletes 2026 (via Bleacher Report): Reese ~$445,700 WNBA pay + ~$14M endorsements. Reebok signature shoe (Black Enterprise). ' + NA),
  ('bsm88_pd_serena_offcourt', [
@@ -44,7 +44,7 @@ S = [
    dict(text='$350K+', color=BL, label='Unrivaled, year 1')),
   ('One winter beat <b>four years</b> of her WNBA contract.',
    'One winter. | More than four years of her WNBA contract.',
-   dict(text='1 WINTER > 4 YRS', color=R, label='$350K+ vs $348,198')),
+   dict(text='> 4 YEARS', color=R, label='$350K+ vs $348,198')),
   ('Now the new WNBA deal pays her about <b>$500K</b>, up from $80K.',
    'Now the new WNBA deal pays her about five hundred thousand. | Up from eighty.',
    dict(text='$500K', color=GOLD, label='2026 WNBA salary')),
