@@ -394,5 +394,17 @@
  {
   "name": "bsm86_jan1_minimum_wage_raise",
   "voice": "am_adam"
+ },
+ {
+  "name": "bsm87_pd_reese_salary_share",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm88_pd_serena_offcourt",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm89_pd_bueckers_unrivaled",
+  "voice": "am_adam"
  }
 ]
