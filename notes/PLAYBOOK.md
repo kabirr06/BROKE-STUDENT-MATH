@@ -1,0 +1,25 @@
+# BSM growth playbook (owner: Claude, approved by Kabir Dec 20 2026: "complete power until I stop you")
+Goal by Jan 31 2027: 3+ Shorts >10K views, 300-500 subs, 100K+ monthly views. Next milestone 500 subs.
+## Hard rules (monetisation safety)
+- Real, cited figures only; label assumptions on screen/description. Independent fact-check before upload.
+- No bought views/subs, sub4sub, reuploaded clips, misleading titles, impersonation, real people's photos.
+- Not made for kids; AI/altered-content = No (voice is TTS, disclosed in description); description footer:
+  "Education and entertainment only. Narrated with a computer-generated voice. Animation is original and made for this channel."
+- Max 2 public Shorts/day; famous-paycheck format only (generic tips set Private Dec 20).
+## Format that works (data): Clark 894 views vs 3-20 for tips
+- tools/make_specs17.py pattern: mk(name, n, 'black-gold', hook, items, foot, i); 5 beats; hook = name + one shocking number;
+  voice am_adam, speed 1.08, gap .5, pause .62, stop .45, "|" = reveal pause. end() line teases series + asks for names.
+- Pipeline: push voice -> Action "Voiceovers" (don't push while it runs) -> tools/tighten.py NAME -> tools/retime.py specs/NAME.json
+  -> tools/render.py -> two-pass ffmpeg speed<=1.1x, ~3.1MB (see batch 16/17 commands) -> /home/claude/upNN/.
+- Check stills: big label must fit one line (<= ~10 chars).
+## Conversion
+- Pin a comment on every new Short within 1h of publish teasing the next name ("X's split is next 👀 Who after?").
+- Add every famous Short to playlist "Paycheck Decoded: what famous people really make".
+- Reply to name-request comments; make the most-requested names.
+## Studio automation (claude-in-chrome; scripts via javascript_tool, no new Function/eval — blocked)
+- Upload: navigate .../videos/upload?d=ud, find file-input ref, file_upload, then fill JS (title/desc execCommand insertText,
+  [name=VIDEO_MADE_FOR_KIDS_NOT_MFK], #toggle-button, radio 'No', tags chips via Enter), #next-button x3,
+  #second-container-expand-button, date trigger -> span.calendar-day, time input value + events, #done-button.
+- Visibility edit: /video/ID/edit -> ytcp-video-metadata-visibility edit button -> 'Save or publish' -> radio PRIVATE/ schedule.
+## Log
+- Dec 20: Clark breakout. Built Reese(21 12:00), Serena(22 12:00), Bueckers(23 12:00), Napier(21 19:00), Skubal(22 19:00). Messi Dec 24 12:00.
