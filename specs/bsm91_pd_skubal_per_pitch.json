@@ -38,59 +38,67 @@
    "text": "$50M/YR",
    "color": "#5aa9ff",
    "label": "record pitcher AAV",
-   "at": 3.5
+   "at": 5.61
   },
   {
    "text": "$1.67M",
    "color": "#f5c542",
    "label": "per start (30 starts)",
-   "at": 7.0
+   "at": 9.77
   },
   {
    "text": "$17,500",
    "color": "#ff6b6b",
    "label": "per pitch (estimate)",
-   "at": 10.5
+   "at": 15.915
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 24.59
+  },
+  {
+   "text": "SKUBAL",
+   "color": "#f5c542",
+   "label": "Mets, 9 years, $450M",
+   "at": 30.15,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 5.61,
    "html": "<b>Tarik Skubal</b> just got $450 million. What's <i>one pitch</i> worth?",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 5.61,
+   "b": 9.77,
    "html": "That's <b>$50 million</b> a year. A record for any pitcher.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 9.77,
+   "b": 15.915,
    "html": "At 30 starts a year: about <b>$1.67M</b> every start.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 15.915,
+   "b": 24.59,
    "html": "At ~95 pitches a start: <b>$17,500 per pitch</b>. That's 5 months of a $20/hr job.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 24.59,
+   "b": 30.9,
    "html": "Worth it? <b>Subscribe</b> for part 2 of the record contracts.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 30.9,
  "hook": "Tarik Skubal just got $450 million. What's one pitch worth?",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }
