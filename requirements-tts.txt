@@ -1,2 +1,3 @@
+torch<2.16
 kokoro>=0.9
 soundfile
