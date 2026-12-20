@@ -1,0 +1,19 @@
+{
+ "name": "bsm90_pd_napier_paid_not_to_coach",
+ "voice": "am_adam",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Florida fired its football coach in 2025. | It still pays him over seven thousand dollars... | a day.",
+  "His buyout? About twenty million dollars. | And if he gets a new job, Florida still pays.",
+  "About ten and a half million up front. | Then two point six five million, every July, through 2029.",
+  "That's sixty-four years of a twenty dollar an hour job. | Every single year.",
+  "Fair deal? | Subscribe for more pay breakdowns, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

@@ -1,0 +1,19 @@
+{
+ "name": "bsm91_pd_skubal_per_pitch",
+ "voice": "am_adam",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Tarik Skubal just signed for four hundred fifty million dollars. | So what is one pitch worth?",
+  "That's fifty million dollars a year. | A record for any pitcher.",
+  "At thirty starts a year, | that is about one point seven million... | every time he pitches.",
+  "At about ninety-five pitches a start, | one pitch is worth seventeen thousand five hundred dollars. | Five months of a twenty dollar an hour job.",
+  "Worth it? | Subscribe for part 2 of the record contracts, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

@@ -1,0 +1,106 @@
+{
+ "name": "bsm90_pd_napier_paid_not_to_coach",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #31",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 33
+ },
+ "states": [
+  {
+   "text": "$7,260/DAY",
+   "color": "#ff6b6b",
+   "label": "to NOT coach",
+   "at": 0.0
+  },
+  {
+   "text": "$20M",
+   "color": "#f5c542",
+   "label": "Napier buyout",
+   "at": 3.5
+  },
+  {
+   "text": "$2.65M/YR",
+   "color": "#5aa9ff",
+   "label": "until July 2029",
+   "at": 7.0
+  },
+  {
+   "text": "64 YEARS",
+   "color": "#ff6b6b",
+   "label": "$2.65M \u00f7 $41,600",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "Florida <b>fired</b> Billy Napier in 2025. It still pays him <i>$7,260 a day</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "His buyout: about <b>$20 million</b>. No offset if he gets a new job.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "About $10.6M up front, then <i>$2.65M every July</i>, through 2029.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "That's <b>64 years</b> of a $41,600 job. Every year.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Fair deal? <b>Subscribe</b> for more pay breakdowns.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Napier fired Oct 2025; ~$20M buyout, ~$10.6M due Nov 2025, $2.65M each July 15 through 2029, no offset (On3, Saturday Down South, WRUF). $2.65M \u00f7 365 = $7,260/day. $20/hr full time = $41,600/yr. Not affiliated with any player, coach, team, school, league or brand. Before tax and fees. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Florida fired Billy Napier in 2025. It still pays him $7,260 a day.",
+ "palette": "black-gold"
+}
