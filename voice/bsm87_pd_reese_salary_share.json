@@ -1,0 +1,19 @@
+{
+ "name": "bsm87_pd_reese_salary_share",
+ "voice": "am_adam",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Angel Reese made about fourteen million dollars this year. | Her WNBA pay?",
+  "From basketball? | About four hundred forty-six thousand.",
+  "That's about three percent. | Of everything she made.",
+  "The other ninety-seven percent? | Endorsements. | Including her own Reebok shoe.",
+  "Clark or Reese? | Subscribe, and comment whose pay I should break down next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

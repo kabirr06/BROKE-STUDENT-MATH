@@ -1,0 +1,106 @@
+{
+ "name": "bsm89_pd_bueckers_unrivaled",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #30",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 38
+ },
+ "states": [
+  {
+   "text": "BUECKERS",
+   "color": "#f5c542",
+   "label": "No. 1 pick, 2025",
+   "at": 0.0
+  },
+  {
+   "text": "$350K+",
+   "color": "#5aa9ff",
+   "label": "Unrivaled, year 1",
+   "at": 3.5
+  },
+  {
+   "text": "1 WINTER > 4 YRS",
+   "color": "#ff6b6b",
+   "label": "$350K+ vs $348,198",
+   "at": 7.0
+  },
+  {
+   "text": "$500K",
+   "color": "#f5c542",
+   "label": "2026 WNBA salary",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>Paige Bueckers</b> went No. 1. Her 4-year WNBA deal: <i>$348,198</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Then <b>Unrivaled</b>, a 3-on-3 league, paid her <i>$350K+</i>. One season.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "One winter beat <b>four years</b> of her WNBA contract.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "Now the new WNBA deal pays her about <b>$500K</b>, up from $80K.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Fair? <b>Subscribe</b> and comment whose pay I break down next.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Rookie deal $348,198 over 4 years (Spotrac via NBC). Unrivaled first-year pay $350K+ (Front Office Sports). 2026 salary ~$500K under new CBA, up from $80,408 (Spotrac via Pro Football Network). Not affiliated with any player, team, league or brand. Before tax and fees. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Paige Bueckers went No. 1. Her 4-year WNBA deal: $348,198.",
+ "palette": "black-gold"
+}

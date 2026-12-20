@@ -1,0 +1,19 @@
+{
+ "name": "bsm88_pd_serena_offcourt",
+ "voice": "am_adam",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Serena Williams is the highest-paid woman athlete of 2026. | And she barely played.",
+  "She made forty point two million dollars. | From tennis? | Just two hundred thousand.",
+  "That's half of one percent. | The rest came off the court.",
+  "Off the court alone, that is about four thousand, five hundred dollars an hour. | Day and night.",
+  "Smart move? | Subscribe, and comment whose pay I should break down next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

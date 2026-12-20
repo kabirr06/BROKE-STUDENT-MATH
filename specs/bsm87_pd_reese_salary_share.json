@@ -1,0 +1,106 @@
+{
+ "name": "bsm87_pd_reese_salary_share",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #28",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 36
+ },
+ "states": [
+  {
+   "text": "REESE",
+   "color": "#f5c542",
+   "label": "about $14M in 2026",
+   "at": 0.0
+  },
+  {
+   "text": "$446K",
+   "color": "#5aa9ff",
+   "label": "WNBA pay, 2026",
+   "at": 3.5
+  },
+  {
+   "text": "3%",
+   "color": "#f5c542",
+   "label": "WNBA pay \u00f7 total",
+   "at": 7.0
+  },
+  {
+   "text": "97% OFF-COURT",
+   "color": "#ff6b6b",
+   "label": "brand deals > salary",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>Angel Reese</b> made about $14M in 2026. Her WNBA pay?",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "On the court: about <i>$446K</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "That's about <b>3%</b> of what she made.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "The other <b>97%</b>? Endorsements, including her own Reebok shoe.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Clark or Reese? <b>Subscribe</b> and comment whose pay I break down next.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Sportico highest-paid female athletes 2026 (via Bleacher Report): Reese ~$445,700 WNBA pay + ~$14M endorsements. Reebok signature shoe (Black Enterprise). Not affiliated with any player, team, league or brand. Before tax and fees. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Angel Reese made about $14M in 2026. Her WNBA pay?",
+ "palette": "black-gold"
+}

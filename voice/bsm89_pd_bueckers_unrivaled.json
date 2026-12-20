@@ -1,0 +1,19 @@
+{
+ "name": "bsm89_pd_bueckers_unrivaled",
+ "voice": "am_adam",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Paige Bueckers went number one. | Her four-year WNBA rookie deal? | Three hundred forty-eight thousand. Total.",
+  "Then Unrivaled, a three-on-three league, paid her over three hundred fifty thousand. | For one season.",
+  "One winter. | More than four years of her WNBA contract.",
+  "Now the new WNBA deal pays her about five hundred thousand. | Up from eighty.",
+  "Fair? | Subscribe, and comment whose pay I should break down next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
