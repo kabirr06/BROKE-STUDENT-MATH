@@ -38,59 +38,67 @@
    "text": "$40.2M",
    "color": "#5aa9ff",
    "label": "total, Forbes estimate",
-   "at": 3.5
+   "at": 6.06
   },
   {
    "text": "0.5%",
    "color": "#f5c542",
    "label": "$200K \u00f7 $40.2M",
-   "at": 7.0
+   "at": 11.915
   },
   {
    "text": "$4,566/HR",
    "color": "#ff6b6b",
    "label": "$40M \u00f7 8,760 hours",
-   "at": 10.5
+   "at": 15.665
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 21.365
+  },
+  {
+   "text": "SERENA",
+   "color": "#f5c542",
+   "label": "No. 1, Forbes 2026",
+   "at": 25.217,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.06,
    "html": "<b>Serena Williams</b> is the highest-paid woman athlete of 2026.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.06,
+   "b": 11.915,
    "html": "She made <i>$40.2M</i>. From tennis? Just <b>$200K</b>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 11.915,
+   "b": 15.665,
    "html": "That's <b>0.5%</b>. The other 99.5% came off the court.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 15.665,
+   "b": 21.365,
    "html": "Off the court alone: about <b>$4,566 an hour</b>. Day and night.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 21.365,
+   "b": 25.9667,
    "html": "Smart move? <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 25.9667,
  "hook": "Serena Williams is the highest-paid woman athlete of 2026.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

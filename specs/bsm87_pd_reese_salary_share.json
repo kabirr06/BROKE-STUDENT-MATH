@@ -38,59 +38,67 @@
    "text": "$446K",
    "color": "#5aa9ff",
    "label": "WNBA pay, 2026",
-   "at": 3.5
+   "at": 5.19
   },
   {
    "text": "3%",
    "color": "#f5c542",
    "label": "WNBA pay \u00f7 total",
-   "at": 7.0
+   "at": 9.13
   },
   {
    "text": "97% OFF-COURT",
    "color": "#ff6b6b",
    "label": "brand deals > salary",
-   "at": 10.5
+   "at": 12.8
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 18.475
+  },
+  {
+   "text": "REESE",
+   "color": "#f5c542",
+   "label": "about $14M in 2026",
+   "at": 22.45,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 5.19,
    "html": "<b>Angel Reese</b> made about $14M in 2026. Her WNBA pay?",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 5.19,
+   "b": 9.13,
    "html": "On the court: about <i>$446K</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 9.13,
+   "b": 12.8,
    "html": "That's about <b>3%</b> of what she made.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 12.8,
+   "b": 18.475,
    "html": "The other <b>97%</b>? Endorsements, including her own Reebok shoe.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 18.475,
+   "b": 23.2,
    "html": "Clark or Reese? <b>Subscribe</b> and comment whose pay I break down next.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 23.2,
  "hook": "Angel Reese made about $14M in 2026. Her WNBA pay?",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

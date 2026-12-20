@@ -2,91 +2,26 @@
  {
   "text": "Serena Williams is the highest-paid woman athlete of 2026. And she barely played.",
   "start": 0.0,
-  "end": 7.195,
-  "segs": [
-   [
-    0.0,
-    4.625,
-    "first"
-   ],
-   [
-    5.245,
-    7.195,
-    "reveal"
-   ]
-  ]
+  "end": 5.56
  },
  {
   "text": "She made forty point two million dollars. From tennis? Just two hundred thousand.",
-  "start": 7.695,
-  "end": 15.41,
-  "segs": [
-   [
-    7.695,
-    10.495,
-    "first"
-   ],
-   [
-    11.115,
-    12.665,
-    "reveal"
-   ],
-   [
-    13.285,
-    15.41,
-    "reveal"
-   ]
-  ]
+  "start": 6.06,
+  "end": 11.415
  },
  {
   "text": "That's half of one percent. The rest came off the court.",
-  "start": 15.91,
-  "end": 20.73,
-  "segs": [
-   [
-    15.91,
-    18.11,
-    "first"
-   ],
-   [
-    18.73,
-    20.73,
-    "reveal"
-   ]
-  ]
+  "start": 11.915,
+  "end": 15.165
  },
  {
   "text": "Off the court alone, that is about four thousand, five hundred dollars an hour. Day and night.",
-  "start": 21.23,
-  "end": 28.175,
-  "segs": [
-   [
-    21.23,
-    26.03,
-    "first"
-   ],
-   [
-    26.65,
-    28.175,
-    "reveal"
-   ]
-  ]
+  "start": 15.665,
+  "end": 20.865
  },
  {
   "text": "Smart move? Subscribe, and comment whose pay I should break down next.",
-  "start": 28.675,
-  "end": 34.42,
-  "segs": [
-   [
-    28.675,
-    30.225,
-    "first"
-   ],
-   [
-    30.845,
-    34.42,
-    "reveal"
-   ]
-  ]
+  "start": 21.365,
+  "end": 25.545
  }
 ]
