@@ -38,59 +38,67 @@
    "text": "$17K/DAY",
    "color": "#f5c542",
    "label": "$24.75M \u00f7 4 years",
-   "at": 3.5
+   "at": 6.52
   },
   {
    "text": "$2.9M",
    "color": "#5aa9ff",
    "label": "per game (12 games)",
-   "at": 7.0
+   "at": 13.265
   },
   {
    "text": "NEW CAP",
    "color": "#ff6b6b",
    "label": "passed Congress, not yet signed",
-   "at": 10.5
+   "at": 21.51
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 29.085
+  },
+  {
+   "text": "$24.75M",
+   "color": "#ff6b6b",
+   "label": "to NOT coach",
+   "at": 33.95,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.52,
    "html": "Michigan <b>fired</b> Kyle Whittingham after 12 games. It still owes him about <i>$24.75 million</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.52,
+   "b": 13.265,
    "html": "Paid monthly over 4 years. That's up to about <b>$17,000 a day</b>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 13.265,
+   "b": 21.51,
    "html": "Add salary and signing bonus: up to <b>$35 million</b> for a 6-6 season. About <i>$2.9M a game</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 21.51,
+   "b": 29.085,
    "html": "Congress just voted to <b>cap</b> buyouts in <i>new</i> contracts at about one year's base pay. His doesn't change.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 29.085,
+   "b": 34.7,
    "html": "Fair deal? <b>Subscribe</b> for more pay breakdowns.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 34.7,
  "hook": "Michigan fired Kyle Whittingham after 12 games. It still owes him about $24.75 million.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

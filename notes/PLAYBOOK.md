@@ -45,3 +45,7 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 - Not used (no gain for us): yt-shorts, yt-thumb (our own renderer is better), yt-script/yt-human/yt-hook (our format is set), yt-reply/stats/plan (covered by the daily run).
 
 - Dec 20: long-form lf01 live: https://youtu.be/_iagX-qow0A (public, in playlist, end screen set, A/B title test on). Pinned comment promises NEXT long-form = highest-paid CEOs ranked the same way. Make it.
+
+- Dec 21: Run had no Chrome tools, so no upload, scheduling, pinning or 48h/Studio read. API stats: 28 subs, 2,872 lifetime channel views; daily views lag (last day available Dec 18: 52). Clark 990, Ohtani 196 (Dec 20) = the only recent Shorts >100; none >1,000. No viewer comments on the last 7 days.
+- Dec 21: Built bsm92 Whittingham (Michigan ~$24.75M buyout, Congress buyout-cap news Dec 20), fact-checked by a separate agent. MP4 in that session's /home/claude/pending/, NOT scheduled.
+- Dec 21: bsm92 is NOT ready to upload: the footer overlaps the counter and the beat 4 text. Footer must be shortened (Skubal's length fits) and re-rendered; that step was blocked by auto mode.
