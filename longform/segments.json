@@ -1,0 +1,563 @@
+[
+ {
+  "kind": "title",
+  "data": {}
+ },
+ {
+  "kind": "bench",
+  "data": {}
+ },
+ {
+  "kind": "bench2",
+  "data": {}
+ },
+ {
+  "kind": "method",
+  "data": {}
+ },
+ {
+  "kind": "method2",
+  "data": {}
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 25,
+   "n": "Anthony Edwards",
+   "s": "Basketball",
+   "m": 69,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 25,
+   "n": "Anthony Edwards",
+   "lab": "3d 13h",
+   "y": 102,
+   "m": 69
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 24,
+   "n": "Shai Gilgeous-Alexander",
+   "s": "Basketball",
+   "m": 69.3,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 24,
+   "n": "Shai Gilgeous-Alexander",
+   "lab": "3d 13h",
+   "y": 103,
+   "m": 69.3
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 23,
+   "n": "Jake Paul",
+   "s": "Boxing",
+   "m": 70,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 23,
+   "n": "Jake Paul",
+   "lab": "3d 12h",
+   "y": 104,
+   "m": 70
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 22,
+   "n": "Josh Allen",
+   "s": "NFL",
+   "m": 72.6,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 22,
+   "n": "Josh Allen",
+   "lab": "3d 9h",
+   "y": 107,
+   "m": 72.6
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 21,
+   "n": "Lamar Jackson",
+   "s": "NFL",
+   "m": 73,
+   "on": 71,
+   "off": 2
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 21,
+   "n": "Lamar Jackson",
+   "lab": "3d 9h",
+   "y": 108,
+   "m": 73
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 20,
+   "n": "Rory McIlroy",
+   "s": "Golf",
+   "m": 76.4,
+   "on": 26.4,
+   "off": 50
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 20,
+   "n": "Rory McIlroy",
+   "lab": "3d 5h",
+   "y": 113,
+   "m": 76.4
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 19,
+   "n": "Erling Haaland",
+   "s": "Soccer",
+   "m": 80,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 19,
+   "n": "Erling Haaland",
+   "lab": "3d 1h",
+   "y": 118,
+   "m": 80
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 18,
+   "n": "Jayson Tatum",
+   "s": "Basketball",
+   "m": 82.2,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 18,
+   "n": "Jayson Tatum",
+   "lab": "3d 0h",
+   "y": 122,
+   "m": 82.2
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 17,
+   "n": "Brock Purdy",
+   "s": "NFL",
+   "m": 83.1,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 17,
+   "n": "Brock Purdy",
+   "lab": "2d 23h",
+   "y": 123,
+   "m": 83.1
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 16,
+   "n": "Scottie Scheffler",
+   "s": "Golf",
+   "m": 84.6,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 16,
+   "n": "Scottie Scheffler",
+   "lab": "2d 21h",
+   "y": 125,
+   "m": 84.6
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 15,
+   "n": "Patrick Mahomes",
+   "s": "NFL",
+   "m": 84.7,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 15,
+   "n": "Patrick Mahomes",
+   "lab": "2d 21h",
+   "y": 125,
+   "m": 84.7
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 14,
+   "n": "Max Verstappen",
+   "s": "F1",
+   "m": 86,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 14,
+   "n": "Max Verstappen",
+   "lab": "2d 20h",
+   "y": 127,
+   "m": 86
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 13,
+   "n": "Micah Parsons",
+   "s": "NFL",
+   "m": 86.4,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 13,
+   "n": "Micah Parsons",
+   "lab": "2d 20h",
+   "y": 128,
+   "m": 86.4
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 12,
+   "n": "Kylian Mbapp\u00e9",
+   "s": "Soccer",
+   "m": 95,
+   "on": null,
+   "off": null
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 12,
+   "n": "Kylian Mbapp\u00e9",
+   "lab": "2d 14h",
+   "y": 141,
+   "m": 95
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 11,
+   "n": "Giannis Antetokounmpo",
+   "s": "Basketball",
+   "m": 99.2,
+   "on": 54.2,
+   "off": 45
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 11,
+   "n": "Giannis Antetokounmpo",
+   "lab": "2d 11h",
+   "y": 147,
+   "m": 99.2
+  }
+ },
+ {
+  "kind": "check",
+  "data": {}
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 10,
+   "n": "Lewis Hamilton",
+   "s": "F1",
+   "m": 100,
+   "on": 70,
+   "off": 30
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 10,
+   "n": "Lewis Hamilton",
+   "lab": "2d 11h",
+   "y": 148,
+   "m": 100
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 9,
+   "n": "Kevin Durant",
+   "s": "Basketball",
+   "m": 103.8,
+   "on": 54.8,
+   "off": 49
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 9,
+   "n": "Kevin Durant",
+   "lab": "2d 9h",
+   "y": 154,
+   "m": 103.8
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 8,
+   "n": "Karim Benzema",
+   "s": "Soccer",
+   "m": 104,
+   "on": 100,
+   "off": 4
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 8,
+   "n": "Karim Benzema",
+   "lab": "2d 8h",
+   "y": 154,
+   "m": 104
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 7,
+   "n": "Jon Rahm",
+   "s": "Golf",
+   "m": 107,
+   "on": 97,
+   "off": 10
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 7,
+   "n": "Jon Rahm",
+   "lab": "2d 7h",
+   "y": 158,
+   "m": 107
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 6,
+   "n": "Stephen Curry",
+   "s": "Basketball",
+   "m": 124.7,
+   "on": 59.7,
+   "off": 65
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 6,
+   "n": "Stephen Curry",
+   "lab": "1d 23h",
+   "y": 185,
+   "m": 124.7
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 5,
+   "n": "Shohei Ohtani",
+   "s": "Baseball",
+   "m": 127.6,
+   "on": 2.6,
+   "off": 125
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 5,
+   "n": "Shohei Ohtani",
+   "lab": "1d 22h",
+   "y": 189,
+   "m": 127.6
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 4,
+   "n": "LeBron James",
+   "s": "Basketball",
+   "m": 137.8,
+   "on": 52.8,
+   "off": 85
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 4,
+   "n": "LeBron James",
+   "lab": "1d 18h",
+   "y": 204,
+   "m": 137.8
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 3,
+   "n": "Lionel Messi",
+   "s": "Soccer",
+   "m": 140,
+   "on": 70,
+   "off": 70
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 3,
+   "n": "Lionel Messi",
+   "lab": "1d 18h",
+   "y": 207,
+   "m": 140
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 2,
+   "n": "Canelo \u00c1lvarez",
+   "s": "Boxing",
+   "m": 170,
+   "on": 160,
+   "off": 10
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 2,
+   "n": "Canelo \u00c1lvarez",
+   "lab": "1d 10h",
+   "y": 252,
+   "m": 170
+  }
+ },
+ {
+  "kind": "card",
+  "data": {
+   "r": 1,
+   "n": "Cristiano Ronaldo",
+   "s": "Soccer",
+   "m": 300,
+   "on": 235,
+   "off": 65
+  }
+ },
+ {
+  "kind": "time",
+  "data": {
+   "r": 1,
+   "n": "Cristiano Ronaldo",
+   "lab": "19h 44m",
+   "y": 444,
+   "m": 300
+  }
+ },
+ {
+  "kind": "recap",
+  "data": {}
+ },
+ {
+  "kind": "outro",
+  "data": {}
+ },
+ {
+  "kind": "cta",
+  "data": {}
+ }
+]
