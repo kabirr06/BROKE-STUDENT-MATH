@@ -1,0 +1,19 @@
+{
+ "name": "bsm97_pd_ronaldo_christmas",
+ "voice": "am_adam",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "While you open presents on Christmas, | Cristiano Ronaldo makes eight hundred twenty-one thousand dollars.",
+  "He made three hundred million dollars in a year. | The most of any athlete on Earth.",
+  "That's about thirty-four thousand dollars an hour. | Even during Christmas dinner.",
+  "One Christmas Day for him | is nine years of pay for a typical worker.",
+  "What did you get for Christmas? | Subscribe for more athlete paychecks, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

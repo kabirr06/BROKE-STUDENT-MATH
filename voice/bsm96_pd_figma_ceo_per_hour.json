@@ -1,0 +1,19 @@
+{
+ "name": "bsm96_pd_figma_ceo_per_hour",
+ "voice": "am_adam",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "This CEO made a typical worker's yearly pay... | every single hour of 2025.",
+  "Dylan Field, the CEO of Figma. | Eight hundred sixty-four million dollars.",
+  "That's about ninety-nine thousand dollars an hour. | A typical worker makes ninety thousand... | a year.",
+  "That is more than the CEOs of Apple, Microsoft and Citigroup combined. | Times three.",
+  "Did you know his name? | Subscribe for more CEO paychecks, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

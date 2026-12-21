@@ -1,0 +1,106 @@
+{
+ "name": "bsm97_pd_ronaldo_christmas",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #38",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 40
+ },
+ "states": [
+  {
+   "text": "$821,918",
+   "color": "#ff6b6b",
+   "label": "on Christmas Day",
+   "at": 0.0
+  },
+  {
+   "text": "$300M",
+   "color": "#f5c542",
+   "label": "Forbes 2026 No. 1",
+   "at": 3.5
+  },
+  {
+   "text": "$34,247/HR",
+   "color": "#5aa9ff",
+   "label": "$300M \u00f7 8,760 hrs",
+   "at": 7.0
+  },
+  {
+   "text": "9 YEARS",
+   "color": "#ff6b6b",
+   "label": "$821,918 \u00f7 $89,744",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "While you open presents on <b>Christmas</b>, Ronaldo makes <i>$821,918</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "He made <b>$300 million</b> in a year. The most of any athlete.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "That's <b>$34,247 an hour</b>. Even during Christmas dinner.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "One Christmas Day = <b>9 years</b> of a typical worker's pay.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "What did you get for Christmas? <b>Subscribe</b> for more athlete paychecks.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Forbes World's Highest-Paid Athletes 2026: Ronaldo $300M (May 2025-May 2026, pre-tax, pre-fees). $300M / 365 = $821,918/day; / 8,760 = $34,247/h. Median worker $89,744 (AP/Equilar). Not affiliated with any person or company named. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "While you open presents on Christmas, Ronaldo makes $821,918.",
+ "palette": "black-gold"
+}

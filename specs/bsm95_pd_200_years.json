@@ -1,0 +1,106 @@
+{
+ "name": "bsm95_pd_200_years",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #36",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 38
+ },
+ "states": [
+  {
+   "text": "200 YEARS",
+   "color": "#ff6b6b",
+   "label": "typical pay gap",
+   "at": 0.0
+  },
+  {
+   "text": "200 : 1",
+   "color": "#f5c542",
+   "label": "median CEO pay ratio, 2025",
+   "at": 3.5
+  },
+  {
+   "text": "$17.7M",
+   "color": "#5aa9ff",
+   "label": "median CEO pay (AP)",
+   "at": 7.0
+  },
+  {
+   "text": "1826",
+   "color": "#ff6b6b",
+   "label": "200 years ago",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "Your CEO makes in <b>one year</b> what you'd make in <i>200 years</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "That's the typical gap at America's <b>biggest companies</b>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "Typical S&P 500 CEO: <b>$17.7 million</b>. Typical worker: <b>$89,744</b>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "Start working in <b>1826</b> and you'd <i>just</i> be catching up.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Does that seem fair? <b>Subscribe</b> for more pay gaps.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "AP/Equilar CEO Pay Study (May 2026): median S&P 500 CEO pay $17.7M; median worker $89,744; median pay ratio 200:1 (half of companies at 200 years or more). Not affiliated with any person or company named. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Your CEO makes in one year what you'd make in 200 years.",
+ "palette": "black-gold"
+}

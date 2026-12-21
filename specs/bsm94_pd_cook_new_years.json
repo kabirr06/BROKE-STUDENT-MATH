@@ -1,0 +1,106 @@
+{
+ "name": "bsm94_pd_cook_new_years",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #35",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 37
+ },
+ "states": [
+  {
+   "text": "10:35 AM",
+   "color": "#ff6b6b",
+   "label": "January 1",
+   "at": 0.0
+  },
+  {
+   "text": "$74.3M",
+   "color": "#f5c542",
+   "label": "2025 pay (Equilar)",
+   "at": 3.5
+  },
+  {
+   "text": "$8,481/HR",
+   "color": "#5aa9ff",
+   "label": "$74.3M \u00f7 8,760 hrs",
+   "at": 7.0
+  },
+  {
+   "text": "10.6 HRS",
+   "color": "#ff6b6b",
+   "label": "to earn $89,744",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "By <b>10:35am</b> on New Year's Day, Tim Cook has made your <i>whole year</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Apple's CEO got <b>$74.3 million</b> for 2025.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "That's about <b>$8,481 an hour</b>. Every hour. Even asleep.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "A typical worker makes <b>$89,744</b>. He passes that in <i>10.6 hours</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Still getting up for work Jan 2? <b>Subscribe</b> for more CEO pay math.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Equilar | New York Times 100 Highest-Paid CEOs (Jun 2026), FY2025 total pay (stock at grant-date value). Median S&P 500 worker pay $89,744 (AP/Equilar 2026). Tim Cook $74,294,811 / 8,760 h = $8,481/h; $89,744 / $8,481 = 10.58 h after midnight Jan 1 = 10:35am. Not affiliated with any person or company named. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "By 10:35am on New Year's Day, Tim Cook has made your whole year.",
+ "palette": "black-gold"
+}

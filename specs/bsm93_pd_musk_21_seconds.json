@@ -1,0 +1,106 @@
+{
+ "name": "bsm93_pd_musk_21_seconds",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #34",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 36
+ },
+ "states": [
+  {
+   "text": "21 SEC",
+   "color": "#ff6b6b",
+   "label": "to earn $89,744",
+   "at": 0.0
+  },
+  {
+   "text": "$132.3B",
+   "color": "#f5c542",
+   "label": "2025 pay (Equilar)",
+   "at": 3.5
+  },
+  {
+   "text": "$4,195/SEC",
+   "color": "#5aa9ff",
+   "label": "$132.3B \u00f7 31.5M seconds",
+   "at": 7.0
+  },
+  {
+   "text": "$0 SALARY",
+   "color": "#ff6b6b",
+   "label": "stock award only",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "Elon Musk makes a typical worker's <b>whole year</b> of pay in <i>21 seconds</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "His 2025 pay package was valued at <b>$132.3 billion</b>. In stock.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "Spread over a year, that's about <b>$4,195 every second</b>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "The catch: he only gets it if Tesla hits <i>huge</i> targets. And his salary? <b>$0</b>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Fair? <b>Subscribe</b> for more CEO pay breakdowns.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Equilar | New York Times 100 Highest-Paid CEOs (Jun 2026), FY2025 total pay (stock at grant-date value). Median S&P 500 worker pay $89,744 (AP/Equilar 2026). $132,298,849,867 / 31,536,000 s = $4,195/s; $89,744 / $4,195 = 21.4 s. Award vests only if targets are met. Not affiliated with any person or company named. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Elon Musk makes a typical worker's whole year of pay in 21 seconds.",
+ "palette": "black-gold"
+}

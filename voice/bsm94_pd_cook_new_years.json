@@ -1,0 +1,19 @@
+{
+ "name": "bsm94_pd_cook_new_years",
+ "voice": "am_adam",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "By ten thirty-five in the morning, on New Year's Day, | Tim Cook has already made a typical worker's whole year.",
+  "Apple's CEO got seventy-four point three million dollars for 2025.",
+  "That's about eight thousand five hundred dollars an hour. | Every hour of the year. | Even while he sleeps.",
+  "A typical worker at a big company makes about ninety thousand. | He passes that in ten and a half hours.",
+  "Still getting up for work Jan 2? | Subscribe for more CEO pay math, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

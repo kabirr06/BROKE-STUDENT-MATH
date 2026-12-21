@@ -1,0 +1,106 @@
+{
+ "name": "bsm96_pd_figma_ceo_per_hour",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #37",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 39
+ },
+ "states": [
+  {
+   "text": "EVERY HOUR",
+   "color": "#ff6b6b",
+   "label": "all of 2025",
+   "at": 0.0
+  },
+  {
+   "text": "$864.4M",
+   "color": "#f5c542",
+   "label": "2025 pay (Equilar)",
+   "at": 3.5
+  },
+  {
+   "text": "$98,671/HR",
+   "color": "#5aa9ff",
+   "label": "$864.4M \u00f7 8,760 hrs",
+   "at": 7.0
+  },
+  {
+   "text": "3.2\u00d7",
+   "color": "#ff6b6b",
+   "label": "vs Cook + Nadella + Fraser",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "This CEO made a typical worker's <b>yearly pay</b>... <i>every hour</i> of 2025.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Dylan Field, Figma's CEO: <b>$864.4 million</b>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "That's <b>$98,671 an hour</b>. A typical worker makes $89,744 a <i>year</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "More than the CEOs of <b>Apple, Microsoft and Citi</b> combined. <i>Times three.</i>",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Did you know his name? <b>Subscribe</b> for more CEO paychecks.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Equilar | New York Times 100 Highest-Paid CEOs (Jun 2026), FY2025 total pay (stock at grant-date value). Median S&P 500 worker pay $89,744 (AP/Equilar 2026). Field $864,358,634 / 8,760 = $98,671/h. Cook $74.3M + Nadella $96.5M + Fraser $95.8M = $266.5M; 864.4/266.5 = 3.24. Not affiliated with any person or company named. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "This CEO made a typical worker's yearly pay... every hour of 2025.",
+ "palette": "black-gold"
+}

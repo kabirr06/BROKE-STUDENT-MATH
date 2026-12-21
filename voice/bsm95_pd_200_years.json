@@ -1,0 +1,19 @@
+{
+ "name": "bsm95_pd_200_years",
+ "voice": "am_adam",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Your CEO makes in one year | what you would make in two hundred.",
+  "That's the typical gap at America's biggest companies.",
+  "The typical CEO made seventeen point seven million dollars. | The typical worker? | About ninety thousand.",
+  "Start working in eighteen twenty-six... | and you would just about be catching up today.",
+  "Does that seem fair? | Subscribe for more pay gaps, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

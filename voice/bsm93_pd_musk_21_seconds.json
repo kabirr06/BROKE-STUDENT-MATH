@@ -1,0 +1,19 @@
+{
+ "name": "bsm93_pd_musk_21_seconds",
+ "voice": "am_adam",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Elon Musk makes a typical worker's whole year of pay... | in twenty-one seconds.",
+  "His 2025 pay package was valued at one hundred thirty-two billion dollars. | All in stock.",
+  "Spread over a year, | that's about four thousand two hundred dollars... | every second.",
+  "The catch? | He only gets it if Tesla hits huge targets. | And his salary? | Zero.",
+  "Fair? | Subscribe for more CEO pay breakdowns, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
