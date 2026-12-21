@@ -49,3 +49,5 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 - Dec 21: Run had no Chrome tools, so no upload, scheduling, pinning or 48h/Studio read. API stats: 28 subs, 2,872 lifetime channel views; daily views lag (last day available Dec 18: 52). Clark 990, Ohtani 196 (Dec 20) = the only recent Shorts >100; none >1,000. No viewer comments on the last 7 days.
 - Dec 21: Built bsm92 Whittingham (Michigan ~$24.75M buyout, Congress buyout-cap news Dec 20), fact-checked by a separate agent. MP4 in that session's /home/claude/pending/, NOT scheduled.
 - Dec 21: bsm92 is NOT ready to upload: the footer overlaps the counter and the beat 4 text. Footer must be shortened (Skubal's length fits) and re-rendered; that step was blocked by auto mode.
+
+- Dec 21: lf02 CEOs rendered (476s), photo slot for user. Reference formats from user: Forbes top-10 videos (5-6 min, full-screen editorial photos, Ken Burns) and Global Stats bar chart races (no narration, 395K-775K views). Next: pitch bar chart race long-form.
