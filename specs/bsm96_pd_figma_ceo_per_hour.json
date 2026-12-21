@@ -38,59 +38,67 @@
    "text": "$864.4M",
    "color": "#f5c542",
    "label": "2025 pay (Equilar)",
-   "at": 3.5
+   "at": 5.66
   },
   {
    "text": "$98,671/HR",
    "color": "#5aa9ff",
    "label": "$864.4M \u00f7 8,760 hrs",
-   "at": 7.0
+   "at": 10.58
   },
   {
    "text": "3.2\u00d7",
    "color": "#ff6b6b",
    "label": "vs Cook + Nadella + Fraser",
-   "at": 10.5
+   "at": 17.385
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 22.875
+  },
+  {
+   "text": "EVERY HOUR",
+   "color": "#ff6b6b",
+   "label": "all of 2025",
+   "at": 28.35,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 5.66,
    "html": "This CEO made a typical worker's <b>yearly pay</b>... <i>every hour</i> of 2025.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 5.66,
+   "b": 10.58,
    "html": "Dylan Field, Figma's CEO: <b>$864.4 million</b>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 10.58,
+   "b": 17.385,
    "html": "That's <b>$98,671 an hour</b>. A typical worker makes $89,744 a <i>year</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 17.385,
+   "b": 22.875,
    "html": "More than the CEOs of <b>Apple, Microsoft and Citi</b> combined. <i>Times three.</i>",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 22.875,
+   "b": 29.1,
    "html": "Did you know his name? <b>Subscribe</b> for more CEO paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 29.1,
  "hook": "This CEO made a typical worker's yearly pay... every hour of 2025.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

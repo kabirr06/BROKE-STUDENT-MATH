@@ -38,59 +38,67 @@
    "text": "200 : 1",
    "color": "#f5c542",
    "label": "median CEO pay ratio, 2025",
-   "at": 3.5
+   "at": 3.99
   },
   {
    "text": "$17.7M",
    "color": "#5aa9ff",
    "label": "median CEO pay (AP)",
-   "at": 7.0
+   "at": 7.145
   },
   {
    "text": "1826",
    "color": "#ff6b6b",
    "label": "200 years ago",
-   "at": 10.5
+   "at": 14.62
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 19.62
+  },
+  {
+   "text": "200 YEARS",
+   "color": "#ff6b6b",
+   "label": "typical pay gap",
+   "at": 24.65,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 3.99,
    "html": "Your CEO makes in <b>one year</b> what you'd make in <i>200 years</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 3.99,
+   "b": 7.145,
    "html": "That's the typical gap at America's <b>biggest companies</b>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 7.145,
+   "b": 14.62,
    "html": "Typical S&P 500 CEO: <b>$17.7 million</b>. Typical worker: <b>$89,744</b>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 14.62,
+   "b": 19.62,
    "html": "Start working in <b>1826</b> and you'd <i>just</i> be catching up.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 19.62,
+   "b": 25.4,
    "html": "Does that seem fair? <b>Subscribe</b> for more pay gaps.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 25.4,
  "hook": "Your CEO makes in one year what you'd make in 200 years.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

@@ -38,59 +38,67 @@
    "text": "$300M",
    "color": "#f5c542",
    "label": "Forbes 2026 No. 1",
-   "at": 3.5
+   "at": 6.21
   },
   {
    "text": "$34,247/HR",
    "color": "#5aa9ff",
    "label": "$300M \u00f7 8,760 hrs",
-   "at": 7.0
+   "at": 11.07
   },
   {
    "text": "9 YEARS",
    "color": "#ff6b6b",
    "label": "$821,918 \u00f7 $89,744",
-   "at": 10.5
+   "at": 15.86
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 20.51
+  },
+  {
+   "text": "$821,918",
+   "color": "#ff6b6b",
+   "label": "on Christmas Day",
+   "at": 26.183,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.21,
    "html": "While you open presents on <b>Christmas</b>, Ronaldo makes <i>$821,918</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.21,
+   "b": 11.07,
    "html": "He made <b>$300 million</b> in a year. The most of any athlete.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 11.07,
+   "b": 15.86,
    "html": "That's <b>$34,247 an hour</b>. Even during Christmas dinner.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 15.86,
+   "b": 20.51,
    "html": "One Christmas Day = <b>9 years</b> of a typical worker's pay.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 20.51,
+   "b": 26.9333,
    "html": "What did you get for Christmas? <b>Subscribe</b> for more athlete paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 26.9333,
  "hook": "While you open presents on Christmas, Ronaldo makes $821,918.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

@@ -38,59 +38,67 @@
    "text": "$74.3M",
    "color": "#f5c542",
    "label": "2025 pay (Equilar)",
-   "at": 3.5
+   "at": 6.25
   },
   {
    "text": "$8,481/HR",
    "color": "#5aa9ff",
    "label": "$74.3M \u00f7 8,760 hrs",
-   "at": 7.0
+   "at": 11.065
   },
   {
    "text": "10.6 HRS",
    "color": "#ff6b6b",
    "label": "to earn $89,744",
-   "at": 10.5
+   "at": 17.63
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 24.09
+  },
+  {
+   "text": "10:35 AM",
+   "color": "#ff6b6b",
+   "label": "January 1",
+   "at": 29.983,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.25,
    "html": "By <b>10:35am</b> on New Year's Day, Tim Cook has made your <i>whole year</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.25,
+   "b": 11.065,
    "html": "Apple's CEO got <b>$74.3 million</b> for 2025.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 11.065,
+   "b": 17.63,
    "html": "That's about <b>$8,481 an hour</b>. Every hour. Even asleep.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 17.63,
+   "b": 24.09,
    "html": "A typical worker makes <b>$89,744</b>. He passes that in <i>10.6 hours</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 24.09,
+   "b": 30.7333,
    "html": "Still getting up for work Jan 2? <b>Subscribe</b> for more CEO pay math.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 30.7333,
  "hook": "By 10:35am on New Year's Day, Tim Cook has made your whole year.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

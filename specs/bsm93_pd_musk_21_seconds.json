@@ -38,59 +38,67 @@
    "text": "$132.3B",
    "color": "#f5c542",
    "label": "2025 pay (Equilar)",
-   "at": 3.5
+   "at": 5.12
   },
   {
    "text": "$4,195/SEC",
    "color": "#5aa9ff",
    "label": "$132.3B \u00f7 31.5M seconds",
-   "at": 7.0
+   "at": 11.68
   },
   {
    "text": "$0 SALARY",
    "color": "#ff6b6b",
    "label": "stock award only",
-   "at": 10.5
+   "at": 17.435
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 24.115
+  },
+  {
+   "text": "21 SEC",
+   "color": "#ff6b6b",
+   "label": "to earn $89,744",
+   "at": 29.217,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 5.12,
    "html": "Elon Musk makes a typical worker's <b>whole year</b> of pay in <i>21 seconds</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 5.12,
+   "b": 11.68,
    "html": "His 2025 pay package was valued at <b>$132.3 billion</b>. In stock.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 11.68,
+   "b": 17.435,
    "html": "Spread over a year, that's about <b>$4,195 every second</b>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 17.435,
+   "b": 24.115,
    "html": "The catch: he only gets it if Tesla hits <i>huge</i> targets. And his salary? <b>$0</b>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 24.115,
+   "b": 29.9667,
    "html": "Fair? <b>Subscribe</b> for more CEO pay breakdowns.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 29.9667,
  "hook": "Elon Musk makes a typical worker's whole year of pay in 21 seconds.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }
