@@ -414,5 +414,9 @@
  {
   "name": "bsm91_pd_skubal_per_pitch",
   "voice": "am_adam"
+ },
+ {
+  "name": "lf01_top25_athletes_top1pct",
+  "voice": "am_adam"
  }
 ]
