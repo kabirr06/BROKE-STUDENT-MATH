@@ -5,7 +5,8 @@ Goal by Jan 31 2027: 3+ Shorts >10K views, 300-500 subs, 100K+ monthly views. Ne
 - No bought views/subs, sub4sub, reuploaded clips, misleading titles, impersonation, real people's photos.
 - Not made for kids; AI/altered-content = No (voice is TTS, disclosed in description); description footer:
   "Education and entertainment only. Narrated with a computer-generated voice. Animation is original and made for this channel."
-- Max 2 public Shorts/day; famous-paycheck format only (generic tips set Private Dec 20).
+- CROSS-POST EVERY SHORT (Kabir, Dec 21): every Short that goes on YouTube also goes on TikTok (@br0kestudentmath) and Instagram (@brokestudentmath) the same day, same caption facts + sources. Needs Chrome; a run without Chrome must flag the Shorts it could not cross-post.
+- Max 2 public Shorts/day (Kabir overrode to 7 on Dec 21); famous-paycheck format only (generic tips set Private Dec 20).
 ## Format that works (data): Clark 894 views vs 3-20 for tips
 - tools/make_specs17.py pattern: mk(name, n, 'black-gold', hook, items, foot, i); 5 beats; hook = name + one shocking number;
   voice am_adam, speed 1.08, gap .5, pause .62, stop .45, "|" = reveal pause. end() line teases series + asks for names.
