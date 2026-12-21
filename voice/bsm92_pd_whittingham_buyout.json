@@ -1,0 +1,19 @@
+{
+ "name": "bsm92_pd_whittingham_buyout",
+ "voice": "am_adam",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Michigan fired Kyle Whittingham after just twelve games. | It still owes him almost twenty-five million dollars.",
+  "It gets paid monthly, over four years. | That is up to about seventeen thousand dollars... | a day.",
+  "Add his salary and signing bonus, | and one six and six season could cost thirty-five million. | That is about two point nine million a game.",
+  "Congress just voted to cap buyouts in new coaching contracts, | at about one year of base salary. | His doesn't change.",
+  "Fair deal? | Subscribe for more pay breakdowns, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

@@ -1,0 +1,106 @@
+{
+ "name": "bsm92_pd_whittingham_buyout",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #33",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 35
+ },
+ "states": [
+  {
+   "text": "$24.75M",
+   "color": "#ff6b6b",
+   "label": "to NOT coach",
+   "at": 0.0
+  },
+  {
+   "text": "$17K/DAY",
+   "color": "#f5c542",
+   "label": "$24.75M \u00f7 4 years",
+   "at": 3.5
+  },
+  {
+   "text": "$2.9M",
+   "color": "#5aa9ff",
+   "label": "per game (12 games)",
+   "at": 7.0
+  },
+  {
+   "text": "NEW CAP",
+   "color": "#ff6b6b",
+   "label": "passed Congress, not yet signed",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "Michigan <b>fired</b> Kyle Whittingham after 12 games. It still owes him about <i>$24.75 million</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Paid monthly over 4 years. That's up to about <b>$17,000 a day</b>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "Add salary and signing bonus: up to <b>$35 million</b> for a 6-6 season. About <i>$2.9M a game</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "Congress just voted to <b>cap</b> buyouts in <i>new</i> contracts at about one year's base pay. His doesn't change.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Fair deal? <b>Subscribe</b> for more pay breakdowns.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Whittingham fired Dec 6, 2026 (6-6). ~$24.75M buyout, monthly over 4 years; + $8M salary + $2.3M signing bonus = $35.05M (FootballScoop, Front Office Sports; USA Today lists $25.75M). A new football job could reduce it (Yahoo Sports). \u00f7 1,460 days = $16,952/day. \u00f7 12 games = $2.92M. Bill: Protect College Sports Act (CBS Sports, Axios): new contracts only, schools with $80M+ athletics revenue. Not affiliated with any player, coach, team, school, league or brand. Before tax and fees. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Michigan fired Kyle Whittingham after 12 games. It still owes him about $24.75 million.",
+ "palette": "black-gold"
+}
