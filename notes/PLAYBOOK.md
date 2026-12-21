@@ -23,3 +23,14 @@ Goal by Jan 31 2027: 3+ Shorts >10K views, 300-500 subs, 100K+ monthly views. Ne
 - Visibility edit: /video/ID/edit -> ytcp-video-metadata-visibility edit button -> 'Save or publish' -> radio PRIVATE/ schedule.
 ## Log
 - Dec 20: Clark breakout. Built Reese(21 12:00), Serena(22 12:00), Bueckers(23 12:00), Napier(21 19:00), Skubal(22 19:00). Messi Dec 24 12:00.
+
+## THE GAME (set by Kabir, Dec 20): Level 100 = 15,000 views/day across YouTube + TikTok + Instagram, by Jan 15 2027
+Level = floor(100 * log10(1 + daily_views) / log10(1 + 15000)).  (500/day = Lvl 64, 2,000/day = Lvl 79, 5,000/day = Lvl 89, 15,000 = Lvl 100)
+Report the level, yesterday's cross-platform views and the gap in every daily message. Start: ~500/day on Dec 20 (Lvl 64).
+XP multipliers we control: news-timed famous paychecks, cross-posting every Short to TikTok (@br0kestudentmath) + IG Reels (@brokestudentmath),
+pinned teaser comments, weekly long-form (search-led, original analysis).
+Cross-posting: same MP4 (<3.8 MB, /home/claude/social), caption says "Follow" not "Subscribe", 5 hashtags, sources line.
+TikTok upload: tiktok.com/tiktokstudio/upload, type caption with keyboard (DraftJS breaks with JS insertText), clear filename text first.
+IG: Create > Select From Computer > crop menu (bottom-left) > Original > Next > Next > caption > Share.
+Long-form: longform/ (data.py, script.py, render_lf.py). Files >3.8 MB can't be uploaded by Claude; send to Kabir.
+Income reality: ad revenue on Shorts is small; the NYC-income path is long-form RPM + sponsorships/affiliates once audience exists.
