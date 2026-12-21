@@ -422,5 +422,9 @@
  {
   "name": "bsm92_pd_whittingham_buyout",
   "voice": "am_adam"
+ },
+ {
+  "name": "lf02_top25_ceos_top1pct",
+  "voice": "am_adam"
  }
 ]
