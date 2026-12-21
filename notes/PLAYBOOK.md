@@ -34,3 +34,12 @@ TikTok upload: tiktok.com/tiktokstudio/upload, type caption with keyboard (Draft
 IG: Create > Select From Computer > crop menu (bottom-left) > Original > Next > Next > caption > Share.
 Long-form: longform/ (data.py, script.py, render_lf.py). Files >3.8 MB can't be uploaded by Claude; send to Kabir.
 Income reality: ad revenue on Shorts is small; the NYC-income path is long-form RPM + sponsorships/affiliates once audience exists.
+
+## YouTube checks (from github.com/pedrambuilds/youtube-agent-skill, MIT; clone to /home/claude/ext/yas, run scripts with python3 -I)
+- Every upload: titles through skills/yt-title/titlecheck.py check (<= ~60 chars so phones don't cut); descriptions through
+  skills/yt-seo/seocheck.py description FILE --words "main phrase" (main phrase in first 150 chars) and seocheck.py tags.
+- Never write "#<number>" in a description (it becomes a hashtag above the title); use "No. 25". End with exactly 3 hashtags.
+- Long-form: give 3 titles for Studio Test & compare.
+- Weekly (Mondays): skills/yt-retention/SKILL.md on the last 7 days of Shorts; log drop-off seconds + fixes here.
+- Weekly: skills/yt-ideas/outliers.py on 5-10 competitor channels (money/athlete-pay Shorts) for proven topics.
+- Not used (no gain for us): yt-shorts, yt-thumb (our own renderer is better), yt-script/yt-human/yt-hook (our format is set), yt-reply/stats/plan (covered by the daily run).
