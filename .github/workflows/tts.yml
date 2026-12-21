@@ -3,7 +3,7 @@ name: Voiceovers
 # generates the narration with Kokoro, and commits the audio back to the repo.
 on:
   push:
-    paths: ["voice/bsm*.json"]
+    paths: ["voice/bsm*.json", "voice/lf*.json"]
   workflow_dispatch:
 
 permissions:
@@ -30,7 +30,7 @@ jobs:
           pip install -q -r requirements-tts.txt
       - name: Generate missing voiceovers
         run: |
-          for f in voice/bsm*.json; do
+          for f in voice/bsm*.json voice/lf*.json; do
             n=$(basename "$f" .json)
             [ -f "audio/$n.wav" ] || python tools/tts.py "$f"
           done
