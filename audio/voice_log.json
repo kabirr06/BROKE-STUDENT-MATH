@@ -426,5 +426,25 @@
  {
   "name": "lf02_top25_ceos_top1pct",
   "voice": "am_adam"
+ },
+ {
+  "name": "bsm93_pd_musk_21_seconds",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm94_pd_cook_new_years",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm95_pd_200_years",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm96_pd_figma_ceo_per_hour",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm97_pd_ronaldo_christmas",
+  "voice": "am_adam"
  }
 ]

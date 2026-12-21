@@ -1,0 +1,97 @@
+[
+ {
+  "text": "This CEO made a typical worker's yearly pay... every single hour of 2025.",
+  "start": 0.0,
+  "end": 6.97,
+  "segs": [
+   [
+    0.0,
+    3.325,
+    "first"
+   ],
+   [
+    3.945,
+    6.97,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Dylan Field, the CEO of Figma. Eight hundred sixty-four million dollars.",
+  "start": 7.47,
+  "end": 13.565,
+  "segs": [
+   [
+    7.47,
+    10.145,
+    "first"
+   ],
+   [
+    10.765,
+    13.565,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "That's about ninety-nine thousand dollars an hour. A typical worker makes ninety thousand... a year.",
+  "start": 14.065,
+  "end": 22.905,
+  "segs": [
+   [
+    14.065,
+    17.365,
+    "first"
+   ],
+   [
+    17.985,
+    21.01,
+    "reveal"
+   ],
+   [
+    21.63,
+    22.905,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "That is more than the CEOs of Apple, Microsoft and Citigroup combined. Times three.",
+  "start": 23.405,
+  "end": 30.075,
+  "segs": [
+   [
+    23.405,
+    28.005,
+    "first"
+   ],
+   [
+    28.625,
+    30.075,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Did you know his name? Subscribe for more CEO paychecks, and comment who I should do next.",
+  "start": 30.575,
+  "end": 38.84,
+  "segs": [
+   [
+    30.575,
+    32.5,
+    "first"
+   ],
+   [
+    33.12,
+    35.87,
+    "reveal"
+   ],
+   [
+    36.49,
+    38.84,
+    "reveal"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,92 @@
+[
+ {
+  "text": "While you open presents on Christmas, Cristiano Ronaldo makes eight hundred twenty-one thousand dollars.",
+  "start": 0.0,
+  "end": 7.345,
+  "segs": [
+   [
+    0.0,
+    2.525,
+    "first"
+   ],
+   [
+    3.145,
+    7.345,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "He made three hundred million dollars in a year. The most of any athlete on Earth.",
+  "start": 7.845,
+  "end": 14.015,
+  "segs": [
+   [
+    7.845,
+    10.895,
+    "first"
+   ],
+   [
+    11.515,
+    14.015,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "That's about thirty-four thousand dollars an hour. Even during Christmas dinner.",
+  "start": 14.515,
+  "end": 20.51,
+  "segs": [
+   [
+    14.515,
+    17.64,
+    "first"
+   ],
+   [
+    18.26,
+    20.51,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "One Christmas Day for him is nine years of pay for a typical worker.",
+  "start": 21.01,
+  "end": 26.805,
+  "segs": [
+   [
+    21.01,
+    23.11,
+    "first"
+   ],
+   [
+    23.73,
+    26.805,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "What did you get for Christmas? Subscribe for more athlete paychecks, and comment who I should do next.",
+  "start": 27.305,
+  "end": 35.67,
+  "segs": [
+   [
+    27.305,
+    29.355,
+    "first"
+   ],
+   [
+    29.975,
+    32.7,
+    "reveal"
+   ],
+   [
+    33.32,
+    35.67,
+    "reveal"
+   ]
+  ]
+ }
+]

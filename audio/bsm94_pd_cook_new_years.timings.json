@@ -1,0 +1,92 @@
+[
+ {
+  "text": "By ten thirty-five in the morning, on New Year's Day, Tim Cook has already made a typical worker's whole year.",
+  "start": 0.0,
+  "end": 7.52,
+  "segs": [
+   [
+    0.0,
+    3.425,
+    "first"
+   ],
+   [
+    4.045,
+    7.52,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Apple's CEO got seventy-four point three million dollars for 2025.",
+  "start": 8.02,
+  "end": 13.27,
+  "segs": [
+   [
+    8.02,
+    13.27,
+    "first"
+   ]
+  ]
+ },
+ {
+  "text": "That's about eight thousand five hundred dollars an hour. Every hour of the year. Even while he sleeps.",
+  "start": 13.77,
+  "end": 22.31,
+  "segs": [
+   [
+    13.77,
+    17.17,
+    "first"
+   ],
+   [
+    17.79,
+    19.765,
+    "reveal"
+   ],
+   [
+    20.385,
+    22.31,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "A typical worker at a big company makes about ninety thousand. He passes that in ten and a half hours.",
+  "start": 22.81,
+  "end": 30.53,
+  "segs": [
+   [
+    22.81,
+    27.035,
+    "first"
+   ],
+   [
+    27.655,
+    30.53,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Still getting up for work Jan 2? Subscribe for more CEO pay math, and comment who I should do next.",
+  "start": 31.03,
+  "end": 39.745,
+  "segs": [
+   [
+    31.03,
+    33.43,
+    "first"
+   ],
+   [
+    34.05,
+    36.775,
+    "reveal"
+   ],
+   [
+    37.395,
+    39.745,
+    "reveal"
+   ]
+  ]
+ }
+]

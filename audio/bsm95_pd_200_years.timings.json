@@ -1,0 +1,92 @@
+[
+ {
+  "text": "Your CEO makes in one year what you would make in two hundred.",
+  "start": 0.0,
+  "end": 5.145,
+  "segs": [
+   [
+    0.0,
+    2.25,
+    "first"
+   ],
+   [
+    2.87,
+    5.145,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "That's the typical gap at America's biggest companies.",
+  "start": 5.645,
+  "end": 9.145,
+  "segs": [
+   [
+    5.645,
+    9.145,
+    "first"
+   ]
+  ]
+ },
+ {
+  "text": "The typical CEO made seventeen point seven million dollars. The typical worker? About ninety thousand.",
+  "start": 9.645,
+  "end": 19.01,
+  "segs": [
+   [
+    9.645,
+    13.895,
+    "first"
+   ],
+   [
+    14.515,
+    16.365,
+    "reveal"
+   ],
+   [
+    16.985,
+    19.01,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Start working in eighteen twenty-six... and you would just about be catching up today.",
+  "start": 19.51,
+  "end": 25.705,
+  "segs": [
+   [
+    19.51,
+    22.16,
+    "first"
+   ],
+   [
+    22.78,
+    25.705,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Does that seem fair? Subscribe for more pay gaps, and comment who I should do next.",
+  "start": 26.205,
+  "end": 33.895,
+  "segs": [
+   [
+    26.205,
+    28.08,
+    "first"
+   ],
+   [
+    28.7,
+    30.925,
+    "reveal"
+   ],
+   [
+    31.545,
+    33.895,
+    "reveal"
+   ]
+  ]
+ }
+]
