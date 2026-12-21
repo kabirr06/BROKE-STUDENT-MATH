@@ -2,1334 +2,296 @@
  {
   "text": "A top one percent earner in America makes about six hundred seventy-five thousand dollars a year. Every athlete on this list makes that... in under four days.",
   "start": 0.0,
-  "end": 11.895,
-  "segs": [
-   [
-    0.0,
-    6.225,
-    "first"
-   ],
-   [
-    6.775,
-    9.575,
-    "reveal"
-   ],
-   [
-    9.995,
-    11.895,
-    "stop"
-   ]
-  ]
+  "end": 9.225
  },
  {
   "text": "Here's the benchmark. The IRS says you need six hundred seventy-five thousand, six hundred and two dollars to be in America's top one percent.",
-  "start": 12.345,
-  "end": 22.445,
-  "segs": [
-   [
-    12.345,
-    14.22,
-    "first"
-   ],
-   [
-    14.77,
-    22.445,
-    "reveal"
-   ]
-  ]
+  "start": 9.725,
+  "end": 17.825
  },
  {
   "text": "That's more than most people will earn in ten years. Now watch how fast these athletes make it.",
-  "start": 22.895,
-  "end": 29.62,
-  "segs": [
-   [
-    22.895,
-    26.12,
-    "first"
-   ],
-   [
-    26.67,
-    29.62,
-    "reveal"
-   ]
-  ]
+  "start": 18.325,
+  "end": 23.385
  },
  {
   "text": "So for each of the twenty-five highest-paid athletes of 2026, I worked out how long it takes them to earn that... counting every hour of the year. Even while they sleep.",
-  "start": 30.07,
-  "end": 42.565,
-  "segs": [
-   [
-    30.07,
-    37.07,
-    "first"
-   ],
-   [
-    37.62,
-    40.12,
-    "reveal"
-   ],
-   [
-    40.54,
-    42.565,
-    "stop"
-   ]
-  ]
+  "start": 23.885,
+  "end": 33.55
  },
  {
   "text": "Numbers are Forbes estimates, before tax and agent fees. Let's start at number twenty-five.",
-  "start": 43.015,
-  "end": 50.09,
-  "segs": [
-   [
-    43.015,
-    47.14,
-    "first"
-   ],
-   [
-    47.69,
-    50.09,
-    "reveal"
-   ]
-  ]
+  "start": 34.05,
+  "end": 39.47
  },
  {
   "text": "Number 25. Anthony Edwards, basketball. 69 million dollars.",
-  "start": 50.54,
-  "end": 58.29,
-  "segs": [
-   [
-    50.54,
-    52.365,
-    "first"
-   ],
-   [
-    52.915,
-    55.315,
-    "reveal"
-   ],
-   [
-    55.865,
-    58.29,
-    "reveal"
-   ]
-  ]
+  "start": 39.97,
+  "end": 45.365
  },
  {
   "text": "How long to make that six seventy-five? 3 days, 13 hours. A top one-percenter would need 102 years to earn what Edwards made in one.",
-  "start": 58.74,
-  "end": 70.29,
-  "segs": [
-   [
-    58.74,
-    61.59,
-    "first"
-   ],
-   [
-    62.14,
-    64.49,
-    "reveal"
-   ],
-   [
-    65.04,
-    70.29,
-    "reveal"
-   ]
-  ]
+  "start": 45.865,
+  "end": 54.87
  },
  {
   "text": "Number 24. Shai Gilgeous-Alexander, basketball. 69 point 3 million dollars.",
-  "start": 70.74,
-  "end": 79.34,
-  "segs": [
-   [
-    70.74,
-    72.59,
-    "first"
-   ],
-   [
-    73.14,
-    75.94,
-    "reveal"
-   ],
-   [
-    76.49,
-    79.34,
-    "reveal"
-   ]
-  ]
+  "start": 55.37,
+  "end": 61.675
  },
  {
   "text": "Time to earn a top one percent salary? 3 days, 13 hours. A top one-percenter would need 103 years to earn what Gilgeous-Alexander made in one.",
-  "start": 79.79,
-  "end": 92.065,
-  "segs": [
-   [
-    79.79,
-    82.54,
-    "first"
-   ],
-   [
-    83.09,
-    85.44,
-    "reveal"
-   ],
-   [
-    85.99,
-    92.065,
-    "reveal"
-   ]
-  ]
+  "start": 62.175,
+  "end": 71.87
  },
  {
   "text": "Number 23. Jake Paul, boxing. 70 million dollars.",
-  "start": 92.515,
-  "end": 99.54,
-  "segs": [
-   [
-    92.515,
-    94.39,
-    "first"
-   ],
-   [
-    94.94,
-    96.89,
-    "reveal"
-   ],
-   [
-    97.44,
-    99.54,
-    "reveal"
-   ]
-  ]
+  "start": 72.37,
+  "end": 77.185
  },
  {
   "text": "And the top one percent salary? 3 days, 12 hours. A top one-percenter would need 104 years to earn what Paul made in one.",
-  "start": 99.99,
-  "end": 110.865,
-  "segs": [
-   [
-    99.99,
-    102.465,
-    "first"
-   ],
-   [
-    103.015,
-    105.24,
-    "reveal"
-   ],
-   [
-    105.79,
-    110.865,
-    "reveal"
-   ]
-  ]
+  "start": 77.685,
+  "end": 86.07
  },
  {
   "text": "Number 22. Josh Allen, football. 72 point 6 million dollars.",
-  "start": 111.315,
-  "end": 119.065,
-  "segs": [
-   [
-    111.315,
-    113.165,
-    "first"
-   ],
-   [
-    113.715,
-    115.74,
-    "reveal"
-   ],
-   [
-    116.29,
-    119.065,
-    "reveal"
-   ]
-  ]
+  "start": 86.57,
+  "end": 92.035
  },
  {
   "text": "A full year of top one percent pay? 3 days, 9 hours. A top one-percenter would need 107 years to earn what Allen made in one.",
-  "start": 119.515,
-  "end": 130.69,
-  "segs": [
-   [
-    119.515,
-    122.19,
-    "first"
-   ],
-   [
-    122.74,
-    124.915,
-    "reveal"
-   ],
-   [
-    125.465,
-    130.69,
-    "reveal"
-   ]
-  ]
+  "start": 92.535,
+  "end": 101.18
  },
  {
   "text": "Number 21. Lamar Jackson, football. 73 million dollars.",
-  "start": 131.14,
-  "end": 138.59,
-  "segs": [
-   [
-    131.14,
-    132.965,
-    "first"
-   ],
-   [
-    133.515,
-    135.715,
-    "reveal"
-   ],
-   [
-    136.265,
-    138.59,
-    "reveal"
-   ]
-  ]
+  "start": 101.68,
+  "end": 106.875
  },
  {
   "text": "Almost all from football. Just two million from sponsors. How long to make that six seventy-five? 3 days, 9 hours. A top one-percenter would need 108 years to earn what Jackson made in one.",
-  "start": 139.04,
-  "end": 155.935,
-  "segs": [
-   [
-    139.04,
-    141.165,
-    "first"
-   ],
-   [
-    141.585,
-    144.035,
-    "stop"
-   ],
-   [
-    144.585,
-    147.435,
-    "reveal"
-   ],
-   [
-    147.985,
-    150.16,
-    "reveal"
-   ],
-   [
-    150.71,
-    155.935,
-    "reveal"
-   ]
-  ]
+  "start": 107.375,
+  "end": 120.2
  },
  {
   "text": "Number 20. Rory McIlroy, golf. 76 point 4 million dollars.",
-  "start": 156.385,
-  "end": 164.035,
-  "segs": [
-   [
-    156.385,
-    158.085,
-    "first"
-   ],
-   [
-    158.635,
-    160.66,
-    "reveal"
-   ],
-   [
-    161.21,
-    164.035,
-    "reveal"
-   ]
-  ]
+  "start": 120.7,
+  "end": 126.135
  },
  {
   "text": "Fifty million of it from sponsors, more than his golf winnings. Time to earn a top one percent salary? 3 days, 5 hours. A top one-percenter would need 113 years to earn what McIlroy made in one.",
-  "start": 164.485,
-  "end": 180.76,
-  "segs": [
-   [
-    164.485,
-    168.535,
-    "first"
-   ],
-   [
-    169.085,
-    171.835,
-    "reveal"
-   ],
-   [
-    172.385,
-    174.61,
-    "reveal"
-   ],
-   [
-    175.16,
-    180.76,
-    "reveal"
-   ]
-  ]
+  "start": 126.635,
+  "end": 139.485
  },
  {
   "text": "Number 19. Erling Haaland, soccer. 80 million dollars.",
-  "start": 181.21,
-  "end": 188.235,
-  "segs": [
-   [
-    181.21,
-    182.985,
-    "first"
-   ],
-   [
-    183.535,
-    185.685,
-    "reveal"
-   ],
-   [
-    186.235,
-    188.235,
-    "reveal"
-   ]
-  ]
+  "start": 139.985,
+  "end": 144.7
  },
  {
   "text": "And the top one percent salary? 3 days, 1 hour. A top one-percenter would need 118 years to earn what Haaland made in one.",
-  "start": 188.685,
-  "end": 199.835,
-  "segs": [
-   [
-    188.685,
-    191.16,
-    "first"
-   ],
-   [
-    191.71,
-    193.835,
-    "reveal"
-   ],
-   [
-    194.385,
-    199.835,
-    "reveal"
-   ]
-  ]
+  "start": 145.2,
+  "end": 153.715
  },
  {
   "text": "Number 18. Jayson Tatum, basketball. 82 point 2 million dollars.",
-  "start": 200.285,
-  "end": 208.235,
-  "segs": [
-   [
-    200.285,
-    202.11,
-    "first"
-   ],
-   [
-    202.66,
-    205.06,
-    "reveal"
-   ],
-   [
-    205.61,
-    208.235,
-    "reveal"
-   ]
-  ]
+  "start": 154.215,
+  "end": 159.82
  },
  {
   "text": "A full year of top one percent pay? exactly 3 days. A top one-percenter would need 122 years to earn what Tatum made in one.",
-  "start": 208.685,
-  "end": 220.06,
-  "segs": [
-   [
-    208.685,
-    211.36,
-    "first"
-   ],
-   [
-    211.91,
-    214.035,
-    "reveal"
-   ],
-   [
-    214.585,
-    220.06,
-    "reveal"
-   ]
-  ]
+  "start": 160.32,
+  "end": 169.175
  },
  {
   "text": "Number 17. Brock Purdy, football. 83 point 1 million dollars.",
-  "start": 220.51,
-  "end": 228.41,
-  "segs": [
-   [
-    220.51,
-    222.46,
-    "first"
-   ],
-   [
-    223.01,
-    225.035,
-    "reveal"
-   ],
-   [
-    225.585,
-    228.41,
-    "reveal"
-   ]
-  ]
+  "start": 169.675,
+  "end": 175.32
  },
  {
   "text": "How long to make that six seventy-five? 2 days, 23 hours. A top one-percenter would need 123 years to earn what Purdy made in one.",
-  "start": 228.86,
-  "end": 240.835,
-  "segs": [
-   [
-    228.86,
-    231.71,
-    "first"
-   ],
-   [
-    232.26,
-    234.685,
-    "reveal"
-   ],
-   [
-    235.235,
-    240.835,
-    "reveal"
-   ]
-  ]
+  "start": 175.82,
+  "end": 185.165
  },
  {
   "text": "Number 16. Scottie Scheffler, golf. 84 point 6 million dollars.",
-  "start": 241.285,
-  "end": 249.06,
-  "segs": [
-   [
-    241.285,
-    243.16,
-    "first"
-   ],
-   [
-    243.71,
-    245.76,
-    "reveal"
-   ],
-   [
-    246.31,
-    249.06,
-    "reveal"
-   ]
-  ]
+  "start": 185.665,
+  "end": 191.11
  },
  {
   "text": "Time to earn a top one percent salary? 2 days, 21 hours. A top one-percenter would need 125 years to earn what Scheffler made in one.",
-  "start": 249.51,
-  "end": 261.31,
-  "segs": [
-   [
-    249.51,
-    252.26,
-    "first"
-   ],
-   [
-    252.81,
-    255.16,
-    "reveal"
-   ],
-   [
-    255.71,
-    261.31,
-    "reveal"
-   ]
-  ]
+  "start": 191.61,
+  "end": 200.855
  },
  {
   "text": "Number 15. Patrick Mahomes, football. 84 point 7 million dollars.",
-  "start": 261.76,
-  "end": 269.835,
-  "segs": [
-   [
-    261.76,
-    263.635,
-    "first"
-   ],
-   [
-    264.185,
-    266.435,
-    "reveal"
-   ],
-   [
-    266.985,
-    269.835,
-    "reveal"
-   ]
-  ]
+  "start": 201.355,
+  "end": 207.11
  },
  {
   "text": "And the top one percent salary? 2 days, 21 hours. A top one-percenter would need 125 years to earn what Mahomes made in one.",
-  "start": 270.285,
-  "end": 281.935,
-  "segs": [
-   [
-    270.285,
-    272.76,
-    "first"
-   ],
-   [
-    273.31,
-    275.66,
-    "reveal"
-   ],
-   [
-    276.21,
-    281.935,
-    "reveal"
-   ]
-  ]
+  "start": 207.61,
+  "end": 216.675
  },
  {
   "text": "Number 14. Max Verstappen, Formula One. 86 million dollars.",
-  "start": 282.385,
-  "end": 290.135,
-  "segs": [
-   [
-    282.385,
-    284.185,
-    "first"
-   ],
-   [
-    284.735,
-    287.285,
-    "reveal"
-   ],
-   [
-    287.835,
-    290.135,
-    "reveal"
-   ]
-  ]
+  "start": 217.175,
+  "end": 222.6
  },
  {
   "text": "A full year of top one percent pay? 2 days, 20 hours. A top one-percenter would need 127 years to earn what Verstappen made in one.",
-  "start": 290.585,
-  "end": 302.485,
-  "segs": [
-   [
-    290.585,
-    293.26,
-    "first"
-   ],
-   [
-    293.81,
-    295.985,
-    "reveal"
-   ],
-   [
-    296.535,
-    302.485,
-    "reveal"
-   ]
-  ]
+  "start": 223.1,
+  "end": 232.385
  },
  {
   "text": "Number 13. Micah Parsons, football. 86 point 4 million dollars.",
-  "start": 302.935,
-  "end": 310.81,
-  "segs": [
-   [
-    302.935,
-    304.76,
-    "first"
-   ],
-   [
-    305.31,
-    307.56,
-    "reveal"
-   ],
-   [
-    308.11,
-    310.81,
-    "reveal"
-   ]
-  ]
+  "start": 232.885,
+  "end": 238.45
  },
  {
   "text": "How long to make that six seventy-five? 2 days, 20 hours. A top one-percenter would need 128 years to earn what Parsons made in one.",
-  "start": 311.26,
-  "end": 323.085,
-  "segs": [
-   [
-    311.26,
-    314.11,
-    "first"
-   ],
-   [
-    314.66,
-    316.835,
-    "reveal"
-   ],
-   [
-    317.385,
-    323.085,
-    "reveal"
-   ]
-  ]
+  "start": 238.95,
+  "end": 248.185
  },
  {
   "text": "Number 12. Kylian Mbapp\u00e9, soccer. 95 million dollars.",
-  "start": 323.535,
-  "end": 330.985,
-  "segs": [
-   [
-    323.535,
-    325.135,
-    "first"
-   ],
-   [
-    325.685,
-    328.06,
-    "reveal"
-   ],
-   [
-    328.61,
-    330.985,
-    "reveal"
-   ]
-  ]
+  "start": 248.685,
+  "end": 253.82
  },
  {
   "text": "Time to earn a top one percent salary? 2 days, 14 hours. A top one-percenter would need 141 years to earn what Mbapp\u00e9 made in one.",
-  "start": 331.435,
-  "end": 343.61,
-  "segs": [
-   [
-    331.435,
-    334.185,
-    "first"
-   ],
-   [
-    334.735,
-    337.06,
-    "reveal"
-   ],
-   [
-    337.61,
-    343.61,
-    "reveal"
-   ]
-  ]
+  "start": 254.32,
+  "end": 263.905
  },
  {
   "text": "Number 11. Giannis Antetokounmpo, basketball. 99 point 2 million dollars.",
-  "start": 344.06,
-  "end": 352.385,
-  "segs": [
-   [
-    344.06,
-    345.76,
-    "first"
-   ],
-   [
-    346.31,
-    349.035,
-    "reveal"
-   ],
-   [
-    349.585,
-    352.385,
-    "reveal"
-   ]
-  ]
+  "start": 264.405,
+  "end": 270.4
  },
  {
   "text": "And the top one percent salary? 2 days, 11 hours. A top one-percenter would need 147 years to earn what Antetokounmpo made in one.",
-  "start": 352.835,
-  "end": 364.985,
-  "segs": [
-   [
-    352.835,
-    355.31,
-    "first"
-   ],
-   [
-    355.86,
-    358.135,
-    "reveal"
-   ],
-   [
-    358.685,
-    364.985,
-    "reveal"
-   ]
-  ]
+  "start": 270.9,
+  "end": 280.445
  },
  {
   "text": "Quick check. Every single athlete left on this list makes at least one hundred million dollars a year.",
-  "start": 365.435,
-  "end": 372.935,
-  "segs": [
-   [
-    365.435,
-    366.785,
-    "first"
-   ],
-   [
-    367.335,
-    372.935,
-    "reveal"
-   ]
-  ]
+  "start": 280.945,
+  "end": 286.825
  },
  {
   "text": "Number 10. Lewis Hamilton, Formula One. 100 million dollars.",
-  "start": 373.385,
-  "end": 380.885,
-  "segs": [
-   [
-    373.385,
-    374.935,
-    "first"
-   ],
-   [
-    375.485,
-    378.035,
-    "reveal"
-   ],
-   [
-    378.585,
-    380.885,
-    "reveal"
-   ]
-  ]
+  "start": 287.325,
+  "end": 292.51
  },
  {
   "text": "A full year of top one percent pay? 2 days, 11 hours. A top one-percenter would need 148 years to match his year. Let that sink in.",
-  "start": 381.335,
-  "end": 394.61,
-  "segs": [
-   [
-    381.335,
-    384.01,
-    "first"
-   ],
-   [
-    384.56,
-    386.835,
-    "reveal"
-   ],
-   [
-    387.385,
-    392.185,
-    "reveal"
-   ],
-   [
-    392.735,
-    394.61,
-    "reveal"
-   ]
-  ]
+  "start": 293.01,
+  "end": 303.11
  },
  {
   "text": "Number 9. Kevin Durant, basketball. 103 point 8 million dollars.",
-  "start": 395.06,
-  "end": 402.985,
-  "segs": [
-   [
-    395.06,
-    396.61,
-    "first"
-   ],
-   [
-    397.16,
-    399.485,
-    "reveal"
-   ],
-   [
-    400.035,
-    402.985,
-    "reveal"
-   ]
-  ]
+  "start": 303.61,
+  "end": 309.225
  },
  {
   "text": "How long to make that six seventy-five? 2 days, 9 hours. A top one-percenter would need 154 years to earn what Durant made in one.",
-  "start": 403.435,
-  "end": 415.11,
-  "segs": [
-   [
-    403.435,
-    406.285,
-    "first"
-   ],
-   [
-    406.835,
-    408.985,
-    "reveal"
-   ],
-   [
-    409.535,
-    415.11,
-    "reveal"
-   ]
-  ]
+  "start": 309.725,
+  "end": 318.85
  },
  {
   "text": "Number 8. Karim Benzema, soccer. 104 million dollars.",
-  "start": 415.56,
-  "end": 422.985,
-  "segs": [
-   [
-    415.56,
-    417.06,
-    "first"
-   ],
-   [
-    417.61,
-    419.935,
-    "reveal"
-   ],
-   [
-    420.485,
-    422.985,
-    "reveal"
-   ]
-  ]
+  "start": 319.35,
+  "end": 324.525
  },
  {
   "text": "One hundred million of it from his club in Saudi Arabia. Time to earn a top one percent salary? 2 days, 8 hours. A top one-percenter would need 154 years to earn what Benzema made in one.",
-  "start": 423.435,
-  "end": 439.31,
-  "segs": [
-   [
-    423.435,
-    427.135,
-    "first"
-   ],
-   [
-    427.685,
-    430.435,
-    "reveal"
-   ],
-   [
-    430.985,
-    433.06,
-    "reveal"
-   ],
-   [
-    433.61,
-    439.31,
-    "reveal"
-   ]
-  ]
+  "start": 325.025,
+  "end": 337.495
  },
  {
   "text": "Number 7. Jon Rahm, golf. 107 million dollars.",
-  "start": 439.76,
-  "end": 446.885,
-  "segs": [
-   [
-    439.76,
-    441.36,
-    "first"
-   ],
-   [
-    441.91,
-    443.735,
-    "reveal"
-   ],
-   [
-    444.285,
-    446.885,
-    "reveal"
-   ]
-  ]
+  "start": 337.995,
+  "end": 342.89
  },
  {
   "text": "Ninety-seven million of it came from playing golf. And the top one percent salary? 2 days, 7 hours. A top one-percenter would need 158 years to earn what Rahm made in one.",
-  "start": 447.335,
-  "end": 462.485,
-  "segs": [
-   [
-    447.335,
-    450.635,
-    "first"
-   ],
-   [
-    451.185,
-    453.66,
-    "reveal"
-   ],
-   [
-    454.21,
-    456.435,
-    "reveal"
-   ],
-   [
-    456.985,
-    462.485,
-    "reveal"
-   ]
-  ]
+  "start": 343.39,
+  "end": 355.08
  },
  {
   "text": "Number 6. Stephen Curry, basketball. 124 point 7 million dollars.",
-  "start": 462.935,
-  "end": 471.135,
-  "segs": [
-   [
-    462.935,
-    464.41,
-    "first"
-   ],
-   [
-    464.96,
-    467.21,
-    "reveal"
-   ],
-   [
-    467.76,
-    471.135,
-    "reveal"
-   ]
-  ]
+  "start": 355.58,
+  "end": 361.535
  },
  {
   "text": "A full year of top one percent pay? 1 day, 23 hours. A top one-percenter would need 185 years to earn what Curry made in one.",
-  "start": 471.585,
-  "end": 483.235,
-  "segs": [
-   [
-    471.585,
-    474.26,
-    "first"
-   ],
-   [
-    474.81,
-    477.185,
-    "reveal"
-   ],
-   [
-    477.735,
-    483.235,
-    "reveal"
-   ]
-  ]
+  "start": 362.035,
+  "end": 371.16
  },
  {
   "text": "Number 5. Shohei Ohtani, baseball. 127 point 6 million dollars.",
-  "start": 483.685,
-  "end": 491.985,
-  "segs": [
-   [
-    483.685,
-    485.26,
-    "first"
-   ],
-   [
-    485.81,
-    488.035,
-    "reveal"
-   ],
-   [
-    488.585,
-    491.985,
-    "reveal"
-   ]
-  ]
+  "start": 371.66,
+  "end": 377.615
  },
  {
   "text": "Only two point six million of that came from baseball. The rest? Sponsors. How long to make that six seventy-five? 1 day, 22 hours. A top one-percenter would need 189 years to earn what Ohtani made in one.",
-  "start": 492.435,
-  "end": 512.175,
-  "segs": [
-   [
-    492.435,
-    495.91,
-    "first"
-   ],
-   [
-    496.33,
-    497.605,
-    "stop"
-   ],
-   [
-    498.025,
-    499.55,
-    "stop"
-   ],
-   [
-    500.1,
-    502.95,
-    "reveal"
-   ],
-   [
-    503.5,
-    505.825,
-    "reveal"
-   ],
-   [
-    506.375,
-    512.175,
-    "reveal"
-   ]
-  ]
+  "start": 378.115,
+  "end": 393.035
  },
  {
   "text": "Number 4. LeBron James, basketball. 137 point 8 million dollars.",
-  "start": 512.625,
-  "end": 521.35,
-  "segs": [
-   [
-    512.625,
-    514.225,
-    "first"
-   ],
-   [
-    514.775,
-    517.275,
-    "reveal"
-   ],
-   [
-    517.825,
-    521.35,
-    "reveal"
-   ]
-  ]
+  "start": 393.535,
+  "end": 399.93
  },
  {
   "text": "Eighty-five million of it came off the court. Time to earn a top one percent salary? 1 day, 18 hours. A top one-percenter would need 204 years to earn what James made in one.",
-  "start": 521.8,
-  "end": 536.45,
-  "segs": [
-   [
-    521.8,
-    524.725,
-    "first"
-   ],
-   [
-    525.275,
-    528.025,
-    "reveal"
-   ],
-   [
-    528.575,
-    530.8,
-    "reveal"
-   ],
-   [
-    531.35,
-    536.45,
-    "reveal"
-   ]
-  ]
+  "start": 400.43,
+  "end": 411.81
  },
  {
   "text": "Number 3. Lionel Messi, soccer. 140 million dollars.",
-  "start": 536.9,
-  "end": 544.4,
-  "segs": [
-   [
-    536.9,
-    538.475,
-    "first"
-   ],
-   [
-    539.025,
-    541.2,
-    "reveal"
-   ],
-   [
-    541.75,
-    544.4,
-    "reveal"
-   ]
-  ]
+  "start": 412.31,
+  "end": 417.525
  },
  {
   "text": "Exactly half from soccer, half from sponsors. And the top one percent salary? 1 day, 18 hours. A top one-percenter would need 207 years to earn what Messi made in one.",
-  "start": 544.85,
-  "end": 559.675,
-  "segs": [
-   [
-    544.85,
-    548.125,
-    "first"
-   ],
-   [
-    548.675,
-    551.15,
-    "reveal"
-   ],
-   [
-    551.7,
-    553.925,
-    "reveal"
-   ],
-   [
-    554.475,
-    559.675,
-    "reveal"
-   ]
-  ]
+  "start": 418.025,
+  "end": 429.595
  },
  {
   "text": "Number 2. Canelo \u00c1lvarez, boxing. 170 million dollars.",
-  "start": 560.125,
-  "end": 567.85,
-  "segs": [
-   [
-    560.125,
-    561.65,
-    "first"
-   ],
-   [
-    562.2,
-    564.625,
-    "reveal"
-   ],
-   [
-    565.175,
-    567.85,
-    "reveal"
-   ]
-  ]
+  "start": 430.095,
+  "end": 435.55
  },
  {
   "text": "A full year of top one percent pay? 1 day, 10 hours. A top one-percenter would need 252 years to earn what Canelo made in one.",
-  "start": 568.3,
-  "end": 579.75,
-  "segs": [
-   [
-    568.3,
-    570.975,
-    "first"
-   ],
-   [
-    571.525,
-    573.575,
-    "reveal"
-   ],
-   [
-    574.125,
-    579.75,
-    "reveal"
-   ]
-  ]
+  "start": 436.05,
+  "end": 444.975
  },
  {
   "text": "Number 1. Cristiano Ronaldo, soccer. 300 million dollars.",
-  "start": 580.2,
-  "end": 587.55,
-  "segs": [
-   [
-    580.2,
-    581.7,
-    "first"
-   ],
-   [
-    582.25,
-    584.675,
-    "reveal"
-   ],
-   [
-    585.225,
-    587.55,
-    "reveal"
-   ]
-  ]
+  "start": 445.475,
+  "end": 450.53
  },
  {
   "text": "Two hundred thirty-five million of it from his club alone. How long to make that six seventy-five? 19 hours, 44 minutes. A top one-percenter would need 444 years to match his year. Let that sink in.",
-  "start": 588.0,
-  "end": 606.05,
-  "segs": [
-   [
-    588.0,
-    591.6,
-    "first"
-   ],
-   [
-    592.15,
-    595.0,
-    "reveal"
-   ],
-   [
-    595.55,
-    598.15,
-    "reveal"
-   ],
-   [
-    598.7,
-    603.625,
-    "reveal"
-   ],
-   [
-    604.175,
-    606.05,
-    "reveal"
-   ]
-  ]
+  "start": 451.03,
+  "end": 465.005
  },
  {
   "text": "So, Ronaldo earns a top one percent salary in about twenty hours. Number twenty-five takes three and a half days.",
-  "start": 606.5,
-  "end": 614.35,
-  "segs": [
-   [
-    606.5,
-    610.775,
-    "first"
-   ],
-   [
-    611.325,
-    614.35,
-    "reveal"
-   ]
-  ]
+  "start": 465.505,
+  "end": 471.715
  },
  {
   "text": "Every single one of them earns a top one percent salary in less than four days. Most top earners need a whole year.",
-  "start": 614.8,
-  "end": 623.15,
-  "segs": [
-   [
-    614.8,
-    620.025,
-    "first"
-   ],
-   [
-    620.575,
-    623.15,
-    "reveal"
-   ]
-  ]
+  "start": 472.215,
+  "end": 478.835
  },
  {
   "text": "If this broke your brain a little, subscribe. I break down famous paychecks every day. Comment who I should do next.",
-  "start": 623.6,
-  "end": 632.8,
-  "segs": [
-   [
-    623.6,
-    626.45,
-    "first"
-   ],
-   [
-    627.0,
-    630.025,
-    "reveal"
-   ],
-   [
-    630.575,
-    632.8,
-    "reveal"
-   ]
-  ]
+  "start": 479.335,
+  "end": 486.05
  }
 ]

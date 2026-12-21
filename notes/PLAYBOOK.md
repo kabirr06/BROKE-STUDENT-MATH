@@ -43,3 +43,5 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 - Weekly (Mondays): skills/yt-retention/SKILL.md on the last 7 days of Shorts; log drop-off seconds + fixes here.
 - Weekly: skills/yt-ideas/outliers.py on 5-10 competitor channels (money/athlete-pay Shorts) for proven topics.
 - Not used (no gain for us): yt-shorts, yt-thumb (our own renderer is better), yt-script/yt-human/yt-hook (our format is set), yt-reply/stats/plan (covered by the daily run).
+
+- Dec 20: long-form lf01 live: https://youtu.be/_iagX-qow0A (public, in playlist, end screen set, A/B title test on). Pinned comment promises NEXT long-form = highest-paid CEOs ranked the same way. Make it.
