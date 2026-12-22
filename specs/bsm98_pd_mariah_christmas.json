@@ -38,59 +38,67 @@
    "text": "$8.5M",
    "color": "#f5c542",
    "label": "song total, 2022 (est.)",
-   "at": 3.5
+   "at": 7.21
   },
   {
    "text": "$3.4M",
    "color": "#5aa9ff",
    "label": "Sony's recording share",
-   "at": 7.0
+   "at": 12.25
   },
   {
    "text": "33 YEARS",
    "color": "#ff6b6b",
    "label": "$3.0M \u00f7 $89,744",
-   "at": 10.5
+   "at": 19.09
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 25.67
+  },
+  {
+   "text": "~$3M",
+   "color": "#ff6b6b",
+   "label": "her cut, 2022 (est.)",
+   "at": 31.483,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 7.21,
    "html": "In 2022 alone, one song from <b>1994</b> paid Mariah Carey about <i>$3 million</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 7.21,
+   "b": 12.25,
    "html": "That year the whole song made about <b>$8.5 million</b> worldwide.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 12.25,
+   "b": 19.09,
    "html": "Sony kept about <b>$3.4M</b> of the recording money. Mariah got <i>$2.7M to $3.3M</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 19.09,
+   "b": 25.67,
    "html": "About $3M for one song = <b>33 years</b> of a typical big-company worker's pay.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 25.67,
+   "b": 32.2333,
    "html": "Best Christmas song ever? <b>Subscribe</b> for more celebrity paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 32.2333,
  "hook": "In 2022 alone, one song from 1994 paid Mariah Carey about $3 million.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

@@ -54,3 +54,7 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 - Dec 21: lf02 CEOs rendered (476s), photo slot for user. Reference formats from user: Forbes top-10 videos (5-6 min, full-screen editorial photos, Ken Burns) and Global Stats bar chart races (no narration, 395K-775K views). Next: pitch bar chart race long-form.
 
 - Dec 21: batch 19 scheduled today: Musk 21s 15:00, Figma/hr 16:30, 200 years 18:00, Ronaldo Xmas 20:30, Cook NYD 22:00 (+ Reese 12:00, Napier 19:00 = 7 today). Compare 48h views vs 2/day days. Studio time field: click, End, Backspace x12, type, Enter (JS value set silently fails -> saved as draft).
+
+- Dec 22: No Chrome tools again: no Studio read, upload, pinning, replies or cross-posts. 2nd run in a row; Kabir must enable Chrome ("Require this computer") or upload by hand.
+- Dec 22: Built bsm98 Mariah Carey Christmas song (~$3M in 2022, Billboard via CNBC), fact-checked (fixed "a year" -> "In 2022 alone", "typical big-company worker"). 30.2s, 3.2MB in run's /home/claude/pending/ (sent to Kabir). Upload sheet posts/bsm98_pd_mariah_christmas.md; target Dec 23 19:00 ET.
+- Dec 22: Skubal Mets $450M already covered (bsm91). Scouted & skipped: F1 Forbes (Dec 9), Daniel Jones release (Nov 20), creators list (Jun) - too old.
