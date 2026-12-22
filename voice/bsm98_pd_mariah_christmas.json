@@ -1,0 +1,19 @@
+{
+ "name": "bsm98_pd_mariah_christmas",
+ "voice": "am_adam",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "In 2022 alone, one Christmas song from 1994... | paid Mariah Carey about three million dollars.",
+  "That year, the whole song made about eight and a half million dollars. | Worldwide.",
+  "Her label kept about three point four million of the recording money. | Mariah got roughly two point seven to three point three.",
+  "That's about three million dollars for one song. | Thirty-three years of pay for a typical worker at a big company.",
+  "Best Christmas song ever? | Subscribe for more celebrity paychecks, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
