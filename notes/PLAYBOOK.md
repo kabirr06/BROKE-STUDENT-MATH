@@ -58,3 +58,7 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 - Dec 22: No Chrome tools again: no Studio read, upload, pinning, replies or cross-posts. 2nd run in a row; Kabir must enable Chrome ("Require this computer") or upload by hand.
 - Dec 22: Built bsm98 Mariah Carey Christmas song (~$3M in 2022, Billboard via CNBC), fact-checked (fixed "a year" -> "In 2022 alone", "typical big-company worker"). 30.2s, 3.2MB in run's /home/claude/pending/ (sent to Kabir). Upload sheet posts/bsm98_pd_mariah_christmas.md; target Dec 23 19:00 ET.
 - Dec 22: Skubal Mets $450M already covered (bsm91). Scouted & skipped: F1 Forbes (Dec 9), Daniel Jones release (Nov 20), creators list (Jun) - too old.
+
+- Dec 23: No Chrome tools a 3rd run in a row: no Studio read, upload, pinning, replies or cross-posts. Stats via Windsor (youtube connector, lags ~3 days): Dec 19 Clark 893 (+1 sub); Dec 20 Ohtani 148, Clark 117, all others <50. Nothing >1,000 since Clark.
+- Dec 23: Built bsm99 Kane Parsons (Backrooms) reported $20M A24 deal (Puck, Dec 4) - no fresher big story (Christmas lull). Fact-check fixed: "$400.4M" -> ~$400M, "pays him" -> "reported deal", "$18K a day" -> average, sequel $30M "not final". 29.3s, 3.2MB in /home/claude/pending/. Sheet posts/bsm99_pd_kane_parsons_a24.md; target Dec 24 19:00 ET.
+- Dec 23: Scouted & skipped: Taylor Swift $202M Forbes (~Dec 9, keep as backup), Serena (done), Skubal (done), Bichette/Tucker (Jan 2026).

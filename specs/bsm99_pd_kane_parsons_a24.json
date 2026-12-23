@@ -38,59 +38,67 @@
    "text": "40x",
    "color": "#f5c542",
    "label": "~$400M \u00f7 ~$10M budget",
-   "at": 3.5
+   "at": 6.97
   },
   {
    "text": "$18K/DAY",
    "color": "#ffd60a",
    "label": "$20M \u00f7 3 yrs \u00f7 365",
-   "at": 7.0
+   "at": 12.42
   },
   {
    "text": "+$30M",
    "color": "#5aa9ff",
    "label": "sequel fee, not final",
-   "at": 10.5
+   "at": 17.46
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 23.47
+  },
+  {
+   "text": "$20M",
+   "color": "#ff6b6b",
+   "label": "3-yr deal value (reported)",
+   "at": 28.583,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.97,
    "html": "He started <b>The Backrooms</b> on YouTube at 16. Now he reportedly has a <i>$20M</i> A24 deal.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.97,
+   "b": 12.42,
    "html": "His movie cost about <b>$10M</b> to make. It made about <i>$400 million</i> worldwide.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 12.42,
+   "b": 17.46,
    "html": "$20M over 3 years averages about <b>$18K a day</b>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 17.46,
+   "b": 23.47,
    "html": "Directing the sequel could reportedly pay him <i>$30M</i> more.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 23.47,
+   "b": 29.3333,
    "html": "Could you do it? <b>Subscribe</b> for more famous paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 29.3333,
  "hook": "He started The Backrooms on YouTube at 16. Now he reportedly has a $20M A24 deal.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }
