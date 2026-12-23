@@ -2,8 +2,8 @@
 Slot: Dec 24 2026 19:00 ET (Dec 24 12:00 Messi already scheduled; bsm98 Mariah also still pending, target ASAP before Dec 25)
 Playlist: Paycheck Decoded: what famous people really make
 Not made for kids. Altered content: No.
-## Title (50 chars)
-He Made Backrooms at 16. Now a $20M A24 Deal #shorts
+## Title (52 chars)
+Kane Parsons: Backrooms at 16, $20M A24 Deal #shorts
 ## Description
 Kane Parsons started The Backrooms on YouTube at 16. Now he reportedly has a $20 million, 3-year first-look deal with A24. Paycheck Decoded No. 40.
 
