@@ -65,3 +65,7 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 
 - Dec 23 (chat): rebuilt+uploaded bsm98 Mariah (YT 21:30 Dec 23) and bsm99 Kane (YT Dec 24 19:00); cross-posted both + Serena, Skubal, Bueckers to TikTok + IG. Stats: YT 28d 4.1K, 48h 1,034, 28 subs; Ronaldo Xmas 676 (No.2 ever), Cook 259; Napier/Figma 0 on YT (7-in-a-day split); long-form 4 views. TT ~540 total, IG ~885 total. Level ~72. TikTok: always screenshot after Post and click "Post now" by coordinate, then verify the post list (2 silent failures).
 - TODO: Short that points to the long-form (Ronaldo 19h44m clip + "full ranking on the channel").
+- Dec 24: No Chrome tools (4th cloud run): no Studio read, upload, pinning, replies or cross-posts. Windsor (lags ~3 days, last day Dec 21): Ronaldo Xmas 658, Cook 260, 200 years 21; nothing >1,000 since Clark.
+- Dec 24: Built bsm100 Wembanyama Christmas (Spurs at Knicks 12:00 ET Dec 25): $16.9M salary, ~$206K/game, reported $252M ext., ~$50M less only IF Rose-rule eligible. Fact-check made the $50M conditional + "reported". 32.6s, 3.1MB in /home/claude/pending/. Sheet posts/bsm100_pd_wemby_christmas.md; target Dec 25 10:00 ET.
+- Dec 24: Font renders "÷" like "+": write "/" in footers. Scouted & skipped: MrBeast Forbes-style list (Nov 30, done), Curry $203.6M (Oct, done), Makar (Dec 15).
+

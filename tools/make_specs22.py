@@ -20,7 +20,7 @@ S = [
    'Reports say a bigger max could have paid about three hundred million, | if he hit award goals. | He passed on it. | Maybe fifty million less.',
    dict(text='-$50M?', color=R, label='if eligible (est.)')),
   end('Smart or crazy?', 'more famous paychecks')],
-  "2026-27 salary $16,868,246 (Hoops Rumors, Spotrac); per game = ÷82. reported 5-yr $252M extension from 2027-28; ~$303M possible at 30% max if he met Rose-rule criteria (ESPN, CBS, NBC Sports). " + NA),
+  "Salary $16,868,246 (Hoops Rumors, Spotrac) / 82 games. Reported 5-yr $252M deal from 2027-28; ~$303M at 30% max only if Rose-rule eligible (ESPN, CBS, NBC). Before tax. Not affiliated. Not financial advice."),
 ]
 if __name__ == '__main__':
     for i, (n, items, foot) in enumerate(S):

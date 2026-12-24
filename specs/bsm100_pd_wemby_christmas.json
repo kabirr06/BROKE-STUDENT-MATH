@@ -38,69 +38,79 @@
    "text": "$206K",
    "color": "#ff6b6b",
    "label": "per game, pre-tax",
-   "at": 3.5
+   "at": 6.865
   },
   {
    "text": "$252M",
    "color": "#5aa9ff",
    "label": "5-yr extension",
-   "at": 7.0
+   "at": 14.45
   },
   {
    "text": "-$50M?",
    "color": "#ff6b6b",
    "label": "if eligible (est.)",
-   "at": 10.5
+   "at": 20.62
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 29.64
+  },
+  {
+   "text": "$16.9M",
+   "color": "#f5c542",
+   "label": "rookie deal, last year",
+   "at": 35.017,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.865,
    "html": "<b>Wembanyama</b> plays the Knicks on <i>Christmas</i>. His salary this season: $16.9M.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.865,
+   "b": 14.45,
    "html": "That's about <b>$205,700 a game</b>. One game = <i>~5 years</i> of a $20/hr job.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 14.45,
+   "b": 20.62,
    "html": "Next season his reported new deal starts: <b>$252M</b> over 5 years.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 20.62,
+   "b": 29.64,
    "html": "With big awards, a bigger max could pay <i>~$303M</i>. He passed: <b>maybe $50M less</b>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 29.64,
+   "b": 35.7667,
    "html": "Smart or crazy? <b>Subscribe</b> for more famous paychecks.",
    "size": 52,
    "hit": false
   }
  ],
- "foot": "2026-27 salary $16,868,246 (Hoops Rumors, Spotrac); per game = \u00f782. reported 5-yr $252M extension from 2027-28; ~$303M possible at 30% max if he met Rose-rule criteria (ESPN, CBS, NBC Sports). Not affiliated with any player, team or league. Before tax. Not financial advice.",
+ "foot": "Salary $16,868,246 (Hoops Rumors, Spotrac) / 82 games. Reported 5-yr $252M deal from 2027-28; ~$303M at 30% max only if Rose-rule eligible (ESPN, CBS, NBC). Before tax. Not affiliated. Not financial advice.",
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 35.7667,
  "hook": "Wembanyama plays the Knicks on Christmas. His salary this season: $16.9M.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

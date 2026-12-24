@@ -2,111 +2,26 @@
  {
   "text": "Victor Wembanyama plays the Knicks on Christmas Day. His salary this season? Sixteen point nine million.",
   "start": 0.0,
-  "end": 8.92,
-  "segs": [
-   [
-    0.0,
-    3.475,
-    "first"
-   ],
-   [
-    4.095,
-    6.145,
-    "reveal"
-   ],
-   [
-    6.595,
-    8.92,
-    "stop"
-   ]
-  ]
+  "end": 6.365
  },
  {
   "text": "That's about two hundred five thousand dollars a game. One game... is about five years of a twenty dollar an hour job.",
-  "start": 9.42,
-  "end": 19.11,
-  "segs": [
-   [
-    9.42,
-    12.795,
-    "first"
-   ],
-   [
-    13.415,
-    14.915,
-    "reveal"
-   ],
-   [
-    15.535,
-    19.11,
-    "reveal"
-   ]
-  ]
+  "start": 6.865,
+  "end": 13.95
  },
  {
   "text": "Next season, his new deal kicks in. A reported two hundred fifty-two million, over five years.",
-  "start": 19.61,
-  "end": 26.98,
-  "segs": [
-   [
-    19.61,
-    22.31,
-    "first"
-   ],
-   [
-    22.93,
-    26.98,
-    "reveal"
-   ]
-  ]
+  "start": 14.45,
+  "end": 20.12
  },
  {
   "text": "Reports say a bigger max could have paid about three hundred million, if he hit award goals. He passed on it. Maybe fifty million less.",
-  "start": 27.48,
-  "end": 39.215,
-  "segs": [
-   [
-    27.48,
-    31.43,
-    "first"
-   ],
-   [
-    32.05,
-    34.1,
-    "reveal"
-   ],
-   [
-    34.72,
-    36.42,
-    "reveal"
-   ],
-   [
-    37.04,
-    39.215,
-    "reveal"
-   ]
-  ]
+  "start": 20.62,
+  "end": 29.14
  },
  {
   "text": "Smart or crazy? Subscribe for more famous paychecks, and comment who I should do next.",
-  "start": 39.715,
-  "end": 47.755,
-  "segs": [
-   [
-    39.715,
-    41.565,
-    "first"
-   ],
-   [
-    42.185,
-    44.785,
-    "reveal"
-   ],
-   [
-    45.405,
-    47.755,
-    "reveal"
-   ]
-  ]
+  "start": 29.64,
+  "end": 35.335
  }
 ]
