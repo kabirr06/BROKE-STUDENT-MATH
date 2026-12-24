@@ -1,0 +1,106 @@
+{
+ "name": "bsm100_pd_wemby_christmas",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #41",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 43
+ },
+ "states": [
+  {
+   "text": "$16.9M",
+   "color": "#f5c542",
+   "label": "rookie deal, last year",
+   "at": 0.0
+  },
+  {
+   "text": "$206K",
+   "color": "#ff6b6b",
+   "label": "per game, pre-tax",
+   "at": 3.5
+  },
+  {
+   "text": "$252M",
+   "color": "#5aa9ff",
+   "label": "5-yr extension",
+   "at": 7.0
+  },
+  {
+   "text": "-$50M?",
+   "color": "#ff6b6b",
+   "label": "if eligible (est.)",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>Wembanyama</b> plays the Knicks on <i>Christmas</i>. His salary this season: $16.9M.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "That's about <b>$205,700 a game</b>. One game = <i>~5 years</i> of a $20/hr job.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "Next season his reported new deal starts: <b>$252M</b> over 5 years.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "With big awards, a bigger max could pay <i>~$303M</i>. He passed: <b>maybe $50M less</b>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Smart or crazy? <b>Subscribe</b> for more famous paychecks.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "2026-27 salary $16,868,246 (Hoops Rumors, Spotrac); per game = \u00f782. reported 5-yr $252M extension from 2027-28; ~$303M possible at 30% max if he met Rose-rule criteria (ESPN, CBS, NBC Sports). Not affiliated with any player, team or league. Before tax. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Wembanyama plays the Knicks on Christmas. His salary this season: $16.9M.",
+ "palette": "black-gold"
+}

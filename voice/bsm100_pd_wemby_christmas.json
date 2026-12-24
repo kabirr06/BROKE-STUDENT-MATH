@@ -1,0 +1,19 @@
+{
+ "name": "bsm100_pd_wemby_christmas",
+ "voice": "am_adam",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Victor Wembanyama plays the Knicks on Christmas Day. | His salary this season? Sixteen point nine million.",
+  "That's about two hundred five thousand dollars a game. | One game... | is about five years of a twenty dollar an hour job.",
+  "Next season, his new deal kicks in. | A reported two hundred fifty-two million, over five years.",
+  "Reports say a bigger max could have paid about three hundred million, | if he hit award goals. | He passed on it. | Maybe fifty million less.",
+  "Smart or crazy? | Subscribe for more famous paychecks, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
