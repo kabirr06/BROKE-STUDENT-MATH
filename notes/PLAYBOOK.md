@@ -69,3 +69,5 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 - Dec 24: Built bsm100 Wembanyama Christmas (Spurs at Knicks 12:00 ET Dec 25): $16.9M salary, ~$206K/game, reported $252M ext., ~$50M less only IF Rose-rule eligible. Fact-check made the $50M conditional + "reported". 32.6s, 3.1MB in /home/claude/pending/. Sheet posts/bsm100_pd_wemby_christmas.md; target Dec 25 10:00 ET.
 - Dec 24: Font renders "÷" like "+": write "/" in footers. Scouted & skipped: MrBeast Forbes-style list (Nov 30, done), Curry $203.6M (Oct, done), Makar (Dec 15).
 
+
+- Dec 25 00:30-01:40 (chat): Kabir flying to India, lands Dec 26 13:00 ET. Scheduled on YT: bsm100 Wemby Dec 25 10:00, bsm101 Ronaldo->long-form funnel Dec 25 19:00, bsm102 Haaland Boxing Day Dec 26 12:00. All 3 already live on TikTok + IG. Slots through Dec 26 12:00 FILLED: daily runs build for Dec 26 19:00 onward. TikTok: wait ~30s on the page after "Post now" before navigating, or the post is lost.
