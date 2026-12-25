@@ -1,0 +1,19 @@
+{
+ "name": "bsm102_pd_haaland_boxing_day",
+ "voice": "am_adam",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "On Boxing Day, Erling Haaland makes about two hundred nineteen thousand dollars.",
+  "He made eighty million dollars in a year. | Salary, plus sponsors.",
+  "That's about nine thousand dollars an hour. | Even while he sleeps.",
+  "A typical worker's whole year of pay? | He makes it in under ten hours.",
+  "Who should I do next? | Subscribe for more athlete paychecks, | and comment a name."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
