@@ -71,3 +71,6 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 
 
 - Dec 25 00:30-01:40 (chat): Kabir flying to India, lands Dec 26 13:00 ET. Scheduled on YT: bsm100 Wemby Dec 25 10:00, bsm101 Ronaldo->long-form funnel Dec 25 19:00, bsm102 Haaland Boxing Day Dec 26 12:00. All 3 already live on TikTok + IG. Slots through Dec 26 12:00 FILLED: daily runs build for Dec 26 19:00 onward. TikTok: wait ~30s on the page after "Post now" before navigating, or the post is lost.
+- Dec 25: No Chrome tools (5th cloud run): no Studio read, upload, pinning, replies or cross-posts. Windsor (last day Dec 22): Serena 22, Skubal 16, Cook 10; nothing >100 on Dec 22, nothing >1,000 since Clark.
+- Dec 25: Built bsm103 Karl-Anthony Towns (reported 4-yr $220M Knicks ext., Dec 24; $55M avg, $6,279/h, 14.3 h for S&P 500 median $89,744, $50M+ under max). Fact-check fixed "typical worker" -> S&P 500 worker, spoken rounding, deal credit. 32.6s, 3.3MB in /home/claude/pending/. Sheet posts/bsm103_pd_towns_220m.md; target Dec 26 19:00 ET.
+- Dec 25: Voice Action failed once on a 503 during setup; re-running the failed job fixed it. Footer up to ~226 chars fits (3 lines).
