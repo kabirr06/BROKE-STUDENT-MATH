@@ -1,0 +1,19 @@
+{
+ "name": "bsm103_pd_towns_220m",
+ "voice": "am_adam",
+ "tone": [
+  "warm",
+  "story"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Karl-Anthony Towns just agreed to two hundred twenty million dollars. | He could have asked for fifty million more.",
+  "That's fifty-five million dollars a year, on average. | About sixty-three hundred dollars an hour, every hour.",
+  "A typical big-company worker's whole year of pay? | He makes it in about fourteen hours.",
+  "His max was reported at up to two hundred seventy-two million. | Why take less? | Reports say the Knicks want room to pay Jalen Brunson.",
+  "Who should I do next? | Subscribe for more athlete paychecks, | and comment a name."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

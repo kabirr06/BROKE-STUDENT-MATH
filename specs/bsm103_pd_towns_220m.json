@@ -1,0 +1,106 @@
+{
+ "name": "bsm103_pd_towns_220m",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #44",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 35
+ },
+ "states": [
+  {
+   "text": "$220M",
+   "color": "#ff6b6b",
+   "label": "4-year Knicks extension",
+   "at": 0.0
+  },
+  {
+   "text": "$6,279/HR",
+   "color": "#f5c542",
+   "label": "$55M / 8,760 hrs",
+   "at": 3.5
+  },
+  {
+   "text": "14.3 HRS",
+   "color": "#5aa9ff",
+   "label": "to earn $89,744",
+   "at": 7.0
+  },
+  {
+   "text": "$50M+",
+   "color": "#ff6b6b",
+   "label": "less than his max",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "Karl-Anthony Towns just agreed to <b>$220 million</b>. He could have asked for <i>$50M more</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "That's <b>$55M a year</b> on average. About <i>$6,279 an hour</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "A typical S&P 500 worker's <b>whole year</b> ($89,744)? He makes it in about <i>14 hours</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "His max was reported at up to <b>$272M</b>. Why take less? Reports say <i>Brunson</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Who should I do next? <b>Subscribe</b> for more athlete paychecks.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Reported 4-yr $220M deal (Yahoo Sports, Reuters/FLM, Dec 24 2026); $55M avg/yr / 8,760 h (24/7). S&P 500 median worker $89,744 (AP/Equilar, 2025 pay). Max reported $272M-$276M. Before tax. Not affiliated. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Karl-Anthony Towns just agreed to $220 million. He could have asked for $50M more.",
+ "palette": "black-gold"
+}
