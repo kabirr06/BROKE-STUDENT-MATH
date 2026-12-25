@@ -38,59 +38,67 @@
    "text": "$80M",
    "color": "#f5c542",
    "label": "Forbes 2026",
-   "at": 3.5
+   "at": 4.745
   },
   {
    "text": "$9,132/HR",
    "color": "#5aa9ff",
    "label": "$80M / 8,760 hrs",
-   "at": 7.0
+   "at": 9.025
   },
   {
    "text": "9.8 HRS",
    "color": "#ff6b6b",
    "label": "to earn $89,744",
-   "at": 10.5
+   "at": 13.335
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 17.775
+  },
+  {
+   "text": "$219,178",
+   "color": "#ff6b6b",
+   "label": "one day of his pay",
+   "at": 22.717,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 4.745,
    "html": "On <b>Boxing Day</b>, Erling Haaland makes about <i>$219,178</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 4.745,
+   "b": 9.025,
    "html": "He made <b>$80 million</b> in a year. Salary plus sponsors.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 9.025,
+   "b": 13.335,
    "html": "That's about <b>$9,132 an hour</b>. Even while he sleeps.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 13.335,
+   "b": 17.775,
    "html": "A typical worker's <b>whole year</b> ($89,744)? He makes it in <i>under 10 hours</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 17.775,
+   "b": 23.4667,
    "html": "Who should I do next? <b>Subscribe</b> for more athlete paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 23.4667,
  "hook": "On Boxing Day, Erling Haaland makes about $219,178.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

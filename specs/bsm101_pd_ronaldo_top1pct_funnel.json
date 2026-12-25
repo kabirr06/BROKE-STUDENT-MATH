@@ -38,59 +38,67 @@
    "text": "$675,602",
    "color": "#f5c542",
    "label": "top 1% cutoff (IRS)",
-   "at": 3.5
+   "at": 6.97
   },
   {
    "text": "$34,247/HR",
    "color": "#5aa9ff",
    "label": "$300M / 8,760 hrs",
-   "at": 7.0
+   "at": 12.585
   },
   {
    "text": "< 4 DAYS",
    "color": "#ff6b6b",
    "label": "all top 25",
-   "at": 10.5
+   "at": 18.195
   },
   {
    "text": "ALL 25",
    "color": "#3ddc97",
    "label": "full video on the channel",
-   "at": 14.0
+   "at": 22.35
+  },
+  {
+   "text": "19H 44M",
+   "color": "#ff6b6b",
+   "label": "to earn $675,602",
+   "at": 27.85,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.97,
    "html": "A <b>top 1%</b> earner needs a whole year. Ronaldo needs <i>19 hours</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.97,
+   "b": 12.585,
    "html": "The IRS line for the top 1%: <b>$675,602</b> a year.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 12.585,
+   "b": 18.195,
    "html": "Ronaldo made <b>$300 million</b>. About <i>$34,247 an hour</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 18.195,
+   "b": 22.35,
    "html": "All <b>25</b> of the highest-paid athletes do it in <i>under 4 days</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 22.35,
+   "b": 28.6,
    "html": "Full ranking of all 25 is on my channel. <b>Subscribe</b> for more.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 28.6,
  "hook": "A top 1% earner needs a whole year. Ronaldo needs 19 hours.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }
