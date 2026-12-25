@@ -458,5 +458,13 @@
  {
   "name": "bsm100_pd_wemby_christmas",
   "voice": "am_adam"
+ },
+ {
+  "name": "bsm101_pd_ronaldo_top1pct_funnel",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm102_pd_haaland_boxing_day",
+  "voice": "am_adam"
  }
 ]

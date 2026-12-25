@@ -1,0 +1,87 @@
+[
+ {
+  "text": "On Boxing Day, Erling Haaland makes about two hundred nineteen thousand dollars.",
+  "start": 0.0,
+  "end": 5.2,
+  "segs": [
+   [
+    0.0,
+    5.2,
+    "first"
+   ]
+  ]
+ },
+ {
+  "text": "He made eighty million dollars in a year. Salary, plus sponsors.",
+  "start": 5.7,
+  "end": 11.145,
+  "segs": [
+   [
+    5.7,
+    8.45,
+    "first"
+   ],
+   [
+    9.07,
+    11.145,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "That's about nine thousand dollars an hour. Even while he sleeps.",
+  "start": 11.645,
+  "end": 17.165,
+  "segs": [
+   [
+    11.645,
+    14.62,
+    "first"
+   ],
+   [
+    15.24,
+    17.165,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "A typical worker's whole year of pay? He makes it in under ten hours.",
+  "start": 17.665,
+  "end": 23.26,
+  "segs": [
+   [
+    17.665,
+    20.215,
+    "first"
+   ],
+   [
+    20.835,
+    23.26,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "Who should I do next? Subscribe for more athlete paychecks, and comment a name.",
+  "start": 23.76,
+  "end": 31.45,
+  "segs": [
+   [
+    23.76,
+    25.635,
+    "first"
+   ],
+   [
+    26.255,
+    28.98,
+    "reveal"
+   ],
+   [
+    29.6,
+    31.45,
+    "reveal"
+   ]
+  ]
+ }
+]
