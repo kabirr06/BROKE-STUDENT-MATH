@@ -38,59 +38,67 @@
    "text": "$50M",
    "color": "#f5c542",
    "label": "per film, on average",
-   "at": 3.5
+   "at": 6.825
   },
   {
    "text": "1,114 YRS",
    "color": "#5aa9ff",
    "label": "at $89,744 a year",
-   "at": 7.0
+   "at": 13.365
   },
   {
    "text": "$365M",
    "color": "#3ddc97",
    "label": "US+Canada opening weekend",
-   "at": 10.5
+   "at": 21.37
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 28.615
+  },
+  {
+   "text": "$100M+",
+   "color": "#ff6b6b",
+   "label": "reported, for 2 films",
+   "at": 33.517,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.825,
    "html": "Robert Downey Jr. is reportedly getting <b>$100 million+</b> to play <i>Doctor Doom</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.825,
+   "b": 13.365,
    "html": "That reportedly covers <b>two movies</b>: Doomsday and Secret Wars. About <i>$50M each</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 13.365,
+   "b": 21.37,
    "html": "A typical S&P 500 worker makes <b>$89,744</b> a year. To earn $100M? <i>1,114 years</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 21.37,
+   "b": 28.615,
    "html": "Worth it? Doomsday opened to <b>$365M</b> in the US & Canada in <i>3 days</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 28.615,
+   "b": 34.2667,
    "html": "Who should I do next? <b>Subscribe</b> for more famous paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 34.2667,
  "hook": "Robert Downey Jr. is reportedly getting $100 million+ to play Doctor Doom.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }
