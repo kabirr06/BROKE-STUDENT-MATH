@@ -79,3 +79,4 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 - Dec 26: Encode used: 2-pass libx264 700k veryfast + aac 96k, faststart (enc.sh pattern). Scouted & skipped: Kim Joo-won KBO (not US-known), Towns (done).
 
 - Dec 26 (chat, Kabir in India, browser in IST): bsm103 Towns scheduled YT 27 Dec 05:30 IST = Dec 26 19:00 ET; posted IG. TikTok is BLOCKED in India (error page) -> no TikTok posts while Kabir is there. Studio schedule picker uses browser time zone (now GMT+0530): convert ET slots (12:00 ET = 22:30 IST, 19:00 ET = 05:30 IST next day). YT 48h views 253 (holiday dip); Wemby 45-52, Ronaldo funnel 27, Messi 78. IG ~60-137 per reel.
+- Dec 26 (chat): bsm104 Downey scheduled YT 27 Dec 22:30 IST = Dec 27 12:00 ET; posted IG. TikTok pending for 103/104 (India block).
