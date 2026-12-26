@@ -1,0 +1,19 @@
+{
+ "name": "bsm104_pd_downey_doom",
+ "voice": "am_adam",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Robert Downey Jr. is reportedly getting over one hundred million dollars | to play Doctor Doom.",
+  "That reportedly covers two movies, Doomsday and Secret Wars. | So about fifty million dollars each.",
+  "A typical big-company worker makes about ninety thousand a year. | To earn a hundred million? | Over eleven hundred years.",
+  "Worth it for Marvel? | Doomsday opened to three hundred sixty-five million in North America, | in three days.",
+  "Who should I do next? | Subscribe for more famous paychecks, | and comment a name."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
