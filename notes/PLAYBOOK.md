@@ -5,6 +5,8 @@ Goal by Jan 31 2027: 3+ Shorts >10K views, 300-500 subs, 100K+ monthly views. Ne
 - No bought views/subs, sub4sub, reuploaded clips, misleading titles, impersonation, real people's photos.
 - Not made for kids; AI/altered-content = No (voice is TTS, disclosed in description); description footer:
   "Education and entertainment only. Narrated with a computer-generated voice. Animation is original and made for this channel."
+- POSTING TIMES (Kabir, Dec 27): YouTube slots are 12:00 ET and 20:00 ET (audience 67% US; 12:00 ET = 9am PT / 5pm UK / 10:30pm IST, 20:00 ET = US prime time coast to coast). Studio schedules in the BROWSER's time zone: while Kabir is in India (GMT+5:30) enter 22:30 IST same day and 06:30 IST next day.
+- TIKTOK CATCH-UP (Kabir, Dec 27): TikTok is blocked in India; Kabir is back Jan 21. Every Short posted to YT/IG meanwhile goes on the backlog list notes/tiktok_backlog.md (name, file, caption, YT views). From Jan 21: TikTok 4/day (2 new + 2 backlog) until clear; skip expired holiday/date-bound ones; post backlog in order of YT+IG views. Then back to 2/day.
 - CROSS-POST EVERY SHORT (Kabir, Dec 21): every Short that goes on YouTube also goes on TikTok (@br0kestudentmath) and Instagram (@brokestudentmath) the same day, same caption facts + sources. Needs Chrome; a run without Chrome must flag the Shorts it could not cross-post.
 - Max 2 public Shorts/day (Kabir overrode to 7 on Dec 21); famous-paycheck format only (generic tips set Private Dec 20).
 ## Format that works (data): Clark 894 views vs 3-20 for tips

@@ -1,0 +1,5 @@
+# TikTok backlog (TikTok blocked in India Dec 26 - Jan 20). Post from Jan 21, 2/day on top of the 2 new, best first.
+| Short | File (re-render from specs/ if missing) | Caption source | Holiday-bound? |
+|---|---|---|---|
+| bsm103 Towns $220M | specs/bsm103_pd_towns_220m.json | posts/bsm103_pd_towns_220m.md | no |
+| bsm104 Downey Doom $100M | specs/bsm104_pd_downey_doom.json | posts/bsm104_pd_downey_doom.md | no |
