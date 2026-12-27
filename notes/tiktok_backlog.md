@@ -4,3 +4,4 @@
 | bsm103 Towns $220M | specs/bsm103_pd_towns_220m.json | posts/bsm103_pd_towns_220m.md | no |
 | bsm104 Downey Doom $100M | specs/bsm104_pd_downey_doom.json | posts/bsm104_pd_downey_doom.md | no |
 | bsm105 Jeremiah Smith NIL vs NFL | specs/bsm105_pd_jeremiah_smith.json | posts/bsm105_pd_jeremiah_smith.md | no (until Jan 2027 draft decision) |
+| bsm105 Jeremiah Smith NIL vs NFL | specs/bsm105_pd_jeremiah_smith.json | posts/bsm105_pd_jeremiah_smith.md | no |
