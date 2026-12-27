@@ -38,59 +38,67 @@
    "text": "STAY?",
    "color": "#ffd60a",
    "label": "reported, no figure yet",
-   "at": 3.5
+   "at": 4.98
   },
   {
    "text": "$54.6M",
    "color": "#3ddc97",
    "label": "2026 No. 2 pick, 4 years",
-   "at": 7.0
+   "at": 10.5
   },
   {
    "text": "2.7X",
    "color": "#ff6b6b",
    "label": "per year vs NIL value",
-   "at": 10.5
+   "at": 17.46
   },
   {
    "text": "STAY/GO?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 23.48
+  },
+  {
+   "text": "$5M",
+   "color": "#f5c542",
+   "label": "On3 NIL valuation",
+   "at": 28.383,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 4.98,
    "html": "Heisman winner <b>Jeremiah Smith</b> has an NIL value of <i>$5 million</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 4.98,
+   "b": 10.5,
    "html": "Ohio State backers are reportedly exploring a package to <b>keep him</b> one more year.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 10.5,
+   "b": 17.46,
    "html": "ESPN's Field Yates mocks him at <b>No. 2</b>. The 2026 No. 2 pick got <i>$54.6M</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 17.46,
+   "b": 23.48,
    "html": "That averages <b>$13.65M a year</b>. About <i>2.7x</i> his NIL value.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 23.48,
+   "b": 29.1333,
    "html": "Stay or go? <b>Subscribe</b> for more famous paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 29.1333,
  "hook": "Heisman winner Jeremiah Smith has an NIL value of $5 million.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

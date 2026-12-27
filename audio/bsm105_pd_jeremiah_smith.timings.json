@@ -2,91 +2,26 @@
  {
   "text": "Heisman winner Jeremiah Smith has an NIL value of five million dollars.",
   "start": 0.0,
-  "end": 6.245,
-  "segs": [
-   [
-    0.0,
-    3.625,
-    "first"
-   ],
-   [
-    4.245,
-    6.245,
-    "reveal"
-   ]
-  ]
+  "end": 4.48
  },
  {
   "text": "And Ohio State backers are reportedly exploring a package to keep him one more year.",
-  "start": 6.745,
-  "end": 13.415,
-  "segs": [
-   [
-    6.745,
-    10.645,
-    "first"
-   ],
-   [
-    11.265,
-    13.415,
-    "reveal"
-   ]
-  ]
+  "start": 4.98,
+  "end": 10.0
  },
  {
   "text": "But ESPN's Field Yates mocks him at number two. Last April's number two pick got fifty-four point six million.",
-  "start": 13.915,
-  "end": 22.16,
-  "segs": [
-   [
-    13.915,
-    17.29,
-    "first"
-   ],
-   [
-    17.91,
-    22.16,
-    "reveal"
-   ]
-  ]
+  "start": 10.5,
+  "end": 16.96
  },
  {
   "text": "That averages about thirteen point seven million a year. Nearly two point seven times his NIL value.",
-  "start": 22.66,
-  "end": 29.98,
-  "segs": [
-   [
-    22.66,
-    26.16,
-    "first"
-   ],
-   [
-    26.78,
-    29.98,
-    "reveal"
-   ]
-  ]
+  "start": 17.46,
+  "end": 22.98
  },
  {
   "text": "Would you stay, or go? Subscribe for more famous paychecks, and comment a name.",
-  "start": 30.48,
-  "end": 38.095,
-  "segs": [
-   [
-    30.48,
-    32.405,
-    "first"
-   ],
-   [
-    33.025,
-    35.625,
-    "reveal"
-   ],
-   [
-    36.245,
-    38.095,
-    "reveal"
-   ]
-  ]
+  "start": 23.48,
+  "end": 28.715
  }
 ]
