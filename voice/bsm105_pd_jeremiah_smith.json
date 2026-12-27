@@ -1,0 +1,19 @@
+{
+ "name": "bsm105_pd_jeremiah_smith",
+ "voice": "am_adam",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Heisman winner Jeremiah Smith has an NIL value of | five million dollars.",
+  "And Ohio State backers are reportedly exploring a package | to keep him one more year.",
+  "But ESPN's Field Yates mocks him at number two. | Last April's number two pick got fifty-four point six million.",
+  "That averages about thirteen point seven million a year. | Nearly two point seven times his NIL value.",
+  "Would you stay, or go? | Subscribe for more famous paychecks, | and comment a name."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
