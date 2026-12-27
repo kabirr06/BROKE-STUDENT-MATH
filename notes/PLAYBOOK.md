@@ -82,3 +82,7 @@ Income reality: ad revenue on Shorts is small; the NYC-income path is long-form 
 
 - Dec 26 (chat, Kabir in India, browser in IST): bsm103 Towns scheduled YT 27 Dec 05:30 IST = Dec 26 19:00 ET; posted IG. TikTok is BLOCKED in India (error page) -> no TikTok posts while Kabir is there. Studio schedule picker uses browser time zone (now GMT+0530): convert ET slots (12:00 ET = 22:30 IST, 19:00 ET = 05:30 IST next day). YT 48h views 253 (holiday dip); Wemby 45-52, Ronaldo funnel 27, Messi 78. IG ~60-137 per reel.
 - Dec 26 (chat): bsm104 Downey scheduled YT 27 Dec 22:30 IST = Dec 27 12:00 ET; posted IG. TikTok pending for 103/104 (India block).
+
+- Dec 27: No Chrome tools (7th cloud run): no Studio read, upload, pinning, replies or cross-posts. Windsor (last day Dec 24): Messi 57, Bueckers 26, Kane 8, Mariah 6; nothing >100 since Dec 21 (Ronaldo 658, Cook 260), nothing >1,000 since Clark.
+- Dec 27: Christmas news lull (no big pay story <72h). Built bsm105 Jeremiah Smith (Heisman, On3 NIL $5M; OSU backers exploring a package, Dec 19) vs 2026 No. 2 pick Bailey 4y $54.6M (~$13.65M/yr, 2.7x). Fact-check fixed "building"->"exploring", "this year's"->2026, "almost 3x"->2.7x. 29.1s, 3.0MB in /home/claude/pending/. Sheet posts/bsm105_pd_jeremiah_smith.md; target Dec 27 20:00 ET (06:30 IST Dec 28).
+- Dec 27: Scouted & skipped: Taylor Swift $202M (Forbes 2025 list, recirculated), Rogan $82M (Jul), Chalamet Dune 3 $15M (unsourced), Neymar Santos ext. (no salary), NFL Christmas incentives (no big names). Forbes 2026 musicians list likely ~Dec 30-Jan: watch for it.
