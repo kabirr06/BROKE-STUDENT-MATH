@@ -1,0 +1,19 @@
+{
+ "name": "bsm106_pd_arch_manning",
+ "voice": "am_adam",
+ "tone": [
+  "deep",
+  "dramatic"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Arch Manning's NIL valuation dropped | four point three million dollars, in one year.",
+  "He entered twenty twenty-five valued at six point eight million. | For twenty twenty-six, two point five million.",
+  "Heisman winner Jeremiah Smith is valued at five million. | Double Arch's last listed two point five.",
+  "But Arch just threw three touchdowns in a forty-four to eighteen playoff win. | Next, the Rose Bowl, on New Year's Day.",
+  "Can the Rose Bowl boost his value? | Subscribe for more famous paychecks, | and comment a name."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
