@@ -5,3 +5,4 @@
 | bsm104 Downey Doom $100M | specs/bsm104_pd_downey_doom.json | posts/bsm104_pd_downey_doom.md | no |
 | bsm105 Jeremiah Smith NIL vs NFL | specs/bsm105_pd_jeremiah_smith.json | posts/bsm105_pd_jeremiah_smith.md | no (until Jan 2027 draft decision) |
 | bsm105 Jeremiah Smith NIL vs NFL | specs/bsm105_pd_jeremiah_smith.json | posts/bsm105_pd_jeremiah_smith.md | no |
+| bsm106 Arch Manning NIL drop | specs/bsm106_pd_arch_manning.json | posts/bsm106_pd_arch_manning.md | no (Rose Bowl Jan 1, dated) |

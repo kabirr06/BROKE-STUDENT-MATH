@@ -38,59 +38,67 @@
    "text": "$2.5M",
    "color": "#f5c542",
    "label": "On3, 2026 (July)",
-   "at": 3.5
+   "at": 5.15
   },
   {
    "text": "2X",
    "color": "#ffd60a",
    "label": "Smith (Dec) vs Arch (Jul)",
-   "at": 7.0
+   "at": 11.58
   },
   {
    "text": "JAN 1",
    "color": "#3ddc97",
    "label": "Rose Bowl vs Wake Forest",
-   "at": 10.5
+   "at": 18.1
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 24.89
+  },
+  {
+   "text": "-$4.3M",
+   "color": "#ff6b6b",
+   "label": "On3 NIL valuation",
+   "at": 30.45,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 5.15,
    "html": "<b>Arch Manning</b>'s NIL valuation dropped <i>$4.3 million</i> in one year.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 5.15,
+   "b": 11.58,
    "html": "He entered 2025 valued at <b>$6.8M</b>. For 2026: <i>$2.5M</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 11.58,
+   "b": 18.1,
    "html": "Heisman winner <b>Jeremiah Smith</b>: <i>$5M</i>. Arch's last listed: $2.5M.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 18.1,
+   "b": 24.89,
    "html": "But Arch just threw <b>3 TDs</b> in a 44-18 CFP win. Next: the <i>Rose Bowl</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 24.89,
+   "b": 31.2,
    "html": "Comeback or not? <b>Subscribe</b> for more famous paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 31.2,
  "hook": "Arch Manning's NIL valuation dropped $4.3 million in one year.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }
