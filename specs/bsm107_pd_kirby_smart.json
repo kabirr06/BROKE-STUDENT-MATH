@@ -1,0 +1,106 @@
+{
+ "name": "bsm107_pd_kirby_smart",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #48",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 39
+ },
+ "states": [
+  {
+   "text": "$36,438",
+   "color": "#f5c542",
+   "label": "per day, avg",
+   "at": 0.0
+  },
+  {
+   "text": "$13.3M",
+   "color": "#3ddc97",
+   "label": "a year (On3)",
+   "at": 3.5
+  },
+  {
+   "text": "2.5 DAYS",
+   "color": "#5aa9ff",
+   "label": "vs $89,744 a year",
+   "at": 7.0
+  },
+  {
+   "text": "JAN 1",
+   "color": "#ffd60a",
+   "label": "Peach Bowl vs BYU",
+   "at": 10.5
+  },
+  {
+   "text": "WHO NEXT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>Kirby Smart</b> makes about <i>$36,438 a day</i>. New Year's Day included.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Georgia pays him <b>$13.3M</b> a year: <i>No. 1</i> on On3's coach salary list.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "The median S&P 500 worker made <b>$89,744</b> in 2025. Kirby: <i>2.5 days</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "His 2024 deal: <b>10 years, $130M</b>. Next: <i>BYU</i>, Peach Bowl, Jan 1.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Worth it? <b>Subscribe</b> for more famous paychecks.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Assumes $13.3M/yr (On3 2026 coach salaries) / 365 days. Deal: 10 yrs, $130M (ESPN, May 2024). Median S&P 500 worker, 2025: $89,744 (AP/Equilar). Peach Bowl vs BYU Jan 1, 4pm ET (Roundtable).",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Kirby Smart makes about $36,438 a day. New Year's Day included.",
+ "palette": "black-gold"
+}

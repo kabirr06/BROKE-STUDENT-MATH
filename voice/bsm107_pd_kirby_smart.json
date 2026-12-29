@@ -1,0 +1,19 @@
+{
+ "name": "bsm107_pd_kirby_smart",
+ "voice": "am_adam",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Kirby Smart makes about | thirty-six thousand dollars a day. | New Year's Day included.",
+  "Georgia pays him thirteen point three million a year. | Number one on On three's coach salary list.",
+  "A typical big-company worker makes eighty-nine thousand a year. | Kirby makes that in two and a half days.",
+  "His twenty twenty-four deal is ten years, a hundred thirty million. | Next up, BYU, in the Peach Bowl, on New Year's Day.",
+  "Is he worth it? | Subscribe for more famous paychecks, | and comment a name."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
