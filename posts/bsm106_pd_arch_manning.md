@@ -1,5 +1,5 @@
 # bsm106 Arch Manning NIL valuation drop before the Rose Bowl: upload sheet (pending; no Chrome in the Dec 28 run)
-Slot: Dec 28 2026 12:00 ET (= 22:30 IST Dec 28 in Studio). If missed: Dec 28 20:00 ET (06:30 IST Dec 29). Must be live before the Rose Bowl (Jan 1).
+Slot: earliest open slot, ideally Dec 29 12:00 or 20:00 ET (22:30 IST Dec 29 / 06:30 IST Dec 30). Must be live before the Rose Bowl (Jan 1, 8pm ET). Re-rendered Dec 29.
 File: /home/claude/pending/bsm106_pd_arch_manning.mp4 (31.2s, 3.2MB)
 Playlist: Paycheck Decoded: what famous people really make
 Not made for kids. Altered content: No.

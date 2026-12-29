@@ -6,3 +6,4 @@
 | bsm105 Jeremiah Smith NIL vs NFL | specs/bsm105_pd_jeremiah_smith.json | posts/bsm105_pd_jeremiah_smith.md | no (until Jan 2027 draft decision) |
 | bsm105 Jeremiah Smith NIL vs NFL | specs/bsm105_pd_jeremiah_smith.json | posts/bsm105_pd_jeremiah_smith.md | no |
 | bsm106 Arch Manning NIL drop | specs/bsm106_pd_arch_manning.json | posts/bsm106_pd_arch_manning.md | no (Rose Bowl Jan 1, dated) |
+| bsm107 Kirby Smart $36K/day | specs/bsm107_pd_kirby_smart.json | posts/bsm107_pd_kirby_smart.md | no (Peach Bowl Jan 1, dated) |

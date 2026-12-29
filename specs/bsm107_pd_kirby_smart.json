@@ -38,59 +38,67 @@
    "text": "$13.3M",
    "color": "#3ddc97",
    "label": "a year (On3)",
-   "at": 3.5
+   "at": 6.085
   },
   {
    "text": "2.5 DAYS",
    "color": "#5aa9ff",
    "label": "vs $89,744 a year",
-   "at": 7.0
+   "at": 11.875
   },
   {
    "text": "JAN 1",
    "color": "#ffd60a",
    "label": "Peach Bowl vs BYU",
-   "at": 10.5
+   "at": 18.145
   },
   {
    "text": "WHO NEXT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 25.465
+  },
+  {
+   "text": "$36,438",
+   "color": "#f5c542",
+   "label": "per day, avg",
+   "at": 30.05,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.085,
    "html": "<b>Kirby Smart</b> makes about <i>$36,438 a day</i>. New Year's Day included.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.085,
+   "b": 11.875,
    "html": "Georgia pays him <b>$13.3M</b> a year: <i>No. 1</i> on On3's coach salary list.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 11.875,
+   "b": 18.145,
    "html": "The median S&P 500 worker made <b>$89,744</b> in 2025. Kirby: <i>2.5 days</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 18.145,
+   "b": 25.465,
    "html": "His 2024 deal: <b>10 years, $130M</b>. Next: <i>BYU</i>, Peach Bowl, Jan 1.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 25.465,
+   "b": 30.8,
    "html": "Worth it? <b>Subscribe</b> for more famous paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 30.8,
  "hook": "Kirby Smart makes about $36,438 a day. New Year's Day included.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }
