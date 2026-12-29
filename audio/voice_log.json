@@ -482,5 +482,9 @@
  {
   "name": "bsm106_pd_arch_manning",
   "voice": "am_adam"
+ },
+ {
+  "name": "bsm107_pd_kirby_smart",
+  "voice": "am_adam"
  }
 ]
