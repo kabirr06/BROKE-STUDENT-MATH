@@ -38,59 +38,67 @@
    "text": "$3.88M",
    "color": "#3ddc97",
    "label": "1-yr minimum",
-   "at": 3.5
+   "at": 6.285
   },
   {
    "text": "72 DAYS",
    "color": "#ff6b6b",
    "label": "of 174 paid",
-   "at": 7.0
+   "at": 11.445
   },
   {
    "text": "25 YEARS",
    "color": "#5aa9ff",
    "label": "vs $89,744 a year",
-   "at": 10.5
+   "at": 20.75
   },
   {
    "text": "WOULD YOU?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 27.37
+  },
+  {
+   "text": "$2.27M",
+   "color": "#f5c542",
+   "label": "given up",
+   "at": 32.45,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.285,
    "html": "<b>DeMar DeRozan</b> just gave up <i>$2.27M</i> to get out of his contract.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.285,
+   "b": 11.445,
    "html": "His Nuggets deal: one year at the minimum, <b>$3.88M</b>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 11.445,
+   "b": 20.75,
    "html": "Waived Dec 28. Paid through waivers: <b>72 of 174 days</b>. He <i>gave up</i> the rest.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 20.75,
+   "b": 27.37,
    "html": "The median S&P 500 employee made <b>$89,744</b> in 2025. That's <i>25 years</i> of pay.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 27.37,
+   "b": 33.2,
    "html": "Would you? <b>Subscribe</b> for more famous paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 33.2,
  "hook": "DeMar DeRozan just gave up $2.27M to get out of his contract.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

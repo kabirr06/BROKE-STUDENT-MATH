@@ -9,3 +9,4 @@
 | bsm107 Kirby Smart $36K/day | specs/bsm107_pd_kirby_smart.json | posts/bsm107_pd_kirby_smart.md | no (Peach Bowl Jan 1, dated) |
 | bsm106 Arch Manning NIL drop | specs/bsm106_pd_arch_manning.json | posts/bsm106_pd_arch_manning.md | Rose Bowl Jan 1 (ok after if framed as NIL) |
 | bsm107 Kirby Smart $36K/day | specs/bsm107_pd_kirby_smart.json | posts/bsm107_pd_kirby_smart.md | Peach Bowl Jan 1 (ok after) |
+- bsm108 DeRozan gave up $2.27M | /home/claude/pending/bsm108_pd_derozan_gave_back.mp4 | caption in posts/bsm108_pd_derozan_gave_back.md | YT views: not yet posted
