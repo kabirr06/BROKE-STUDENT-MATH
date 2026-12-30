@@ -486,5 +486,9 @@
  {
   "name": "bsm107_pd_kirby_smart",
   "voice": "am_adam"
+ },
+ {
+  "name": "bsm108_pd_derozan_gave_back",
+  "voice": "am_adam"
  }
 ]
