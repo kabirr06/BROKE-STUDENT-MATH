@@ -1,0 +1,106 @@
+{
+ "name": "bsm108_pd_derozan_gave_back",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #49",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 40
+ },
+ "states": [
+  {
+   "text": "$2.27M",
+   "color": "#f5c542",
+   "label": "given up",
+   "at": 0.0
+  },
+  {
+   "text": "$3.88M",
+   "color": "#3ddc97",
+   "label": "1-yr minimum",
+   "at": 3.5
+  },
+  {
+   "text": "72 DAYS",
+   "color": "#ff6b6b",
+   "label": "of 174 paid",
+   "at": 7.0
+  },
+  {
+   "text": "25 YEARS",
+   "color": "#5aa9ff",
+   "label": "vs $89,744 a year",
+   "at": 10.5
+  },
+  {
+   "text": "WOULD YOU?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>DeMar DeRozan</b> just gave up <i>$2.27M</i> to get out of his contract.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "His Nuggets deal: one year at the minimum, <b>$3.88M</b>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "Waived Dec 28. Paid through waivers: <b>72 of 174 days</b>. He <i>gave up</i> the rest.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "The median S&P 500 employee made <b>$89,744</b> in 2025. That's <i>25 years</i> of pay.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Would you? <b>Subscribe</b> for more famous paychecks.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Report: Jake Fischer via Hoops Rumors, Dec 29. 1-yr min. $3,876,529; paid 72/174 days, gave up $2,272,448 (if unclaimed on waivers). $2,272,448 / $89,744 = 25.3 yrs. Median S&P 500 employee pay 2025: AP/Equilar.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "DeMar DeRozan just gave up $2.27M to get out of his contract.",
+ "palette": "black-gold"
+}
