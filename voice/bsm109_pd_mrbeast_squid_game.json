@@ -1,0 +1,19 @@
+{
+ "name": "bsm109_pd_mrbeast_squid_game",
+ "voice": "am_adam",
+ "tone": [
+  "energetic",
+  "punchy"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "MrBeast's Squid Game video just hit one billion views. | YouTube paid out about three point seven million dollars for it.",
+  "That's about | three dollars seventy | for every thousand views.",
+  "But he said it cost about three and a half million to make. | Two million to build, | one and a half million in prizes, | including the winner's four hundred fifty-six thousand.",
+  "So YouTube money alone covered the cost, | with about two hundred thousand to spare, | before sponsor money.",
+  "Would you spend three and a half million on one video? | Subscribe for more famous paychecks, | and comment a name."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

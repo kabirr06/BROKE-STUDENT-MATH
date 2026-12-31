@@ -1,0 +1,106 @@
+{
+ "name": "bsm109_pd_mrbeast_squid_game",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #50",
+ "bpm": 100,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 41
+ },
+ "states": [
+  {
+   "text": "$3.7M",
+   "color": "#f5c542",
+   "label": "YouTube revenue",
+   "at": 0.0
+  },
+  {
+   "text": "$3.70",
+   "color": "#3ddc97",
+   "label": "per 1,000 views",
+   "at": 3.5
+  },
+  {
+   "text": "$3.5M",
+   "color": "#ff6b6b",
+   "label": "cost to make",
+   "at": 7.0
+  },
+  {
+   "text": "~$200K",
+   "color": "#5aa9ff",
+   "label": "revenue - cost",
+   "at": 10.5
+  },
+  {
+   "text": "WORTH IT?",
+   "color": "#3ddc97",
+   "label": "comment a name",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>MrBeast's</b> Squid Game video hit 1 billion views. YouTube paid <i>$3.7M</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "That's about <b>$3.70</b> for every 1,000 views.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "It cost ~<b>$3.5M</b>: ~$2M to build, ~$1.5M in prizes (incl. the <i>$456K</i> winner).",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "YouTube money minus cost: about <b>$200K</b>, before sponsor money.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Worth it? <b>Subscribe</b> for more famous paychecks.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "YouTube revenue $3,700,115.55 since Nov 24 2021 (MrBeast X post, Dec 26 2026, via Tubefilter). Cost ~$2M + ~$1.5M prizes incl. $456K (his 2021 post). Est.: before tax; excludes Brawl Stars sponsorship.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "MrBeast's Squid Game video hit 1 billion views. YouTube paid $3.7M.",
+ "palette": "black-gold"
+}
