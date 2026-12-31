@@ -10,3 +10,4 @@
 | bsm106 Arch Manning NIL drop | specs/bsm106_pd_arch_manning.json | posts/bsm106_pd_arch_manning.md | Rose Bowl Jan 1 (ok after if framed as NIL) |
 | bsm107 Kirby Smart $36K/day | specs/bsm107_pd_kirby_smart.json | posts/bsm107_pd_kirby_smart.md | Peach Bowl Jan 1 (ok after) |
 | bsm108 DeRozan gave up $2.27M | specs/bsm108_pd_derozan_gave_back.json | posts/bsm108_pd_derozan_gave_back.md | NBA news Dec 28 (fades in ~1 week) |
+| bsm109 MrBeast Squid Game 1B views $3.7M | specs/bsm109_pd_mrbeast_squid_game.json | posts/bsm109_pd_mrbeast_squid_game.md | evergreen-ish (creator money) |
