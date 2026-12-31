@@ -38,59 +38,67 @@
    "text": "$3.70",
    "color": "#3ddc97",
    "label": "per 1,000 views",
-   "at": 3.5
+   "at": 7.24
   },
   {
    "text": "$3.5M",
    "color": "#ff6b6b",
    "label": "cost to make",
-   "at": 7.0
+   "at": 12.305
   },
   {
    "text": "~$200K",
    "color": "#5aa9ff",
    "label": "revenue - cost",
-   "at": 10.5
+   "at": 22.515
   },
   {
    "text": "WORTH IT?",
    "color": "#3ddc97",
    "label": "comment a name",
-   "at": 14.0
+   "at": 29.3
+  },
+  {
+   "text": "$3.7M",
+   "color": "#f5c542",
+   "label": "YouTube revenue",
+   "at": 35.383,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 7.24,
    "html": "<b>MrBeast's</b> Squid Game video hit 1 billion views. YouTube paid <i>$3.7M</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 7.24,
+   "b": 12.305,
    "html": "That's about <b>$3.70</b> for every 1,000 views.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 12.305,
+   "b": 22.515,
    "html": "It cost ~<b>$3.5M</b>: ~$2M to build, ~$1.5M in prizes (incl. the <i>$456K</i> winner).",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 22.515,
+   "b": 29.3,
    "html": "YouTube money minus cost: about <b>$200K</b>, before sponsor money.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 29.3,
+   "b": 36.1333,
    "html": "Worth it? <b>Subscribe</b> for more famous paychecks.",
    "size": 52,
    "hit": false
@@ -100,7 +108,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 36.1333,
  "hook": "MrBeast's Squid Game video hit 1 billion views. YouTube paid $3.7M.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }
