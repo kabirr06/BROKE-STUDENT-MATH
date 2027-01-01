@@ -1,0 +1,102 @@
+[
+ {
+  "text": "Forbes ranks Bruno Mars the highest-paid musician of twenty twenty-six. Three hundred forty-five million dollars.",
+  "start": 0.0,
+  "end": 8.045,
+  "segs": [
+   [
+    0.0,
+    4.45,
+    "first"
+   ],
+   [
+    5.07,
+    8.045,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "He played seventy-seven stadium shows since April. Split his whole haul evenly, that's about four and a half million a show.",
+  "start": 8.545,
+  "end": 18.235,
+  "segs": [
+   [
+    8.545,
+    12.095,
+    "first"
+   ],
+   [
+    12.715,
+    14.94,
+    "reveal"
+   ],
+   [
+    15.56,
+    18.235,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "That's about nine hundred forty-five thousand dollars every day.",
+  "start": 18.735,
+  "end": 25.675,
+  "segs": [
+   [
+    18.735,
+    20.085,
+    "first"
+   ],
+   [
+    20.705,
+    23.53,
+    "reveal"
+   ],
+   [
+    24.15,
+    25.675,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "A median S&P 500 worker would need three thousand eight hundred forty-four years.",
+  "start": 26.175,
+  "end": 33.095,
+  "segs": [
+   [
+    26.175,
+    29.575,
+    "first"
+   ],
+   [
+    30.195,
+    33.095,
+    "reveal"
+   ]
+  ]
+ },
+ {
+  "text": "And Taylor Swift? Number eighteen, at seventy-two million. Subscribe, and comment who I decode next.",
+  "start": 33.595,
+  "end": 42.56,
+  "segs": [
+   [
+    33.595,
+    35.395,
+    "first"
+   ],
+   [
+    36.015,
+    38.965,
+    "reveal"
+   ],
+   [
+    39.585,
+    42.56,
+    "reveal"
+   ]
+  ]
+ }
+]
