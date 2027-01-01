@@ -1,0 +1,19 @@
+{
+ "name": "bsm110_pd_bruno_mars_345m",
+ "voice": "am_adam",
+ "tone": [
+  "clear",
+  "explainer"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "Forbes ranks Bruno Mars the highest-paid musician of twenty twenty-six. | Three hundred forty-five million dollars.",
+  "He played seventy-seven stadium shows since April. | Split his whole haul evenly, | that's about four and a half million a show.",
+  "That's about | nine hundred forty-five thousand dollars | every day.",
+  "A median S&P 500 worker would need | three thousand eight hundred forty-four years.",
+  "And Taylor Swift? | Number eighteen, at seventy-two million. | Subscribe, and comment who I decode next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}
