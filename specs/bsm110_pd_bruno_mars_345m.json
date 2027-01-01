@@ -38,69 +38,79 @@
    "text": "$4.5M",
    "color": "#3ddc97",
    "label": "$345M / 77 shows",
-   "at": 3.5
+   "at": 6.83
   },
   {
    "text": "$945K",
    "color": "#ffd60a",
    "label": "per day, $345M / 365",
-   "at": 7.0
+   "at": 14.495
   },
   {
    "text": "3,844 YRS",
    "color": "#ff6b6b",
    "label": "at $89,744 a year",
-   "at": 10.5
+   "at": 19.73
   },
   {
    "text": "$72M",
    "color": "#5aa9ff",
    "label": "Taylor Swift, No. 18",
-   "at": 14.0
+   "at": 25.41
+  },
+  {
+   "text": "$345M",
+   "color": "#f5c542",
+   "label": "Forbes No. 1",
+   "at": 31.517,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.83,
    "html": "<b>Bruno Mars</b> tops Forbes' highest-paid musicians of 2026: <i>$345M</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.83,
+   "b": 14.495,
    "html": "77 stadium shows since April. Split all $345M evenly: ~<b>$4.5M</b> per show.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 14.495,
+   "b": 19.73,
    "html": "That's about <b>$945K</b> every single day of the year.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 19.73,
+   "b": 25.41,
    "html": "A median S&P 500 worker ($89,744) would need <b>3,844 years</b>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 25.41,
+   "b": 32.2667,
    "html": "Taylor Swift? No. 18 at <b>$72M</b>. <b>Subscribe</b> and comment who's next.",
    "size": 52,
    "hit": false
   }
  ],
- "foot": "Forbes Highest-Paid Musicians 2026 (Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. Per show/day = $345M split evenly (est.; includes non-tour income). Median S&P 500 worker 2025: AP/Equilar.",
+ "foot": "Forbes Highest-Paid Musicians 2026 (Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. Per show/day: even split (est., incl. non-tour income). Median S&P 500 worker 2025: AP/Equilar.",
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 32.2667,
  "hook": "Bruno Mars tops Forbes' highest-paid musicians of 2026: $345M.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

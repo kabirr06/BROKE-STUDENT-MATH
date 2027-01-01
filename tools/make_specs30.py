@@ -19,7 +19,7 @@ S = [
    "And Taylor Swift? | Number eighteen, at seventy-two million. | Subscribe, and comment who I decode next.",
    dict(text='$72M', color=BL, label='Taylor Swift, No. 18'))],
   'Forbes Highest-Paid Musicians 2026 (Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. '
-  'Per show/day = $345M split evenly (est.; includes non-tour income). Median S&P 500 worker 2025: AP/Equilar.'),
+  'Per show/day: even split (est., incl. non-tour income). Median S&P 500 worker 2025: AP/Equilar.'),
 ]
 if __name__ == '__main__':
     for i, (n, items, foot) in enumerate(S):
