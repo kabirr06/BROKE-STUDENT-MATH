@@ -498,5 +498,9 @@
  {
   "name": "bsm110_pd_bruno_mars_345m",
   "voice": "am_adam"
+ },
+ {
+  "name": "bsm109_pd_togi_gopro",
+  "voice": "am_adam"
  }
 ]
