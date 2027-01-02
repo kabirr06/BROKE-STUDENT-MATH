@@ -2,101 +2,26 @@
  {
   "text": "The Weeknd made three hundred thirty million dollars in twenty twenty-six. Forbes ranks him number two.",
   "start": 0.0,
-  "end": 7.22,
-  "segs": [
-   [
-    0.0,
-    4.4,
-    "first"
-   ],
-   [
-    5.02,
-    7.22,
-    "reveal"
-   ]
-  ]
+  "end": 5.55
  },
  {
   "text": "He played sixty-five shows this year. Split it all evenly, that's about five point one million a show.",
-  "start": 7.72,
-  "end": 16.46,
-  "segs": [
-   [
-    7.72,
-    10.445,
-    "first"
-   ],
-   [
-    11.065,
-    12.915,
-    "reveal"
-   ],
-   [
-    13.535,
-    16.46,
-    "reveal"
-   ]
-  ]
+  "start": 6.05,
+  "end": 12.345
  },
  {
   "text": "Those sixty-five shows sold about five hundred million dollars in tickets.",
-  "start": 16.96,
-  "end": 24.375,
-  "segs": [
-   [
-    16.96,
-    19.46,
-    "first"
-   ],
-   [
-    20.08,
-    22.355,
-    "reveal"
-   ],
-   [
-    22.975,
-    24.375,
-    "reveal"
-   ]
-  ]
+  "start": 12.845,
+  "end": 18.05
  },
  {
   "text": "A median S and P five hundred worker would need three thousand six hundred seventy-seven years.",
-  "start": 24.875,
-  "end": 32.12,
-  "segs": [
-   [
-    24.875,
-    28.275,
-    "first"
-   ],
-   [
-    28.895,
-    32.12,
-    "reveal"
-   ]
-  ]
+  "start": 18.55,
+  "end": 24.03
  },
  {
   "text": "And Bruno Mars beat him by just fifteen million. Subscribe, and comment who I decode next.",
-  "start": 32.62,
-  "end": 41.035,
-  "segs": [
-   [
-    32.62,
-    34.72,
-    "first"
-   ],
-   [
-    35.34,
-    37.44,
-    "reveal"
-   ],
-   [
-    38.06,
-    41.035,
-    "reveal"
-   ]
-  ]
+  "start": 24.53,
+  "end": 30.525
  }
 ]

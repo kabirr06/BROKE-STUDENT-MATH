@@ -38,69 +38,79 @@
    "text": "$5.1M",
    "color": "#3ddc97",
    "label": "$330M / 65, even split",
-   "at": 3.5
+   "at": 6.05
   },
   {
    "text": "$500M",
    "color": "#ffd60a",
    "label": "2026 ticket sales",
-   "at": 7.0
+   "at": 12.845
   },
   {
    "text": "3,677 YRS",
    "color": "#ff6b6b",
    "label": "at $89,744 a year",
-   "at": 10.5
+   "at": 18.55
   },
   {
    "text": "$15M",
    "color": "#5aa9ff",
    "label": "gap to No. 1 ($345M)",
-   "at": 14.0
+   "at": 24.53
+  },
+  {
+   "text": "$330M",
+   "color": "#f5c542",
+   "label": "Forbes No. 2",
+   "at": 30.183,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 6.05,
    "html": "<b>The Weeknd</b> made <i>$330M</i> in Forbes' 2026 list. Forbes ranks him No. 2.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 6.05,
+   "b": 12.845,
    "html": "65 shows in 2026. Split all $330M evenly: ~<b>$5.1M</b> per show.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 12.845,
+   "b": 18.55,
    "html": "Those 65 shows sold about <b>$500M</b> in tickets.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 18.55,
+   "b": 24.53,
    "html": "A median S&P 500 worker ($89,744) would need <b>3,677 years</b>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 24.53,
+   "b": 30.9333,
    "html": "Bruno Mars beat him by <b>$15M</b>. <b>Subscribe</b> and comment who's next.",
    "size": 52,
    "hit": false
   }
  ],
- "foot": "Forbes Highest-Paid Musicians 2026 (Matt Craig, Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. Per show: even split (est., incl. non-tour income). Median S&P 500 employee pay 2025: AP/Equilar, May 2026.",
+ "foot": "Forbes Highest-Paid Musicians 2026 (Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. Per show: even split (est., incl. non-tour income). Median S&P 500 employee pay 2025: AP/Equilar.",
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 17.5,
+ "duration": 30.9333,
  "hook": "The Weeknd made $330M in Forbes' 2026 list. Forbes ranks him No. 2.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 17.5,
+ "voiced": true
 }

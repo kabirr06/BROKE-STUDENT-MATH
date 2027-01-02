@@ -12,4 +12,6 @@
 | bsm108 DeRozan gave up $2.27M | specs/bsm108_pd_derozan_gave_back.json | posts/bsm108_pd_derozan_gave_back.md | NBA news Dec 28 (fades in ~1 week) |
 | bsm109 MrBeast Squid Game 1B views $3.7M | specs/bsm109_pd_mrbeast_squid_game.json | posts/bsm109_pd_mrbeast_squid_game.md | evergreen-ish (creator money) |
 | bsm110 Bruno Mars Forbes No. 1 $345M | specs/bsm110_pd_bruno_mars_345m.json | posts/bsm110_pd_bruno_mars_345m.md | Forbes list Jan 1 (fades in ~1 week) |
+| bsm111 The Weeknd Forbes No. 2 $330M | specs/bsm111_pd_weeknd_330m.json | posts/bsm111_pd_weeknd_330m.md | Forbes list Jan 1 (fades in ~1 week) |
+| bsm112 Harry Styles $220M 3 venues | specs/bsm112_pd_harry_styles_220m.json | posts/bsm112_pd_harry_styles_220m.md | Forbes list Jan 1 (fades in ~1 week) |
 | bsm109 Togi GoPro | specs/bsm109_pd_togi_gopro.json | (see make_specs25 / YT desc) | no (check price still current) |

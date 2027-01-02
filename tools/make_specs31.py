@@ -18,8 +18,8 @@ S = [
   ("Bruno Mars beat him by <b>$15M</b>. <b>Subscribe</b> and comment who's next.",
    "And Bruno Mars beat him | by just fifteen million. | Subscribe, and comment who I decode next.",
    dict(text='$15M', color=BL, label='gap to No. 1 ($345M)'))],
-  'Forbes Highest-Paid Musicians 2026 (Matt Craig, Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. '
-  'Per show: even split (est., incl. non-tour income). Median S&P 500 employee pay 2025: AP/Equilar, May 2026.'),
+  'Forbes Highest-Paid Musicians 2026 (Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. '
+  'Per show: even split (est., incl. non-tour income). Median S&P 500 employee pay 2025: AP/Equilar.'),
  ('bsm112_pd_harry_styles_220m', [
   ("<b>Harry Styles</b> made <i>$220M</i> in 2026 playing just <i>3 venues</i>.",
    "Harry Styles made two hundred twenty million dollars in twenty twenty-six. | And he played just three venues.",
@@ -36,8 +36,8 @@ S = [
   ("Forbes says staying put let him keep <b>far more</b> of the gross. <b>Subscribe</b> for more.",
    "Forbes says staying put instead of touring | let him keep far more of the money. | Subscribe, and comment who I decode next.",
    dict(text='3 VENUES', color=BL, label='London, Amsterdam, NYC'))],
-  'Forbes Highest-Paid Musicians 2026 (Matt Craig, Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. '
-  'Per show: even split (est., incl. non-tour income). Median S&P 500 employee pay 2025: AP/Equilar, May 2026.'),
+  'Forbes Highest-Paid Musicians 2026 (Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. '
+  'Per show: even split (est., incl. non-tour income). Median S&P 500 employee pay 2025: AP/Equilar.'),
 ]
 if __name__ == '__main__':
     for i, (n, items, foot) in enumerate(S):
