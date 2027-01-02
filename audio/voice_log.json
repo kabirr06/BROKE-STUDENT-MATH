@@ -502,5 +502,13 @@
  {
   "name": "bsm109_pd_togi_gopro",
   "voice": "am_adam"
+ },
+ {
+  "name": "bsm111_pd_weeknd_330m",
+  "voice": "am_adam"
+ },
+ {
+  "name": "bsm112_pd_harry_styles_220m",
+  "voice": "am_adam"
  }
 ]
