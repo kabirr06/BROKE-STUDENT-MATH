@@ -1,30 +1,30 @@
-"""Batch 25 (Dec 27): Heisman winner Jeremiah Smith: $5M NIL vs NFL No. 2 pick money (Ohio State retention talk, Dec 19 2026)."""
+"""Batch 25 (Jan 1 2027): Togi x GoPro (urgent, Kabir request)."""
 import sys, json; sys.path.insert(0, 'tools')
 from make_specs13 import mk, G, R, Y, BL, GOLD
-S = [
- ('bsm105_pd_jeremiah_smith', [
-  ('Heisman winner <b>Jeremiah Smith</b> has an NIL value of <i>$5 million</i>.',
-   "Heisman winner Jeremiah Smith has an NIL value of | five million dollars.",
-   dict(text='$5M', color=GOLD, label='On3 NIL valuation')),
-  ('Ohio State backers are reportedly exploring a package to <b>keep him</b> one more year.',
-   'And Ohio State backers are reportedly exploring a package | to keep him one more year.',
-   dict(text='STAY?', color=Y, label='reported, no figure yet')),
-  ("ESPN's Field Yates mocks him at <b>No. 2</b>. The 2026 No. 2 pick got <i>$54.6M</i>.",
-   "But ESPN's Field Yates mocks him at number two. | Last April's number two pick got fifty-four point six million.",
-   dict(text='$54.6M', color=G, label='2026 No. 2 pick, 4 years')),
-  ('That averages <b>$13.65M a year</b>. About <i>2.7x</i> his NIL value.',
-   'That averages about thirteen point seven million a year. | Nearly two point seven times his NIL value.',
-   dict(text='2.7X', color=R, label='per year vs NIL value')),
-  ('Stay or go? <b>Subscribe</b> for more famous paychecks.',
-   'Would you stay, or go? | Subscribe for more famous paychecks, | and comment a name.',
-   dict(text='STAY/GO?', color=G, label='comment a name'))],
-  'NIL: On3 est. $5M (Dec 18, via EssentiallySports), not earnings. Package: Tim May report, no figure. '
-  'Mock: Field Yates, ESPN, Dec 16. 2026 No. 2 pick D. Bailey: 4 yrs, $54.6M (B/R). Avg = $54.6M/4.'),
-]
+S = [('bsm109_pd_togi_gopro', [
+  ('A YouTuber said he owns <b>1% of GoPro</b>. The stock jumped <i>56% in one day</i>.',
+   'A YouTuber said he owns one percent of GoPro. | The stock jumped fifty-six percent in one day.',
+   dict(text='+56%', color=G, label='GoPro, Dec 23')),
+  ('Streamer <b>Togi</b> posted he holds about <b>2.2 million shares</b>, and asked for a <i>board seat</i>.',
+   'Streamer Togi posted that he holds about two point two million shares, | and asked GoPro for a seat on its board.',
+   dict(text='2.2M', color=GOLD, label='shares he says he owns')),
+  ('GoPro went from about <b>47 cents</b> to <b>73 cents</b>. Trading hit <i>21x</i> a normal day.',
+   'The stock went from about forty-seven cents to seventy-three cents. | Trading volume hit twenty-one times a normal day.',
+   dict(text='21x', color=BL, label='volume vs average')),
+  ('Then <b>Clavicular</b> posted he hadn\'t heard about GoPro <i>for years</i>, "until Togi put it on the timeline."',
+   "Then streamer Clavicular posted that he hadn't heard about GoPro for years, | until Togi put it on the timeline.",
+   dict(text='CLAVICULAR', color=Y, label='on X, Dec 23')),
+  ('By Dec 28 it hit <b>90 cents</b>, almost double in 5 days. New Year\'s Eve? <i>69.5 cents</i>.',
+   'By December twenty-eighth it hit ninety cents, | almost double in five days. | By New Year\'s Eve? | Sixty-nine and a half cents.',
+   dict(text='69.5¢', color=R, label='close, Dec 31')),
+  ('No filing confirms his stake, and the merger vote moved to <b>Feb 18</b>. <b>Subscribe</b> for more.',
+   'No filing confirms his stake, | and the merger vote just moved to February eighteenth. | Subscribe, | and comment who I should do next.',
+   dict(text='FEB 18', color=G, label='merger vote (SEC filing)'))],
+  'Togi (Shane Stoffer) posts on X Dec 23 2026 (about 2,177,613 shares, ~1%; stake not confirmed by any filing). GPRO closed +56.1% at $0.73 Dec 23 (~$0.47 prior close), volume 189.5M, ~21x average (NY Post); +25.9% to $0.90 Dec 28; $0.695 Dec 31. Merger vote moved to Feb 18 2027 (GoPro 8-K, Dec 31). Not affiliated with any person or company named. Not financial advice.')]
 if __name__ == '__main__':
-    for i, (n, items, foot) in enumerate(S):
+    for n, items, foot in S:
         hook = items[0][0]
         for t in ('<b>', '</b>', '<i>', '</i>'): hook = hook.replace(t, '')
-        mk(n, 46 + i, 'black-gold', hook, items, foot, i + 6)
+        mk(n, 50, 'black-gold', hook, items, foot, 3)
         v = json.load(open(f'voice/{n}.json')); v.update(voice='am_adam', speed=1.08, gap=.5, pause=.62, stop=.45)
         json.dump(v, open(f'voice/{n}.json', 'w'), indent=1)

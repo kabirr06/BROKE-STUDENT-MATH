@@ -1,0 +1,20 @@
+{
+ "name": "bsm109_pd_togi_gopro",
+ "voice": "am_adam",
+ "tone": [
+  "casual",
+  "relatable"
+ ],
+ "speed": 1.08,
+ "gap": 0.5,
+ "lines": [
+  "A YouTuber said he owns one percent of GoPro. | The stock jumped fifty-six percent in one day.",
+  "Streamer Togi posted that he holds about two point two million shares, | and asked GoPro for a seat on its board.",
+  "The stock went from about forty-seven cents to seventy-three cents. | Trading volume hit twenty-one times a normal day.",
+  "Then streamer Clavicular posted that he hadn't heard about GoPro for years, | until Togi put it on the timeline.",
+  "By December twenty-eighth it hit ninety cents, | almost double in five days. | By New Year's Eve? | Sixty-nine and a half cents.",
+  "No filing confirms his stake, | and the merger vote just moved to February eighteenth. | Subscribe, | and comment who I should do next."
+ ],
+ "pause": 0.62,
+ "stop": 0.45
+}

@@ -1,0 +1,119 @@
+{
+ "name": "bsm109_pd_togi_gopro",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #50",
+ "bpm": 96,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 34
+ },
+ "states": [
+  {
+   "text": "+56%",
+   "color": "#3ddc97",
+   "label": "GoPro, Dec 23",
+   "at": 0.0
+  },
+  {
+   "text": "2.2M",
+   "color": "#f5c542",
+   "label": "shares he says he owns",
+   "at": 3.5
+  },
+  {
+   "text": "21x",
+   "color": "#5aa9ff",
+   "label": "volume vs average",
+   "at": 7.0
+  },
+  {
+   "text": "CLAVICULAR",
+   "color": "#ffd60a",
+   "label": "on X, Dec 23",
+   "at": 10.5
+  },
+  {
+   "text": "69.5\u00a2",
+   "color": "#ff6b6b",
+   "label": "close, Dec 31",
+   "at": 14.0
+  },
+  {
+   "text": "FEB 18",
+   "color": "#3ddc97",
+   "label": "merger vote (SEC filing)",
+   "at": 17.5
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "A YouTuber said he owns <b>1% of GoPro</b>. The stock jumped <i>56% in one day</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "Streamer <b>Togi</b> posted he holds about <b>2.2 million shares</b>, and asked for a <i>board seat</i>.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "GoPro went from about <b>47 cents</b> to <b>73 cents</b>. Trading hit <i>21x</i> a normal day.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "Then <b>Clavicular</b> posted he hadn't heard about GoPro <i>for years</i>, \"until Togi put it on the timeline.\"",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "By Dec 28 it hit <b>90 cents</b>, almost double in 5 days. New Year's Eve? <i>69.5 cents</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 17.5,
+   "b": 20.8,
+   "html": "No filing confirms his stake, and the merger vote moved to <b>Feb 18</b>. <b>Subscribe</b> for more.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Togi (Shane Stoffer) posts on X Dec 23 2026 (about 2,177,613 shares, ~1%; stake not confirmed by any filing). GPRO closed +56.1% at $0.73 Dec 23 (~$0.47 prior close), volume 189.5M, ~21x average (NY Post); +25.9% to $0.90 Dec 28; $0.695 Dec 31. Merger vote moved to Feb 18 2027 (GoPro 8-K, Dec 31). Not affiliated with any person or company named. Not financial advice.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 21.0,
+ "hook": "A YouTuber said he owns 1% of GoPro. The stock jumped 56% in one day.",
+ "palette": "black-gold"
+}
