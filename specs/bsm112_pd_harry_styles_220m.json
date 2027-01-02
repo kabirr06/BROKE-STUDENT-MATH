@@ -1,0 +1,106 @@
+{
+ "name": "bsm112_pd_harry_styles_220m",
+ "theme": {
+  "acc": "#f5c542",
+  "bg1": "#0d0d0d",
+  "bg2": "#1c1a14",
+  "grid": "#2b2719"
+ },
+ "tag": "PAYCHECK DECODED #53",
+ "bpm": 104,
+ "chords": [
+  [
+   57,
+   60,
+   64
+  ],
+  [
+   55,
+   59,
+   62
+  ]
+ ],
+ "loop": {
+  "kind": "stack",
+  "bg": "#111008",
+  "bg2": "#1c1a14",
+  "hue": 45,
+  "seed": 45
+ },
+ "states": [
+  {
+   "text": "$220M",
+   "color": "#f5c542",
+   "label": "Forbes No. 4",
+   "at": 0.0
+  },
+  {
+   "text": "52",
+   "color": "#3ddc97",
+   "label": "shows, 3 venues",
+   "at": 3.5
+  },
+  {
+   "text": "$4.2M",
+   "color": "#ffd60a",
+   "label": "$220M / 52, even split",
+   "at": 7.0
+  },
+  {
+   "text": "2,451 YRS",
+   "color": "#ff6b6b",
+   "label": "at $89,744 a year",
+   "at": 10.5
+  },
+  {
+   "text": "3 VENUES",
+   "color": "#5aa9ff",
+   "label": "London, Amsterdam, NYC",
+   "at": 14.0
+  }
+ ],
+ "beats": [
+  {
+   "a": 0.0,
+   "b": 3.3,
+   "html": "<b>Harry Styles</b> made <i>$220M</i> in 2026 playing just <i>3 venues</i>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 3.5,
+   "b": 6.8,
+   "html": "52 shows: <b>12</b> at Wembley, <b>10</b> in Amsterdam, <b>30</b> at Madison Square Garden.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 7.0,
+   "b": 10.3,
+   "html": "Split all $220M evenly: ~<b>$4.2M</b> per show.",
+   "size": 52,
+   "hit": false
+  },
+  {
+   "a": 10.5,
+   "b": 13.8,
+   "html": "A median S&P 500 worker ($89,744) would need <b>2,451 years</b>.",
+   "size": 52,
+   "hit": true
+  },
+  {
+   "a": 14.0,
+   "b": 17.3,
+   "html": "Forbes says staying put let him keep <b>far more</b> of the gross. <b>Subscribe</b> for more.",
+   "size": 52,
+   "hit": false
+  }
+ ],
+ "foot": "Forbes Highest-Paid Musicians 2026 (Matt Craig, Jan 1 2027): pre-tax, Dec 1 2025-Dec 1 2026, after label cuts and fees; music income only. Per show: even split (est., incl. non-tour income). Median S&P 500 employee pay 2025: AP/Equilar, May 2026.",
+ "scene": "splitnum",
+ "layout": "split",
+ "seamless": true,
+ "duration": 17.5,
+ "hook": "Harry Styles made $220M in 2026 playing just 3 venues.",
+ "palette": "black-gold"
+}
