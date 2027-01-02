@@ -2,123 +2,31 @@
  {
   "text": "A YouTuber said he owns one percent of GoPro. The stock jumped fifty-six percent in one day.",
   "start": 0.0,
-  "end": 7.22,
-  "segs": [
-   [
-    0.0,
-    3.375,
-    "first"
-   ],
-   [
-    3.995,
-    7.22,
-    "reveal"
-   ]
-  ]
+  "end": 5.47
  },
  {
   "text": "Streamer Togi posted that he holds about two point two million shares, and asked GoPro for a seat on its board.",
-  "start": 7.72,
-  "end": 15.44,
-  "segs": [
-   [
-    7.72,
-    12.07,
-    "first"
-   ],
-   [
-    12.69,
-    15.44,
-    "reveal"
-   ]
-  ]
+  "start": 5.97,
+  "end": 11.97
  },
  {
   "text": "The stock went from about forty-seven cents to seventy-three cents. Trading volume hit twenty-one times a normal day.",
-  "start": 15.94,
-  "end": 24.01,
-  "segs": [
-   [
-    15.94,
-    19.99,
-    "first"
-   ],
-   [
-    20.61,
-    24.01,
-    "reveal"
-   ]
-  ]
+  "start": 12.47,
+  "end": 18.74
  },
  {
   "text": "Then streamer Clavicular posted that he hadn't heard about GoPro for years, until Togi put it on the timeline.",
-  "start": 24.51,
-  "end": 32.48,
-  "segs": [
-   [
-    24.51,
-    29.26,
-    "first"
-   ],
-   [
-    29.88,
-    32.48,
-    "reveal"
-   ]
-  ]
+  "start": 19.24,
+  "end": 25.5
  },
  {
   "text": "By December twenty-eighth it hit ninety cents, almost double in five days. By New Year's Eve? Sixty-nine and a half cents.",
-  "start": 32.98,
-  "end": 44.665,
-  "segs": [
-   [
-    32.98,
-    36.08,
-    "first"
-   ],
-   [
-    36.7,
-    39.175,
-    "reveal"
-   ],
-   [
-    39.795,
-    41.695,
-    "reveal"
-   ],
-   [
-    42.315,
-    44.665,
-    "reveal"
-   ]
-  ]
+  "start": 26.0,
+  "end": 34.34
  },
  {
   "text": "No filing confirms his stake, and the merger vote just moved to February eighteenth. Subscribe, and comment who I should do next.",
-  "start": 45.165,
-  "end": 56.875,
-  "segs": [
-   [
-    45.165,
-    47.64,
-    "first"
-   ],
-   [
-    48.26,
-    51.76,
-    "reveal"
-   ],
-   [
-    52.38,
-    53.905,
-    "reveal"
-   ],
-   [
-    54.525,
-    56.875,
-    "reveal"
-   ]
-  ]
+  "start": 34.84,
+  "end": 43.16
  }
 ]

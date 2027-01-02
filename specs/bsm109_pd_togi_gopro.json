@@ -38,72 +38,80 @@
    "text": "2.2M",
    "color": "#f5c542",
    "label": "shares he says he owns",
-   "at": 3.5
+   "at": 5.97
   },
   {
    "text": "21x",
    "color": "#5aa9ff",
    "label": "volume vs average",
-   "at": 7.0
+   "at": 12.47
   },
   {
    "text": "CLAVICULAR",
    "color": "#ffd60a",
    "label": "on X, Dec 23",
-   "at": 10.5
+   "at": 19.24
   },
   {
    "text": "69.5\u00a2",
    "color": "#ff6b6b",
    "label": "close, Dec 31",
-   "at": 14.0
+   "at": 26.0
   },
   {
    "text": "FEB 18",
    "color": "#3ddc97",
    "label": "merger vote (SEC filing)",
-   "at": 17.5
+   "at": 34.84
+  },
+  {
+   "text": "+56%",
+   "color": "#3ddc97",
+   "label": "GoPro, Dec 23",
+   "at": 42.817,
+   "dur": 0.6,
+   "back": true
   }
  ],
  "beats": [
   {
    "a": 0.0,
-   "b": 3.3,
+   "b": 5.97,
    "html": "A YouTuber said he owns <b>1% of GoPro</b>. The stock jumped <i>56% in one day</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 3.5,
-   "b": 6.8,
+   "a": 5.97,
+   "b": 12.47,
    "html": "Streamer <b>Togi</b> posted he holds about <b>2.2 million shares</b>, and asked for a <i>board seat</i>.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 7.0,
-   "b": 10.3,
+   "a": 12.47,
+   "b": 19.24,
    "html": "GoPro went from about <b>47 cents</b> to <b>73 cents</b>. Trading hit <i>21x</i> a normal day.",
    "size": 52,
    "hit": false
   },
   {
-   "a": 10.5,
-   "b": 13.8,
+   "a": 19.24,
+   "b": 26.0,
    "html": "Then <b>Clavicular</b> posted he hadn't heard about GoPro <i>for years</i>, \"until Togi put it on the timeline.\"",
    "size": 52,
    "hit": false
   },
   {
-   "a": 14.0,
-   "b": 17.3,
+   "a": 26.0,
+   "b": 34.84,
    "html": "By Dec 28 it hit <b>90 cents</b>, almost double in 5 days. New Year's Eve? <i>69.5 cents</i>.",
    "size": 52,
    "hit": true
   },
   {
-   "a": 17.5,
-   "b": 20.8,
+   "a": 34.84,
+   "b": 43.5667,
    "html": "No filing confirms his stake, and the merger vote moved to <b>Feb 18</b>. <b>Subscribe</b> for more.",
    "size": 52,
    "hit": false
@@ -113,7 +121,9 @@
  "scene": "splitnum",
  "layout": "split",
  "seamless": true,
- "duration": 21.0,
+ "duration": 43.5667,
  "hook": "A YouTuber said he owns 1% of GoPro. The stock jumped 56% in one day.",
- "palette": "black-gold"
+ "palette": "black-gold",
+ "duration_unvoiced": 21.0,
+ "voiced": true
 }
